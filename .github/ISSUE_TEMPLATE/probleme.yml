@@ -1,0 +1,34 @@
+name: A problem / Un problème
+description: "Something does not work as expected. Write in any language. / Quelque chose ne marche pas comme prévu. Écris dans ta langue."
+body:
+  - type: markdown
+    attributes:
+      value: |
+        In Perkut, **Settings > Report** fills in this page for you. Write in any language.
+
+        Dans Perkut, **Réglages > Signaler** remplit cette page pour toi. Écris dans ta langue.
+  - type: textarea
+    id: probleme
+    attributes:
+      label: What happens? / Que se passe-t-il ?
+      description: "What you did, what you expected and what you saw. A screenshot helps. / Ce que tu as fait, ce que tu attendais et ce que tu as vu. Une capture d'écran aide."
+    validations:
+      required: true
+  - type: textarea
+    id: pc
+    attributes:
+      label: Your PC / Ton PC
+      description: "Perkut and Windows versions, parts, screen. / Versions de Perkut et de Windows, pièces, écran."
+      placeholder: |
+        Perkut Lite 1.7
+        Windows 11 25H2
+        Core i5-12400, GeForce RTX 4060, 16 GB
+        34 in, 3440 x 1440, 100%
+    validations:
+      required: true
+  - type: textarea
+    id: journal
+    attributes:
+      label: The log / Le journal
+      description: "Optional: the end of journal.txt (Settings > Open the settings folder). Read it before you send it, this page is public. / Facultatif : la fin de journal.txt (Réglages > Ouvrir le dossier des réglages). Relis-la avant d'envoyer, cette page est publique."
+      render: text

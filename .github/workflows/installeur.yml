@@ -1,0 +1,67 @@
+# Fabrique le programme et l'installeur à partir de ce code, puis joint l'installeur à la version.
+# Pour publier : envoyer le code sur la branche « publier ». La version est celle de src/Commun.cs, sa note est .github/version.md.
+# Marche aussi avec une version publiée depuis le site de GitHub, ou à la main (Actions > Installeur > Run workflow).
+name: Installeur
+
+on:
+  push:
+    branches: [publier]
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      etiquette:
+        description: "La version à compléter, v1.1 par exemple. Vide : fabriquer sans rien joindre."
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  construire:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Le numéro de version est-il le bon ?
+        env:
+          ETIQUETTE: ${{ github.event.release.tag_name || inputs.etiquette }}
+        run: |
+          $code = [regex]::Match((Get-Content src/Commun.cs -Raw), 'Version = "([\d.]+)"').Groups[1].Value
+          if ($env:ETIQUETTE -and $env:ETIQUETTE.TrimStart('v') -ne $code) { throw "La version publiée ($env:ETIQUETTE) et celle de src/Commun.cs ($code) sont différentes." }
+
+      - name: L'adresse de ce dépôt, pour que l'app trouve ses mises à jour
+        run: Set-Content ressources/depot.txt $env:GITHUB_REPOSITORY -NoNewline
+
+      - name: NSIS
+        run: if (-not (Test-Path "${env:ProgramFiles(x86)}\NSIS\makensis.exe")) { choco install nsis -y --no-progress }
+
+      - name: Programme et installeur
+        run: |
+          cmd /c construire.cmd /silencieux
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Get-FileHash dist/Perkut-Setup.exe | Format-List
+
+      - name: Publier la version
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $v = [regex]::Match((Get-Content src/Commun.cs -Raw), 'Version = "([\d.]+)"').Groups[1].Value
+          gh release view "v$v" *> $null
+          if ($LASTEXITCODE -eq 0) { throw "La version $v est déjà publiée : change le numéro dans src/Commun.cs." }
+          gh release create "v$v" dist/Perkut-Setup.exe --target $env:GITHUB_SHA --title "Perkut $v" --notes-file .github/version.md
+
+      # Un installeur déjà joint par ce même fichier n'est pas remplacé : son empreinte ne change plus une fois la version publiée.
+      - name: Joindre à la version
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ETIQUETTE: ${{ github.event.release.tag_name || inputs.etiquette }}
+        run: |
+          if (-not $env:ETIQUETTE) { 'Aucune version à compléter.'; exit 0 }
+          $joints = gh release view $env:ETIQUETTE --json assets --jq '.assets[].name'
+          if ($env:GITHUB_EVENT_NAME -eq 'release' -and $joints -contains 'Perkut-Setup.exe') { 'Déjà joint.'; exit 0 }
+          gh release upload $env:ETIQUETTE dist/Perkut-Setup.exe --clobber

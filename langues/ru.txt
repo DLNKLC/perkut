@@ -1,0 +1,1178 @@
+# Perkut, Русский. The English text, then its translation. {0} and {1} stand for names and numbers: keep them.
+# When one English word needs several translations, the French word comes after it in brackets.
+
+Add a game or app
+Добавить игру или приложение
+
+Start your game, then come back here with Alt+Tab: it is at the top of the list.
+Запустите игру и вернитесь сюда через Alt+Tab: она будет вверху списка.
+
+Search
+Поиск
+
+Search for a game
+Найти игру
+
+Browse for a program...
+Найти программу...
+
+Cancel
+Отмена
+
+Open right now
+Открыто сейчас
+
+Open, probably a game
+Открыто, похоже на игру
+
+Installed on this PC
+Установлено на этом ПК
+
+Looking for installed games...
+Ищу установленные игры...
+
+Nothing by that name. Start your game, it will show up here.
+Ничего с таким именем. Запустите игру, и она появится здесь.
+
+Nothing open yet. Start your game.
+Пока ничего не открыто. Запустите игру.
+
+Programs
+Программы
+
++ Choose an app
++ Выбрать приложение
+
++ Below
++ Ниже
+
+full screen for now
+пока на весь экран
+
+keeps its size
+сохраняет свой размер
+
+your apps appear on top
+ваши приложения поверх
+
+{0}-inch size
+{0}″
+
+like a {0}-inch screen
+как экран {0}″
+
+none
+нет
+
+wheel
+колесо
+
+mouse {0}
+мышь {0}
+
+{0} points out of {1} at their best
+{0} из {1} пунктов на максимуме
+
+{0}: {1}
+{0}: {1}
+
+My PC is at its best
+Мой ПК на максимуме
+
+My PC is at {0} points out of {1}
+Мой ПК: {0} из {1} пунктов
+
+How about yours?
+А ваш?
+
+{0} beta
+{0} бета
+
+My games and apps
+Мои игры и приложения
+
+Playtime
+Время в игре
+
+Settings
+Настройки
+
++ Add a game or app
++ Добавить игру или приложение
+
+Today
+Сегодня
+
+Yesterday
+Вчера
+
+Steam's file is not in the expected form.
+У файла Steam неожиданный формат.
+
+No Steam account found on this PC.
+На этом ПК не найден аккаунт Steam.
+
+Closing Steam...
+Закрываю Steam...
+
+Steam did not close. Close it, then try again.
+Steam не закрылся. Закройте его и попробуйте снова.
+
+Steam is reopening...
+Steam снова открывается...
+
+{0} GB
+{0} ГБ
+
+{0} MB
+{0} МБ
+
+{0} and {1} more
+{0} и ещё {1}
+
+Update
+Обновить
+
+Updating...
+Обновляю...
+
+Failed, try again
+Не вышло, повторить
+
+Check for updates
+Проверить обновления
+
+Checking...
+Проверяю...
+
+Version {0} is ready
+Версия {0} готова
+
+GitHub is not answering
+GitHub не отвечает
+
+Perkut is up to date
+Perkut обновлён
+
+Open
+Открыть
+
+Report a problem
+Сообщить о проблеме
+
+Quit
+Выход
+
+Time for a break?
+Сделать перерыв?
+
+You have been playing for {0} straight.
+Вы играете уже {0} подряд.
+
+{0} is calling you
+{0} зовёт вас
+
+Click here to go there.
+Нажмите здесь, чтобы перейти.
+
+An update is ready. Click here to install it.
+Обновление готово. Нажмите здесь, чтобы установить.
+
+The taskbar will hide by itself, otherwise it would cover the bottom of the game. It comes back when you move the mouse down.
+Панель задач будет скрываться сама, иначе она закрыла бы низ игры. Она вернётся, когда вы опустите мышь.
+
+Change the size of {0}
+Изменить размер: {0}
+
+OK
+ОК
+
+One moment...
+Секунду...
+
+Done. Next time it starts, {0} will use this size.
+Готово. При следующем запуске {0} откроется в этом размере.
+
+Not possible: {0}
+Не получилось: {0}
+
+Off: nothing happens for it.
+OFF: для этой игры ничего не происходит.
+
+Closed. Everything applies as soon as it comes to the front.
+Закрыта. Всё применится, как только она выйдет на передний план.
+
+Minimised. To keep the game visible with Alt+Tab, choose Borderless in its options.
+Свёрнута. Чтобы видеть игру при Alt+Tab, выберите в её настройках «Без рамки».
+
+Open, but minimised.
+Открыта, но свёрнута.
+
+Open right now.
+Открыта сейчас.
+
+Open in full screen, with no room beside it.
+Открыта на весь экран, рядом нет места.
+
+Open right now, at {0}.
+Открыта сейчас, {0}.
+
+Add your first game
+Добавьте первую игру
+
+Start a game then click the button: it shows up in the list of open apps. Then choose its size on screen and the apps to put beside it.
+Запустите игру и нажмите кнопку: она появится в списке открытых приложений. Затем выберите её размер на экране и приложения рядом.
+
+Add a game
+Добавить игру
+
+Remove
+Убрать
+
+Game size
+Размер игры
+
+Its place on screen
+Место на экране
+
+Left
+Слева
+
+Centre
+Центр
+
+Right
+Справа
+
+Free
+Свободно
+
+Dim around the game
+Затемнять вокруг игры
+
+{0}%
+{0} %
+
+Black
+Чёрный
+
+While playing: the mouse stays in the game
+Во время матча: мышь остаётся в игре
+
+In full screen: my apps on top, with Alt+Tab or a glance
+На весь экран: мои приложения поверх, по Alt+Tab или быстрому взгляду
+
+Pause Wallpaper Engine
+Ставить Wallpaper Engine на паузу
+
+Full screen
+Весь экран
+
+This week: {0}.
+На этой неделе: {0}.
+
+Apply to {0}
+Применить к {0}
+
+Place the apps
+Расставить приложения
+
+{0} fills the whole screen: pick a format to leave room for your apps.
+{0} занимает весь экран: выберите формат, чтобы оставить место приложениям.
+
+Pick a format, or drag the edges of the game on the drawing.
+Выберите формат или потяните края игры на рисунке.
+
+{0} is still set to full screen, borderless.
+{0} всё ещё на весь экран без рамки.
+
+{0} is still set to full screen.
+{0} всё ещё на весь экран.
+
+{0} still follows its own settings.
+{0} пока работает по своим настройкам.
+
+{0} is still set to {1}.
+{0} всё ещё в размере {1}.
+
+Free place: Perkut does not move this game.
+Свободное место: Perkut не двигает эту игру.
+
+{0} will open at this size.
+{0} откроется в этом размере.
+
+In the game's options, choose borderless windowed to keep your apps within reach.
+В настройках игры выберите «Окно без рамки», чтобы приложения были под рукой.
+
+In the game's options, choose Windowed and {0}. Perkut puts it in place.
+В настройках игры выберите «В окне» и {0}. Perkut поставит её на место.
+
+Only {0} px left on the left, too narrow for {1}. Try another place or format.
+Слева остаётся только {0} px, это слишком узко для {1}. Попробуйте другое место или формат.
+
+Only {0} px left on the right, too narrow for {1}. Try another place or format.
+Справа остаётся только {0} px, это слишком узко для {1}. Попробуйте другое место или формат.
+
+{0} needs {1} px, there are {2}. The extra edge will go behind the game.
+{0}: нужно {1} px, есть {2}. Лишний край уйдёт за игру.
+
+In place: {0}
+На месте: {0}
+
+Choose an app on one side first.
+Сначала выберите приложение на одной из сторон.
+
+Nothing to place: apps closed, or not wide enough.
+Нечего расставлять: приложения закрыты или мало ширины.
+
+hold “{0}” to see the sides
+удерживайте «{0}», чтобы видеть края
+
+Alt+Tab frees the mouse
+Alt+Tab освобождает мышь
+
+While playing: {0}.
+В игре: {0}.
+
+Remove {0}?
+Убрать {0}?
+
+Its settings in Perkut will be lost. The game itself does not change.
+Её настройки в Perkut будут потеряны. Сама игра не изменится.
+
+One is missing? Open it first.
+Чего-то нет? Сначала откройте его.
+
+In the works: not available to download yet. Here is what it will add.
+В работе: скачать пока нельзя. Вот что она добавит.
+
+It will keep your games and settings. Lite stays free.
+Она сохранит ваши игры и настройки. Lite останется бесплатной.
+
+Follow the project
+Следить за проектом
+
+The scan's settings in one click
+Настройки из проверки в один клик
+
+Everything is set in one go, and undone in one go.
+Всё настраивается разом и отменяется разом.
+
+Where each hiccup comes from
+Откуда берётся каждый фриз
+
+The PC, your router or the Internet: the session report tells you, with the time.
+ПК, роутер или интернет: отчёт об игре скажет, и во сколько.
+
+A dashboard beside the game
+Панель показателей рядом с игрой
+
+Frames per second, temperature, memory and network. Never on top of the game.
+FPS, температура, память и сеть. Никогда поверх игры.
+
+A PC that stays set up
+ПК, который остаётся настроенным
+
+Perkut tells you when an update changes a setting, and frees up space on the drive.
+Perkut предупредит, если обновление изменит настройку, и освободит место на диске.
+
+Several apps per side
+Несколько приложений с каждой стороны
+
+One key switches the app shown beside the game, without leaving it.
+Одна клавиша меняет приложение рядом с игрой, не выходя из неё.
+
+Start Perkut with Windows
+Запускать Perkut вместе с Windows
+
+Glance: the key to hold
+Быстрый взгляд: клавиша, которую держать
+
+Shows the sides without leaving the game. Click to change the key, Delete for none.
+Показывает края, не выходя из игры. Нажмите, чтобы сменить клавишу, Delete, чтобы убрать.
+
+Tell me when a game needs me
+Сообщать, когда игра меня зовёт
+
+When a game from the list flashes, for example when a match is found. Experimental.
+Когда игра из списка мигает, например найден матч. Пробная функция.
+
+Try
+Проверить
+
+A game
+Игра
+
+Protect the screen: dim what is not in use
+Беречь экран: затемнять то, что не нужно
+
+Outside games, from the edges, never during a video. Good for OLED.
+Вне игры, начиная с краёв, никогда во время видео. Полезно для OLED.
+
+{0} min
+{0} мин
+
+Suggest a break after
+Предлагать перерыв через
+
+The message waits until you leave a full screen game.
+Сообщение ждёт, пока вы выйдете из полноэкранной игры.
+
+{0} h
+{0} ч
+
+Something wrong?
+Проблема?
+
+Perkut prepares the message. You read it, then send it on GitHub.
+Perkut готовит сообщение. Вы читаете его и отправляете на GitHub.
+
+Report
+Сообщить
+
+Open the settings folder
+Открыть папку настроек
+
+Language
+Язык
+
+Same as Windows: {0}
+Как в Windows: {0}
+
+Same as Windows
+Как в Windows
+
+Theme
+Тема
+
+Your image...
+Своя картинка...
+
+{0} theme
+Тема {0}
+
+Choose an image
+Выберите картинку
+
+This image does not open
+Эта картинка не открывается
+
+Try a PNG or JPG image.
+Попробуйте картинку PNG или JPG.
+
+Press...
+Нажмите...
+
+PC scan
+Проверка ПК
+
+Copy as image
+Копировать как картинку
+
+The image of your scan is copied. Paste it wherever you like.
+Картинка с проверкой скопирована. Вставьте её куда угодно.
+
+Cannot copy: {0}
+Не удалось скопировать: {0}
+
+at its best
+на максимуме
+
+1 point to improve
+1 пункт можно улучшить
+
+{0} points to improve
+можно улучшить: {0}
+
+Screen, graphics card, memory, drives, network and Windows
+Экран, видеокарта, память, диски, сеть и Windows
+
+Scanning...
+Идёт проверка...
+
+Scan again
+Проверить снова
+
+Is your PC giving all it has?
+Ваш ПК выдаёт всё, на что способен?
+
+The scan compares each part to what it can do, then tells you what to change and what you gain. It takes about ten seconds. It changes nothing and sends nothing.
+Проверка сравнивает каждую деталь с её возможностями, затем говорит, что изменить и что это даст. Она длится около десяти секунд. Ничего не меняет и ничего не отправляет.
+
+Scan my PC
+Проверить мой ПК
+
+Everything is at its best
+Всё на максимуме
+
+Scanned today at {0}
+Проверено сегодня в {0}
+
+Scanned yesterday at {0}
+Проверено вчера в {0}
+
+Scanned on {0} at {1}
+Проверено {0} в {1}
+
+Comfort, no effect on frame rate
+Удобство, без влияния на FPS
+
+Small effect
+Слабый эффект
+
+Medium effect
+Средний эффект
+
+Strong effect
+Сильный эффект
+
+Needs a part or a cable
+Нужна деталь или кабель
+
+At its best
+На максимуме
+
+Good to know
+Полезно знать
+
+Left as you like it
+Оставлено, как вы хотите
+
+Learn more
+Подробнее
+
+Perkut Pro, in the works, will change some of these in one click.
+Perkut Pro, пока в работе, сделает часть этих настроек в один клик.
+
+Download
+Скачать
+
+Skip
+Пропустить
+
+Track again
+Следить снова
+
+Cannot open: {0}
+Не удалось открыть: {0}
+
+refresh rate, connection, G-SYNC
+частота, подключение, G-SYNC
+
+driver, slot, power in games
+драйвер, слот, мощность в игре
+
+speed, power, heat
+скорость, питание, нагрев
+
+amount, speed, dual channel
+объём, скорость, двухканальный режим
+
+SSD, free space, health
+SSD, свободное место, состояние
+
+cable or Wi-Fi, router response
+кабель или Wi-Fi, ответ роутера
+
+Game Mode, recording, restart
+Игровой режим, запись, перезагрузка
+
+what is using the processor and memory
+что занимает процессор и память
+
+Time spent in the foreground over the last 7 days.
+Время на переднем плане за последние 7 дней.
+
+Nothing yet. Time counts as soon as you open a game from your list.
+Пока ничего. Время считается, как только вы откроете игру из списка.
+
+This week
+На этой неделе
+
+In total
+Всего
+
+Windows antivirus
+Антивирус Windows
+
+Windows Search
+Поиск Windows
+
+Windows Update
+Windows Update
+
+A Windows service
+Служба Windows
+
+File Explorer
+Проводник
+
+A virtual machine
+Виртуальная машина
+
+Windows
+Windows
+
+Windows display
+Отображение Windows
+
+then {0}
+затем {0}
+
+then {0} more
+затем ещё {0}
+
+{0} GB of memory
+{0} ГБ памяти
+
+Screen
+Экран
+
+Graphics card
+Видеокарта
+
+Processor
+Процессор
+
+Memory
+Память
+
+Drives
+Диски
+
+Network
+Сеть
+
+Open programs
+Открытые программы
+
+Screen refresh rate
+Частота экрана
+
+{0} of {1} Hz
+{0} из {1} Гц
+
+Your screen shows {0} frames per second. It can show {1}.
+Ваш экран показывает {0} кадров в секунду. Он может показывать {1}.
+
+Settings > Display > Advanced display: pick the highest refresh rate.
+Параметры > Система > Дисплей > Расширенный дисплей: выберите самую высокую частоту.
+
+Screen plugged into the graphics card
+Экран подключён к видеокарте
+
+yes
+да
+
+no
+нет
+
+It is connected to the processor's own chip ({0}), not to your {1}.
+Он подключён к чипу процессора ({0}), а не к видеокарте ({1}).
+
+At the back of the PC, plug the screen cable into the graphics card, not the motherboard.
+Сзади ПК подключите кабель экрана к видеокарте, а не к материнской плате.
+
+G-SYNC or FreeSync
+G-SYNC или FreeSync
+
+on [actif]
+вкл
+
+off [coupé]
+выкл
+
+It is off. The screen and the card run at different paces: the picture tears or stutters.
+Выключено. Экран и видеокарта работают в разном ритме: картинка рвётся или дёргается.
+
+Turn on FreeSync or Adaptive-Sync in the screen's own menu, then G-SYNC in the NVIDIA Control Panel.
+Включите FreeSync или Adaptive-Sync в меню экрана, затем G-SYNC в Панели управления NVIDIA.
+
+Graphics driver
+Драйвер видеокарты
+
+missing
+нет
+
+from {0}
+от {0}
+
+Windows is using a fallback driver. Games run very badly with it.
+Windows использует запасной драйвер. С ним игры работают очень плохо.
+
+It is from {0}. Makers release a new one for every big game.
+Он от {0}. Производители выпускают новый к каждой крупной игре.
+
+Get the latest from the maker's website, then restart.
+Скачайте последний с сайта производителя и перезагрузите ПК.
+
+Games on the powerful graphics card
+Игры на мощной видеокарте
+
+set
+настроено
+
+to set
+настроить
+
+Your PC has two graphics chips, and Windows picks one by itself for: {0}.
+В вашем ПК два графических чипа, и Windows сама выбирает для: {0}.
+
+Settings > Display > Graphics: add the game, then choose High performance.
+Параметры > Система > Дисплей > Графика: добавьте игру и выберите «Высокая производительность».
+
+NVIDIA: maximum performance in games
+NVIDIA: максимальная производительность в игре
+
+In light games, the card lowers its clock speed. To set for: {0}.
+В лёгких играх видеокарта снижает частоту. Настроить для: {0}.
+
+NVIDIA App > Graphics > the game > Power management mode: prefer maximum performance.
+NVIDIA App > Графика > игра > Режим управления электропитанием: максимальная производительность.
+
+Graphics card slot
+Слот видеокарты
+
+x{0} of x{1}
+x{0} из x{1}
+
+It uses 1 lane instead of {0}. In recent games, it waits for its data.
+Она использует 1 линию вместо {0}. В новых играх она ждёт свои данные.
+
+It uses {0} lanes instead of {1}. In recent games, it waits for its data.
+Занято линий: {0} вместо {1}. В новых играх она ждёт свои данные.
+
+With the PC off, move it to the long slot closest to the processor. An SSD can also take some of its lanes: the motherboard manual tells you.
+При выключенном ПК поставьте её в длинный слот, ближайший к процессору. SSD тоже может забирать её линии: об этом сказано в руководстве материнской платы.
+
+It is off. The processor sees the card's memory in small pieces, and some games lose a few frames per second.
+Выключено. Процессор видит память видеокарты маленькими кусками, и некоторые игры теряют несколько FPS.
+
+In the BIOS, turn on Above 4G Decoding, then Resizable BAR (Smart Access Memory with AMD). If there is nothing, your motherboard does not allow it.
+В BIOS включите «Above 4G Decoding», затем «Resizable BAR» (у AMD «Smart Access Memory»). Если этого нет, материнская плата это не поддерживает.
+
+Hardware GPU scheduling
+Аппаратное планирование GPU
+
+on [active]
+вкл
+
+after the next restart
+после перезагрузки
+
+off [coupée]
+выкл
+
+It is off. The card then relies on the processor to organise its work, and DLSS frame generation does not work.
+Выключено. Видеокарта распределяет работу с помощью процессора, и генерация кадров DLSS не работает.
+
+Settings > Display > Graphics > Default settings: turn it on, then restart.
+Параметры > Система > Дисплей > Графика > Параметры по умолчанию: включите и перезагрузите ПК.
+
+Power mode
+Режим питания
+
+performance
+производительность
+
+on battery
+от батареи
+
+power saver
+экономия
+
+balanced
+сбалансированный
+
+On battery, a laptop holds back its power to last longer.
+От батареи ноутбук сдерживает мощность, чтобы работать дольше.
+
+Windows is saving power and slowing the processor down.
+Windows экономит энергию и замедляет процессор.
+
+In balanced mode, the processor takes a moment to get back to full speed.
+В сбалансированном режиме процессору нужно мгновение, чтобы разогнаться.
+
+Plug in the charger, then scan again.
+Подключите зарядку и проверьте снова.
+
+Settings > System > Power: choose Best performance.
+Параметры > Система > Питание: выберите «Максимальная производительность».
+
+Processor at full speed
+Процессор на полной скорости
+
+Windows limits it to {0}%. It loses its turbo speed.
+Windows ограничивает его до {0} %. Он теряет турборежим.
+
+Processor power management > Maximum processor state: 100%.
+Управление питанием процессора > Максимальное состояние процессора: 100 %.
+
+Processor slowdowns
+Замедления процессора
+
+none in 7 days
+ни одного за 7 дней
+
+{0} in 7 days
+{0} за 7 дней
+
+In 7 days, the motherboard slowed it down {0} times. It is often heat, or a charger that is too weak.
+За 7 дней материнская плата замедляла его, раз: {0}. Чаще всего это нагрев или слабая зарядка.
+
+Clean out the dust and check that the fans spin. On a laptop, play with the original charger.
+Почистите ПК от пыли и проверьте, крутятся ли вентиляторы. На ноутбуке играйте с родной зарядкой.
+
+Amount of memory
+Объём памяти
+
+{0} GB is tight for recent games. The rest spills onto the drive, which is much slower.
+{0} ГБ маловато для новых игр. Остальное уходит на диск, а он намного медленнее.
+
+Aim for 16 GB, as two sticks. Until then, close your browser before you play.
+Лучше 16 ГБ двумя планками. А пока закрывайте браузер перед игрой.
+
+Memory speed
+Скорость памяти
+
+{0} of {1} MT/s
+{0} из {1} MT/s
+
+It runs at {0} MT/s. Your sticks are made for {1}.
+Она работает на {0} MT/s. Ваши планки рассчитаны на {1}.
+
+In the BIOS, turn on the XMP, DOCP or EXPO profile. If there is none, your motherboard does not allow it.
+В BIOS включите профиль XMP, DOCP или EXPO. Если его нет, материнская плата это не поддерживает.
+
+Dual channel memory
+Двухканальная память
+
+a single stick
+одна планка
+
+same channel
+один канал
+
+With a single stick, memory has half the bandwidth.
+С одной планкой пропускная способность памяти вдвое ниже.
+
+Your sticks share the same channel, so memory has half the bandwidth.
+Ваши планки стоят в одном канале: пропускная способность памяти вдвое ниже.
+
+Add a second identical stick, if a slot is free.
+Добавьте вторую такую же планку, если есть свободный слот.
+
+Move one stick. The motherboard manual shows the right slots, often the 2nd and 4th.
+Переставьте планку. В руководстве материнской платы указаны нужные слоты, часто 2-й и 4-й.
+
+Page file
+Файл подкачки
+
+It is off. A game can close suddenly when memory is full.
+Выключен. Игра может внезапно закрыться, когда память заполнится.
+
+Advanced > Virtual memory > Change: tick automatic management.
+Дополнительно > Виртуальная память > Изменить: отметьте автоматическое управление.
+
+Windows on an SSD
+Windows на SSD
+
+hard drive
+жёсткий диск
+
+Windows is on a hard drive. The whole PC waits for it, at startup and in games.
+Windows на жёстком диске. Весь ПК ждёт его, и при запуске, и в игре.
+
+A 500 GB SSD is enough. Many makers provide the tool that copies Windows onto it.
+Хватит SSD на 500 ГБ. Многие производители дают программу, которая перенесёт Windows.
+
+Games on an SSD
+Игры на SSD
+
+{0} on a hard drive
+на жёстком диске: {0}
+
+On a hard drive: {0}. Loading is slow and the picture can stutter.
+На жёстком диске: {0}. Загрузки долгие, а картинка может дёргаться.
+
+In Steam: right-click the game > Properties > Installed files > Move install folder. Elsewhere, reinstall it on the SSD.
+В Steam: правый клик по игре > Свойства > Установленные файлы > Переместить папку установки. В других случаях переустановите игру на SSD.
+
+Free space on the Windows drive
+Свободное место на диске Windows
+
+{0} of {1} GB
+{0} из {1} ГБ
+
+Only {0} GB left. When almost full, an SSD slows down and updates fail.
+Осталось {0} ГБ. Почти полный SSD замедляется, а обновления не ставятся.
+
+Settings > System > Storage: Windows suggests what to remove.
+Параметры > Система > Память: Windows подскажет, что удалить.
+
+Drive health
+Состояние дисков
+
+good
+хорошее
+
+at risk
+под угрозой
+
+Windows reports a problem with: {0}.
+Windows сообщает о проблеме: {0}.
+
+Copy your important files somewhere else right away, then replace this drive.
+Сразу скопируйте важные файлы в другое место, затем замените этот диск.
+
+Wired connection
+Подключение по кабелю
+
+cable
+кабель
+
+You play over Wi-Fi. Your ping can jump as soon as someone else uses it.
+Вы играете по Wi-Fi. Пинг может скакать, как только им пользуется кто-то ещё.
+
+Run a cable to the router. Too far? Powerline adapters use your power sockets.
+Протяните кабель до роутера. Слишком далеко? Адаптеры Powerline работают через розетки.
+
+Network cable speed
+Скорость сетевого кабеля
+
+{0} Gbps
+{0} Гбит/с
+
+{0} Mbps
+{0} Мбит/с
+
+The cable or the port tops out at {0} Mbps. Downloads drag on.
+Кабель или порт выдаёт не больше {0} Мбит/с. Загрузки тянутся.
+
+Try another cable, marked Cat 5e or Cat 6.
+Попробуйте другой кабель с маркировкой Cat 5e или Cat 6.
+
+Router response
+Ответ роутера
+
+{0} ms, 1 lost
+{0} мс, 1 потерян
+
+{0} ms, {1} lost
+{0} мс, потеряно: {1}
+
+It takes up to {0} ms to answer. Online, that makes games jumpy.
+Он отвечает до {0} мс. В сетевых играх из-за этого рывки.
+
+It takes up to {0} ms to answer and loses 1 message out of {1}. Online, that makes games jumpy.
+Он отвечает до {0} мс и теряет 1 сообщение из {1}. В сетевых играх из-за этого рывки.
+
+It takes up to {0} ms to answer and loses {1} messages out of {2}. Online, that makes games jumpy.
+Он отвечает до {0} мс и теряет сообщения: {1} из {2}. В сетевых играх из-за этого рывки.
+
+Play with a cable, or move closer to the router and use its 5 GHz Wi-Fi.
+Играйте по кабелю или подойдите ближе к роутеру и выберите его Wi-Fi 5 ГГц.
+
+Windows Game Mode
+Игровой режим Windows
+
+It is off. It keeps Windows from installing a driver or restarting during a match.
+Выключен. Он не даёт Windows ставить драйвер или перезагружаться посреди матча.
+
+Settings > Gaming > Game Mode: turn it on.
+Параметры > Игры > Игровой режим: включите.
+
+Optimizations for windowed games
+Оптимизация для игр в окне
+
+They are off. They reduce display lag for DirectX 10 and 11 games in a window.
+Выключена. Она уменьшает задержку на экране в играх DirectX 10 и 11 в окне.
+
+Settings > Display > Graphics > Default settings: turn them on.
+Параметры > Система > Дисплей > Графика > Параметры по умолчанию: включите.
+
+Constant video recording
+Постоянная запись видео
+
+Windows is always filming your games, just in case. The graphics card and the drive work for nothing.
+Windows всё время снимает ваши игры, на всякий случай. Видеокарта и диск работают впустую.
+
+Settings > Gaming > Captures: turn off Record what happened.
+Параметры > Игры > Захваты: выключите «Записывать, что произошло».
+
+Sticky Keys shortcut
+Сочетание для залипания клавиш
+
+Pressing Shift five times opens a Windows message, even during a match.
+Пять нажатий Shift открывают окно Windows, даже посреди матча.
+
+Settings > Accessibility > Keyboard > Sticky keys: turn off the keyboard shortcut.
+Параметры > Специальные возможности > Клавиатура > Залипание клавиш: выключите сочетание клавиш.
+
+Last restart
+Последняя перезагрузка
+
+pending
+ожидается
+
+today or yesterday
+сегодня или вчера
+
+1 day ago
+1 день назад
+
+{0} days ago
+дней назад: {0}
+
+Windows is waiting for a restart to finish an update.
+Windows ждёт перезагрузки, чтобы закончить обновление.
+
+The PC has not restarted for {0} days. Shut down does not count: Windows then keeps part of its memory.
+ПК не перезагружался уже дней: {0}. «Завершение работы» не считается: Windows сохраняет часть памяти.
+
+Start menu > Power > Restart.
+Меню «Пуск» > Выключение > Перезагрузка.
+
+Windows suggestions and ads
+Советы и реклама Windows
+
+off [coupées]
+выкл
+
+on [actives]
+вкл
+
+On: {0}.
+Включены: {0}.
+
+Settings > Privacy & security > General, then System > Notifications.
+Параметры > Конфиденциальность и защита > Общие, затем Система > Уведомления.
+
+Memory integrity
+Целостность памяти
+
+It protects Windows and can cost a few frames per second. Keep it: some online games require it.
+Она защищает Windows и может стоить нескольких FPS. Оставьте её: некоторые сетевые игры её требуют.
+
+It is a Windows protection. Some online games require it.
+Это защита Windows. Некоторые сетевые игры её требуют.
+
+Pointer precision
+Точность указателя
+
+The mouse goes further when you move it fast. For shooters, many players turn it off: up to you.
+Мышь уходит дальше, если двигать её быстро. В шутерах многие это выключают: решать вам.
+
+The mouse always moves the same way, as many prefer in shooters.
+Мышь всегда движется одинаково, как многие любят в шутерах.
+
+Processor free before playing
+Свободный процессор перед игрой
+
+{0}% free
+свободно {0} %
+
+{0}% is already in use, with no game: {1}.
+Без игры уже занято {0} %: {1}.
+
+Let updates and scans finish, then close what you do not need.
+Дайте закончиться обновлениям и проверкам, затем закройте лишнее.
+
+Memory free before playing
+Свободная память перед игрой
+
+{0} of {1}
+{0} из {1}
+
+Only {0} left with no game. The biggest: {1}.
+Без игры остаётся {0}. Самые прожорливые: {1}.
+
+Close the ones you do not need while playing.
+Закройте те, что не нужны во время игры.
+
+Startup programs
+Программы при запуске
+
+1 program
+1 программа
+
+{0} programs
+программ: {0}
+
+These can wait until you open them: {0}.
+Эти могут подождать, пока вы их откроете: {0}.
+
+Settings > Apps > Startup: turn them off. They stay installed.
+Параметры > Приложения > Автозагрузка: выключите их. Они останутся установленными.
+
+many small programs
+много мелких программ
+
+What were you doing, and what did you see? Write in your own language.
+Что вы делали и что увидели? Пишите на своём языке.
+
+What goes with your message
+Что уйдёт с сообщением
+
+Your PC and what Perkut logged, without your name. Remove anything you like.
+Ваш ПК и записи Perkut, без вашего имени. Уберите что угодно.
+
+The rest happens on GitHub, a public page: nothing is sent until you submit it there. You need a free GitHub account.
+Дальше всё на GitHub, это открытая страница: ничего не уйдёт, пока вы не отправите это там. Нужен аккаунт GitHub, бесплатный.
+
+Problems already reported
+Уже известные проблемы
+
+Copy
+Скопировать
+
+Continue on GitHub
+Продолжить на GitHub
+
+Copied.
+Скопировано.
+
+Write what happened first.
+Сначала напишите, что случилось.
+
+Your text is long: it is copied, paste it in the first box.
+Текст длинный: он скопирован, вставьте его в первое поле.
+
+Close CS2 first.
+Сначала закройте CS2.
+
+Close the game running in Steam first.
+Сначала закройте игру, запущенную в Steam.
+
+Steam will close and reopen by itself: that is where the size of CS2 is stored.
+Steam закроется и сам откроется снова: там хранится размер CS2.
+
+Close League of Legends first, including the client: it would put the old size back.
+Сначала закройте League of Legends, и клиент тоже: иначе вернётся старый размер.
+
+Close Valorant first: it would put the old size back. The Riot client can stay open.
+Сначала закройте Valorant: иначе вернётся старый размер. Клиент Riot можно оставить открытым.
+
+{0} h {1}
+{0} ч {1} мин
+
+Close CS2 first: its window would shift.
+Сначала закройте CS2: его окно сместится.
+
+welcome page
+страница приветствия
+
+tips
+советы
+
+suggested content in Settings
+рекомендуемое содержимое в Параметрах
+
+messages in Settings
+сообщения в Параметрах
+
+setup screen
+экран настройки
+
+targeted ads
+целевая реклама

@@ -1,0 +1,1178 @@
+# Perkut, Lëtzebuergesch. The English text, then its translation. {0} and {1} stand for names and numbers: keep them.
+# When one English word needs several translations, the French word comes after it in brackets.
+
+Add a game or app
+E Spill oder eng App derbäisetzen
+
+Start your game, then come back here with Alt+Tab: it is at the top of the list.
+Start däi Spill a komm mat Alt+Tab heihinner zréck: Et steet uewen an der Lëscht.
+
+Search
+Sichen
+
+Search for a game
+E Spill sichen
+
+Browse for a program...
+E Programm sichen...
+
+Cancel
+Ofbriechen
+
+Open right now
+Grad op
+
+Open, probably a game
+Op, wahrscheinlech e Spill
+
+Installed on this PC
+Op dësem PC installéiert
+
+Looking for installed games...
+Ech sichen déi installéiert Spiller...
+
+Nothing by that name. Start your game, it will show up here.
+Näischt mat deem Numm. Start däi Spill, da steet et hei.
+
+Nothing open yet. Start your game.
+Nach näischt op. Start däi Spill.
+
+Programs
+Programmer
+
++ Choose an app
++ Eng App wielen
+
++ Below
++ Drënner
+
+full screen for now
+de Moment am Vollbild
+
+keeps its size
+behält seng Gréisst
+
+your apps appear on top
+deng Appe leien driwwer
+
+{0}-inch size
+{0} Zoll
+
+like a {0}-inch screen
+wéi en Ecran vun {0} Zoll
+
+none
+keng
+
+wheel
+Mausrad
+
+mouse {0}
+Maus {0}
+
+{0} points out of {1} at their best
+{0} vun {1} Punkten um Maximum
+
+{0}: {1}
+{0}: {1}
+
+My PC is at its best
+Mäi PC ass um Maximum
+
+My PC is at {0} points out of {1}
+Mäi PC huet {0} vun {1} Punkten
+
+How about yours?
+An däin?
+
+{0} beta
+{0} Beta
+
+My games and apps
+Meng Spiller an Appen
+
+Playtime
+Spillzäit
+
+Settings
+Astellungen
+
++ Add a game or app
++ Spill oder App derbäisetzen
+
+Today
+Haut
+
+Yesterday
+Gëschter
+
+Steam's file is not in the expected form.
+De Fichier vu Steam huet net déi erwaarte Form.
+
+No Steam account found on this PC.
+Kee Steam-Kont op dësem PC fonnt.
+
+Closing Steam...
+Steam gëtt zougemaach...
+
+Steam did not close. Close it, then try again.
+Steam ass net zougaangen. Maach et zou a probéier nach eng Kéier.
+
+Steam is reopening...
+Steam geet erëm op...
+
+{0} GB
+{0} GB
+
+{0} MB
+{0} MB
+
+{0} and {1} more
+{0} an {1} aner
+
+Update
+Aktualiséieren
+
+Updating...
+Gëtt aktualiséiert...
+
+Failed, try again
+Net geklappt, nach eng Kéier
+
+Check for updates
+No Updates sichen
+
+Checking...
+Ech sichen...
+
+Version {0} is ready
+D'Versioun {0} ass prett
+
+GitHub is not answering
+GitHub äntwert net
+
+Perkut is up to date
+Perkut ass um neiste Stand
+
+Open
+Opmaachen
+
+Report a problem
+E Problem mellen
+
+Quit
+Zoumaachen
+
+Time for a break?
+Kleng Paus?
+
+You have been playing for {0} straight.
+Du spills zanter {0} un engem Stéck.
+
+{0} is calling you
+{0} rifft dech
+
+Click here to go there.
+Klick hei, fir dohin ze goen.
+
+An update is ready. Click here to install it.
+En Update ass prett. Klick hei, fir en z'installéieren.
+
+The taskbar will hide by itself, otherwise it would cover the bottom of the game. It comes back when you move the mouse down.
+D'Taskleescht verstoppt sech vum selwen, soss géif se den ënneschte Rand vum Spill verdecken. Si kënnt zréck, wann s de mat der Maus erofgees.
+
+Change the size of {0}
+Gréisst änneren: {0}
+
+OK
+OK
+
+One moment...
+Ee Moment...
+
+Done. Next time it starts, {0} will use this size.
+Fäerdeg. Beim nächste Start huet {0} dës Gréisst.
+
+Not possible: {0}
+Net méiglech: {0}
+
+Off: nothing happens for it.
+Op OFF: Fir dëst Spill geschitt näischt.
+
+Closed. Everything applies as soon as it comes to the front.
+Zou. Alles gëllt, soubal et an de Virdergrond kënnt.
+
+Minimised. To keep the game visible with Alt+Tab, choose Borderless in its options.
+Miniméiert. Fir d'Spill mat Alt+Tab siichtbar ze halen, wiel a sengen Optiounen „Ouni Rand“.
+
+Open, but minimised.
+Op, mee miniméiert.
+
+Open right now.
+Grad op.
+
+Open in full screen, with no room beside it.
+Am Vollbild op, ouni Plaz niewendrun.
+
+Open right now, at {0}.
+Grad op, mat {0}.
+
+Add your first game
+Setz däin éischt Spill derbäi
+
+Start a game then click the button: it shows up in the list of open apps. Then choose its size on screen and the apps to put beside it.
+Start e Spill a klick op de Knäppchen: Et steet dann an der Lëscht vun den Appen, déi op sinn. Wiel duerno seng Gréisst um Ecran an d'Appe fir niewendrun.
+
+Add a game
+E Spill derbäisetzen
+
+Remove
+Ewechhuelen
+
+Game size
+Gréisst vum Spill
+
+Its place on screen
+Seng Plaz um Ecran
+
+Left
+Lénks
+
+Centre
+Mëtt
+
+Right
+Riets
+
+Free
+Fräi
+
+Dim around the game
+Ronderëm d'Spill däischter maachen
+
+{0}%
+{0} %
+
+Black
+100 %
+
+While playing: the mouse stays in the game
+Matzen an der Partie: D'Maus bleift am Spill
+
+In full screen: my apps on top, with Alt+Tab or a glance
+Am Vollbild: meng Appen driwwer, mat Alt+Tab oder engem Bléck
+
+Pause Wallpaper Engine
+Wallpaper Engine an d'Paus setzen
+
+Full screen
+Vollbild
+
+This week: {0}.
+Dës Woch: {0}.
+
+Apply to {0}
+Op {0} uwenden
+
+Place the apps
+Appe placéieren
+
+{0} fills the whole screen: pick a format to leave room for your apps.
+{0} hëlt de ganzen Ecran an: Wiel e Format, fir Plaz fir deng Appen ze loossen.
+
+Pick a format, or drag the edges of the game on the drawing.
+Wiel e Format oder zéi op der Zeechnung un de Ränner vum Spill.
+
+{0} is still set to full screen, borderless.
+{0} steet nach op Vollbild ouni Rand.
+
+{0} is still set to full screen.
+{0} steet nach op Vollbild.
+
+{0} still follows its own settings.
+{0} hält sech nach un seng eegen Astellungen.
+
+{0} is still set to {1}.
+{0} steet nach op {1}.
+
+Free place: Perkut does not move this game.
+Fräi Plaz: Perkut réckelt dëst Spill net.
+
+{0} will open at this size.
+{0} geet an dëser Gréisst op.
+
+In the game's options, choose borderless windowed to keep your apps within reach.
+Wiel an den Optioune vum Spill „Fënster ouni Rand“, fir deng Appen zur Hand ze hunn.
+
+In the game's options, choose Windowed and {0}. Perkut puts it in place.
+Wiel an den Optioune vum Spill „Fënster“ an {0}. Perkut setzt et op seng Plaz.
+
+Only {0} px left on the left, too narrow for {1}. Try another place or format.
+Lénks bleiwen nëmmen {0} px, dat ass ze schmuel fir {1}. Probéier eng aner Plaz oder en anert Format.
+
+Only {0} px left on the right, too narrow for {1}. Try another place or format.
+Riets bleiwen nëmmen {0} px, dat ass ze schmuel fir {1}. Probéier eng aner Plaz oder en anert Format.
+
+{0} needs {1} px, there are {2}. The extra edge will go behind the game.
+{0} brauch {1} px, et bleiwen {2}. Wat ze vill ass, geet hannert d'Spill.
+
+In place: {0}
+Placéiert: {0}
+
+Choose an app on one side first.
+Wiel als éischt eng App op enger Säit.
+
+Nothing to place: apps closed, or not wide enough.
+Näischt ze placéieren: Appen zou oder net breet genuch.
+
+hold “{0}” to see the sides
+hal „{0}“ gedréckt, fir d'Säiten ze gesinn
+
+Alt+Tab frees the mouse
+Alt+Tab léisst d'Maus lass
+
+While playing: {0}.
+Am Spill: {0}.
+
+Remove {0}?
+{0} ewechhuelen?
+
+Its settings in Perkut will be lost. The game itself does not change.
+Seng Astellungen a Perkut gi verluer. D'Spill selwer ännert sech net.
+
+One is missing? Open it first.
+Feelt eng? Maach se fir d'éischt op.
+
+In the works: not available to download yet. Here is what it will add.
+An der Maach: nach net fir erofzelueden. Dat kënnt derbäi.
+
+It will keep your games and settings. Lite stays free.
+Si behält deng Spiller an Astellungen. Lite bleift gratis.
+
+Follow the project
+De Projet verfollegen
+
+The scan's settings in one click
+D'Astellunge vum Scan mat engem Klick
+
+Everything is set in one go, and undone in one go.
+Alles gëtt op eemol agestallt an op eemol réckgängeg gemaach.
+
+Where each hiccup comes from
+Wou all Ruckler hierkënnt
+
+The PC, your router or the Internet: the session report tells you, with the time.
+De PC, däi Router oder den Internet: De Spillbericht seet et, mat Auerzäit.
+
+A dashboard beside the game
+En Dashboard nieft dem Spill
+
+Frames per second, temperature, memory and network. Never on top of the game.
+Biller pro Sekonn, Temperatur, Späicher a Reseau. Ni iwwert dem Spill.
+
+A PC that stays set up
+E PC, deen agestallt bleift
+
+Perkut tells you when an update changes a setting, and frees up space on the drive.
+Perkut seet Bescheed, wann en Update eng Astellung ännert, a mécht Plaz op der Plack.
+
+Several apps per side
+Méi Appe pro Säit
+
+One key switches the app shown beside the game, without leaving it.
+Eng Tast wiesselt d'App nieft dem Spill, ouni erauszegoen.
+
+Start Perkut with Windows
+Perkut mat Windows starten
+
+Glance: the key to hold
+Kuerze Bléck: d'Tast, déi s de gedréckt hëls
+
+Shows the sides without leaving the game. Click to change the key, Delete for none.
+Weist d'Säiten, ouni aus dem Spill ze goen. Klick fir ze änneren, Delete fir keng.
+
+Tell me when a game needs me
+Bescheed soen, wann e Spill mech rifft
+
+When a game from the list flashes, for example when a match is found. Experimental.
+Wann e Spill aus der Lëscht blénkt, zum Beispill wann eng Partie fonnt gouf. Nach am Test.
+
+Try
+Testen
+
+A game
+E Spill
+
+Protect the screen: dim what is not in use
+Den Ecran schounen: däischter maachen, wat net gebraucht gëtt
+
+Outside games, from the edges, never during a video. Good for OLED.
+Ausserhalb vum Spill, vum Rand aus, ni bei engem Video. Gutt fir OLED.
+
+{0} min
+{0} min
+
+Suggest a break after
+Eng Paus virschloen no
+
+The message waits until you leave a full screen game.
+De Message waart, bis s de aus engem Spill am Vollbild eraus bass.
+
+{0} h
+{0} h
+
+Something wrong?
+E Problem?
+
+Perkut prepares the message. You read it, then send it on GitHub.
+Perkut preparéiert de Message. Du lies en a schécks en dann op GitHub.
+
+Report
+Mellen
+
+Open the settings folder
+Astellungsdossier opmaachen
+
+Language
+Sprooch
+
+Same as Windows: {0}
+Wéi Windows: {0}
+
+Same as Windows
+Wéi Windows
+
+Theme
+Thema
+
+Your image...
+Däi Bild...
+
+{0} theme
+Thema {0}
+
+Choose an image
+Wiel e Bild
+
+This image does not open
+Dëst Bild geet net op
+
+Try a PNG or JPG image.
+Probéier mat engem PNG- oder JPG-Bild.
+
+Press...
+Dréck...
+
+PC scan
+PC-Scan
+
+Copy as image
+Als Bild kopéieren
+
+The image of your scan is copied. Paste it wherever you like.
+D'Bild vun dengem Scan ass kopéiert. Setz et an, wou s de wëlls.
+
+Cannot copy: {0}
+Kopéieren net méiglech: {0}
+
+at its best
+um Maximum
+
+1 point to improve
+1 Punkt ze verbesseren
+
+{0} points to improve
+{0} Punkten ze verbesseren
+
+Screen, graphics card, memory, drives, network and Windows
+Ecran, Grafikkaart, Späicher, Placken, Reseau a Windows
+
+Scanning...
+Scan leeft...
+
+Scan again
+Nei scannen
+
+Is your PC giving all it has?
+Gëtt däi PC alles, wat en huet?
+
+The scan compares each part to what it can do, then tells you what to change and what you gain. It takes about ten seconds. It changes nothing and sends nothing.
+De Scan vergläicht all Deel mat deem, wat et kann, a seet dir dann, wat s de ännere kanns a wat et bréngt. En dauert ongeféier zéng Sekonnen. En ännert näischt a schéckt näischt.
+
+Scan my PC
+Mäi PC scannen
+
+Everything is at its best
+Alles ass um Maximum
+
+Scanned today at {0}
+Haut um {0} gemaach
+
+Scanned yesterday at {0}
+Gëschter um {0} gemaach
+
+Scanned on {0} at {1}
+Den {0} um {1} gemaach
+
+Comfort, no effect on frame rate
+Komfort, ouni Effekt op d'Biller pro Sekonn
+
+Small effect
+Klengen Effekt
+
+Medium effect
+Mëttleren Effekt
+
+Strong effect
+Staarken Effekt
+
+Needs a part or a cable
+Brauch en Deel oder e Kabel
+
+At its best
+Um Maximum
+
+Good to know
+Gutt ze wëssen
+
+Left as you like it
+Gelooss, wéi s de wëlls
+
+Learn more
+Méi gewuer ginn
+
+Perkut Pro, in the works, will change some of these in one click.
+Perkut Pro, nach an der Maach, mécht en Deel dovu mat engem Klick.
+
+Download
+Eroflueden
+
+Skip
+Ignoréieren
+
+Track again
+Erëm kucken
+
+Cannot open: {0}
+Opmaachen net méiglech: {0}
+
+refresh rate, connection, G-SYNC
+Bildfrequenz, Uschloss, G-SYNC
+
+driver, slot, power in games
+Treiber, Steckplaz, Leeschtung am Spill
+
+speed, power, heat
+Vitess, Energie, Hëtzt
+
+amount, speed, dual channel
+Quantitéit, Vitess, Dual Channel
+
+SSD, free space, health
+SSD, fräi Plaz, Zoustand
+
+cable or Wi-Fi, router response
+Kabel oder WLAN, Äntwert vum Router
+
+Game Mode, recording, restart
+Spillmodus, Opnam, Neistart
+
+what is using the processor and memory
+wat de Prozessor an de Späicher besetzt
+
+Time spent in the foreground over the last 7 days.
+Zäit am Virdergrond an de leschte 7 Deeg.
+
+Nothing yet. Time counts as soon as you open a game from your list.
+Nach näischt. D'Zäit zielt, soubal s de e Spill aus denger Lëscht opméchs.
+
+This week
+Dës Woch
+
+In total
+Am Ganzen
+
+Windows antivirus
+Den Antivirus vu Windows
+
+Windows Search
+D'Sich vu Windows
+
+Windows Update
+Windows Update
+
+A Windows service
+E Service vu Windows
+
+File Explorer
+Den Explorer vu Windows
+
+A virtual machine
+Eng virtuell Maschinn
+
+Windows
+Windows
+
+Windows display
+Den Affichage vu Windows
+
+then {0}
+dann {0}
+
+then {0} more
+dann {0} aner
+
+{0} GB of memory
+{0} GB Späicher
+
+Screen
+Ecran
+
+Graphics card
+Grafikkaart
+
+Processor
+Prozessor
+
+Memory
+Späicher
+
+Drives
+Placken
+
+Network
+Reseau
+
+Open programs
+Programmer, déi op sinn
+
+Screen refresh rate
+Bildfrequenz vum Ecran
+
+{0} of {1} Hz
+{0} vun {1} Hz
+
+Your screen shows {0} frames per second. It can show {1}.
+Däin Ecran weist {0} Biller pro Sekonn. E kann der {1} weisen.
+
+Settings > Display > Advanced display: pick the highest refresh rate.
+Astellungen > System > Ecran > Erweiderten Affichage: Wiel déi héchst Frequenz.
+
+Screen plugged into the graphics card
+Ecran un der Grafikkaart ugeschloss
+
+yes
+jo
+
+no
+nee
+
+It is connected to the processor's own chip ({0}), not to your {1}.
+En hänkt um Chip vum Prozessor ({0}), net un denger {1}.
+
+At the back of the PC, plug the screen cable into the graphics card, not the motherboard.
+Stiech de Kabel vum Ecran hannen um PC an d'Grafikkaart, net an de Motherboard.
+
+G-SYNC or FreeSync
+G-SYNC oder FreeSync
+
+on [actif]
+un
+
+off [coupé]
+aus
+
+It is off. The screen and the card run at different paces: the picture tears or stutters.
+Et ass aus. Den Ecran an d'Kaart hunn net dee selwechte Rhythmus: D'Bild räisst oder ruckelt.
+
+Turn on FreeSync or Adaptive-Sync in the screen's own menu, then G-SYNC in the NVIDIA Control Panel.
+Schalt FreeSync oder Adaptive-Sync am Menü vum Ecran un, dann G-SYNC am NVIDIA Control Panel.
+
+Graphics driver
+Treiber vun der Grafikkaart
+
+missing
+feelt
+
+from {0}
+vum {0}
+
+Windows is using a fallback driver. Games run very badly with it.
+Windows benotzt en Ersatztreiber. Spiller lafen domat ganz schlecht.
+
+It is from {0}. Makers release a new one for every big game.
+En ass vum {0}. D'Hiersteller brénge fir all grousst Spill en neien eraus.
+
+Get the latest from the maker's website, then restart.
+Lued dee leschten um Site vum Hiersteller erof a start nei.
+
+Games on the powerful graphics card
+Spiller op der staarker Grafikkaart
+
+set
+agestallt
+
+to set
+anzestellen
+
+Your PC has two graphics chips, and Windows picks one by itself for: {0}.
+Däi PC huet zwee Grafikchippen, a Windows wielt selwer fir: {0}.
+
+Settings > Display > Graphics: add the game, then choose High performance.
+Astellungen > System > Ecran > Grafik: Setz d'Spill derbäi a wiel „Héich Leeschtung“.
+
+NVIDIA: maximum performance in games
+NVIDIA: maximal Leeschtung am Spill
+
+In light games, the card lowers its clock speed. To set for: {0}.
+A liichte Spiller setzt d'Kaart hiren Takt erof. Anzestelle fir: {0}.
+
+NVIDIA App > Graphics > the game > Power management mode: prefer maximum performance.
+NVIDIA App > Grafik > d'Spill > Energieverwaltung: maximal Leeschtung.
+
+Graphics card slot
+Steckplaz vun der Grafikkaart
+
+x{0} of x{1}
+x{0} vun x{1}
+
+It uses 1 lane instead of {0}. In recent games, it waits for its data.
+Si benotzt 1 Lane amplaz {0}. An neie Spiller waart se op hir Daten.
+
+It uses {0} lanes instead of {1}. In recent games, it waits for its data.
+Si benotzt {0} Lanen amplaz {1}. An neie Spiller waart se op hir Daten.
+
+With the PC off, move it to the long slot closest to the processor. An SSD can also take some of its lanes: the motherboard manual tells you.
+Setz se, wann de PC aus ass, an déi laang Steckplaz, déi am nootsten um Prozessor ass. Och eng SSD kann hir Lanen ewechhuelen: Dat steet am Handbuch vum Motherboard.
+
+It is off. The processor sees the card's memory in small pieces, and some games lose a few frames per second.
+Et ass aus. De Prozessor gesäit de Späicher vun der Kaart a klenge Stécker, a verschidde Spiller verléieren doduerch e puer Biller pro Sekonn.
+
+In the BIOS, turn on Above 4G Decoding, then Resizable BAR (Smart Access Memory with AMD). If there is nothing, your motherboard does not allow it.
+Schalt am BIOS „Above 4G Decoding“ un, dann „Resizable BAR“ („Smart Access Memory“ bei AMD). Wann näischt do ass, kann däi Motherboard dat net.
+
+Hardware GPU scheduling
+GPU-Planung duerch d'Hardware
+
+on [active]
+un
+
+after the next restart
+nom nächsten Neistart
+
+off [coupée]
+aus
+
+It is off. The card then relies on the processor to organise its work, and DLSS frame generation does not work.
+Si ass aus. D'Kaart brauch dann de Prozessor, fir hir Aarbecht z'organiséieren, an d'Bildgeneratioun vun DLSS funktionéiert net.
+
+Settings > Display > Graphics > Default settings: turn it on, then restart.
+Astellungen > System > Ecran > Grafik > Standardastellungen: Schalt se un a start nei.
+
+Power mode
+Energiemodus
+
+performance
+Leeschtung
+
+on battery
+op der Batterie
+
+power saver
+Energie spueren
+
+balanced
+equilibréiert
+
+On battery, a laptop holds back its power to last longer.
+Op der Batterie hält e Laptop Leeschtung zréck, fir méi laang ze halen.
+
+Windows is saving power and slowing the processor down.
+Windows spuert Energie a bremst de Prozessor.
+
+In balanced mode, the processor takes a moment to get back to full speed.
+Am equilibréierte Modus brauch de Prozessor e Moment, bis en erëm voll leeft.
+
+Plug in the charger, then scan again.
+Stiech de Chargeur an a scan nei.
+
+Settings > System > Power: choose Best performance.
+Astellungen > System > Energie: Wiel „Bescht Leeschtung“.
+
+Processor at full speed
+Prozessor mat voller Vitess
+
+Windows limits it to {0}%. It loses its turbo speed.
+Windows limitéiert en op {0} %. E verléiert säin Turbo.
+
+Processor power management > Maximum processor state: 100%.
+Energieverwaltung vum Prozessor > Maximalen Zoustand vum Prozessor: 100 %.
+
+Processor slowdowns
+Gebremste Prozessor
+
+none in 7 days
+ni a 7 Deeg
+
+{0} in 7 days
+{0}-mol a 7 Deeg
+
+In 7 days, the motherboard slowed it down {0} times. It is often heat, or a charger that is too weak.
+A 7 Deeg huet de Motherboard en {0}-mol gebremst. Dacks ass et d'Hëtzt oder e Chargeur, deen ze schwaach ass.
+
+Clean out the dust and check that the fans spin. On a laptop, play with the original charger.
+Maach de Stëbs aus dem PC a kuck, ob d'Ventilatoren dréien. Spill um Laptop mam Original-Chargeur.
+
+Amount of memory
+Quantitéit u Späicher
+
+{0} GB is tight for recent games. The rest spills onto the drive, which is much slower.
+{0} GB si knapps fir nei Spiller. De Rescht geet op d'Plack, déi vill méi lues ass.
+
+Aim for 16 GB, as two sticks. Until then, close your browser before you play.
+Zil: 16 GB mat zwee Rigelen. Maach bis dohin däi Browser zou, ier s de spills.
+
+Memory speed
+Vitess vum Späicher
+
+{0} of {1} MT/s
+{0} vun {1} MT/s
+
+It runs at {0} MT/s. Your sticks are made for {1}.
+E leeft mat {0} MT/s. Deng Rigele si fir {1} gemaach.
+
+In the BIOS, turn on the XMP, DOCP or EXPO profile. If there is none, your motherboard does not allow it.
+Schalt am BIOS de Profil XMP, DOCP oder EXPO un. Wann et keen gëtt, kann däi Motherboard dat net.
+
+Dual channel memory
+Späicher am Dual Channel
+
+a single stick
+nëmmen ee Rigel
+
+same channel
+selwechte Kanal
+
+With a single stick, memory has half the bandwidth.
+Mat nëmmen engem Rigel huet de Späicher nëmmen déi hallef Bandbreet.
+
+Your sticks share the same channel, so memory has half the bandwidth.
+Deng Rigelen hänken um selwechte Kanal: De Späicher huet nëmmen déi hallef Bandbreet.
+
+Add a second identical stick, if a slot is free.
+Setz en zweeten, gläiche Rigel derbäi, wann eng Plaz fräi ass.
+
+Move one stick. The motherboard manual shows the right slots, often the 2nd and 4th.
+Setz e Rigel ëm. D'Handbuch vum Motherboard weist déi richteg Plazen, dacks déi 2. an déi 4.
+
+Page file
+Auslagerungsfichier
+
+It is off. A game can close suddenly when memory is full.
+En ass aus. E Spill ka sech op eemol zoumaachen, wann de Späicher voll ass.
+
+Advanced > Virtual memory > Change: tick automatic management.
+Erweidert > Virtuelle Späicher > Änneren: Kräiz déi automatesch Verwaltung un.
+
+Windows on an SSD
+Windows op enger SSD
+
+hard drive
+Festplack
+
+Windows is on a hard drive. The whole PC waits for it, at startup and in games.
+Windows ass op enger Festplack. De ganze PC waart op si, beim Start an am Spill.
+
+A 500 GB SSD is enough. Many makers provide the tool that copies Windows onto it.
+Eng SSD mat 500 GB geet duer. Vill Hiersteller liwweren de Programm mat, deen Windows drop kopéiert.
+
+Games on an SSD
+Spiller op enger SSD
+
+{0} on a hard drive
+{0} op enger Festplack
+
+On a hard drive: {0}. Loading is slow and the picture can stutter.
+Op enger Festplack: {0}. D'Luede dauert laang an d'Bild ka ruckelen.
+
+In Steam: right-click the game > Properties > Installed files > Move install folder. Elsewhere, reinstall it on the SSD.
+A Steam: Rietsklick op d'Spill > Eegeschaften > Installéiert Fichieren > Dossier réckelen. Soss installéier et nei op der SSD.
+
+Free space on the Windows drive
+Fräi Plaz op der Plack vu Windows
+
+{0} of {1} GB
+{0} vun {1} GB
+
+Only {0} GB left. When almost full, an SSD slows down and updates fail.
+Et bleiwen nach {0} GB. Bal voll gëtt eng SSD méi lues an d'Updates klappen net.
+
+Settings > System > Storage: Windows suggests what to remove.
+Astellungen > System > Späicher: Windows schléit vir, wat ewech kann.
+
+Drive health
+Zoustand vun de Placken
+
+good
+gutt
+
+at risk
+a Gefor
+
+Windows reports a problem with: {0}.
+Windows mellt e Problem bei: {0}.
+
+Copy your important files somewhere else right away, then replace this drive.
+Kopéier deng wichteg Fichieren direkt soss anzwousch hin an ersetz dann dës Plack.
+
+Wired connection
+Verbindung iwwer Kabel
+
+cable
+Kabel
+
+You play over Wi-Fi. Your ping can jump as soon as someone else uses it.
+Du spills iwwer WLAN. De Ping ka sprangen, soubal een aneren et benotzt.
+
+Run a cable to the router. Too far? Powerline adapters use your power sockets.
+Zéi e Kabel bis bei de Router. Ze wäit? Powerline-Adapter benotzen d'Steckdousen.
+
+Network cable speed
+Vitess vum Reseaukabel
+
+{0} Gbps
+{0} Gbit/s
+
+{0} Mbps
+{0} Mbit/s
+
+The cable or the port tops out at {0} Mbps. Downloads drag on.
+De Kabel oder de Stecker packt héchstens {0} Mbit/s. D'Downloads zéie sech.
+
+Try another cable, marked Cat 5e or Cat 6.
+Probéier en anere Kabel, op deem Cat 5e oder Cat 6 steet.
+
+Router response
+Äntwert vum Router
+
+{0} ms, 1 lost
+{0} ms, 1 verluer
+
+{0} ms, {1} lost
+{0} ms, {1} verluer
+
+It takes up to {0} ms to answer. Online, that makes games jumpy.
+E brauch bis zu {0} ms fir z'äntweren. Online ruckelt et dann.
+
+It takes up to {0} ms to answer and loses 1 message out of {1}. Online, that makes games jumpy.
+E brauch bis zu {0} ms fir z'äntweren a verléiert 1 Message op {1}. Online ruckelt et dann.
+
+It takes up to {0} ms to answer and loses {1} messages out of {2}. Online, that makes games jumpy.
+E brauch bis zu {0} ms fir z'äntweren a verléiert {1} Messagen op {2}. Online ruckelt et dann.
+
+Play with a cable, or move closer to the router and use its 5 GHz Wi-Fi.
+Spill mat engem Kabel, oder géi méi no bei de Router an huel säi 5-GHz-WLAN.
+
+Windows Game Mode
+Spillmodus vu Windows
+
+It is off. It keeps Windows from installing a driver or restarting during a match.
+En ass aus. E verhënnert, datt Windows matzen an der Partie en Treiber installéiert oder nei start.
+
+Settings > Gaming > Game Mode: turn it on.
+Astellungen > Spiller > Spillmodus: Schalt en un.
+
+Optimizations for windowed games
+Optiméierung fir Spiller an der Fënster
+
+They are off. They reduce display lag for DirectX 10 and 11 games in a window.
+Si ass aus. Si reduzéiert de Retard um Ecran bei DirectX-10- an DirectX-11-Spiller an der Fënster.
+
+Settings > Display > Graphics > Default settings: turn them on.
+Astellungen > System > Ecran > Grafik > Standardastellungen: Schalt se un.
+
+Constant video recording
+Stänneg Videoopnam
+
+Windows is always filming your games, just in case. The graphics card and the drive work for nothing.
+Windows filmt deng Partien déi ganzen Zäit, fir all Fall. D'Grafikkaart an d'Plack schaffe fir näischt.
+
+Settings > Gaming > Captures: turn off Record what happened.
+Astellungen > Spiller > Opnamen: Schalt „Ophuelen, wat geschitt ass“ aus.
+
+Sticky Keys shortcut
+Tastekombinatioun fir Sticky Keys
+
+Pressing Shift five times opens a Windows message, even during a match.
+Fënnef Mol op Shift mécht eng Windows-Fënster op, och matzen an der Partie.
+
+Settings > Accessibility > Keyboard > Sticky keys: turn off the keyboard shortcut.
+Astellungen > Accessibilitéit > Tastatur > Sticky Keys: Schalt d'Tastekombinatioun aus.
+
+Last restart
+Leschten Neistart
+
+pending
+steet aus
+
+today or yesterday
+haut oder gëschter
+
+1 day ago
+virun 1 Dag
+
+{0} days ago
+virun {0} Deeg
+
+Windows is waiting for a restart to finish an update.
+Windows waart op en Neistart, fir en Update fäerdeg ze maachen.
+
+The PC has not restarted for {0} days. Shut down does not count: Windows then keeps part of its memory.
+De PC gouf zanter {0} Deeg net nei gestart. „Ausschalten“ zielt net: Windows behält dann en Deel vu sengem Späicher.
+
+Start menu > Power > Restart.
+Startmenü > Un/Aus > Nei starten.
+
+Windows suggestions and ads
+Virschléi a Reklamme vu Windows
+
+off [coupées]
+aus
+
+on [actives]
+un
+
+On: {0}.
+Un: {0}.
+
+Settings > Privacy & security > General, then System > Notifications.
+Astellungen > Dateschutz a Sécherheet > Allgemeng, dann System > Notifikatiounen.
+
+Memory integrity
+Späicherintegritéit
+
+It protects Windows and can cost a few frames per second. Keep it: some online games require it.
+Si schützt Windows a kann e puer Biller pro Sekonn kaschten. Behal se: Verschidden Online-Spiller verlaangen se.
+
+It is a Windows protection. Some online games require it.
+Dat ass e Schutz vu Windows. Verschidden Online-Spiller verlaangen en.
+
+Pointer precision
+Zeigerpräzisioun
+
+The mouse goes further when you move it fast. For shooters, many players turn it off: up to you.
+D'Maus geet méi wäit, wann s de se séier beweegs. A Shooter schalten der vill dat aus: Du entscheeds.
+
+The mouse always moves the same way, as many prefer in shooters.
+D'Maus beweegt sech ëmmer gläich, wéi vill Leit et a Shooter gär hunn.
+
+Processor free before playing
+Fräie Prozessor virum Spillen
+
+{0}% free
+{0} % fräi
+
+{0}% is already in use, with no game: {1}.
+{0} % si scho besat, ganz ouni Spill: {1}.
+
+Let updates and scans finish, then close what you do not need.
+Looss d'Updates an d'Analyse fäerdeg ginn, a maach dann zou, wat s de net brauchs.
+
+Memory free before playing
+Fräie Späicher virum Spillen
+
+{0} of {1}
+{0} vun {1}
+
+Only {0} left with no game. The biggest: {1}.
+Et bleiwen nach {0}, ganz ouni Spill. Déi hongregst: {1}.
+
+Close the ones you do not need while playing.
+Maach déi zou, déi s de beim Spillen net brauchs.
+
+Startup programs
+Programmer beim Start
+
+1 program
+1 Programm
+
+{0} programs
+{0} Programmer
+
+These can wait until you open them: {0}.
+Dës kënne waarden, bis s de se opméchs: {0}.
+
+Settings > Apps > Startup: turn them off. They stay installed.
+Astellungen > Appen > Autostart: Schalt se aus. Si bleiwen installéiert.
+
+many small programs
+vill kleng Programmer
+
+What were you doing, and what did you see? Write in your own language.
+Wat hues de gemaach, a wat hues de gesinn? Schreif an denger Sprooch.
+
+What goes with your message
+Wat mat dengem Message matgeet
+
+Your PC and what Perkut logged, without your name. Remove anything you like.
+Däi PC a wat Perkut notéiert huet, ouni däin Numm. Huel eraus, wat s de wëlls.
+
+The rest happens on GitHub, a public page: nothing is sent until you submit it there. You need a free GitHub account.
+De Rescht geschitt op GitHub, enger ëffentlecher Säit: Näischt geet fort, ier s de et do schécks. Du brauchs e gratis GitHub-Kont.
+
+Problems already reported
+Scho gemellte Problemer
+
+Copy
+Kopéieren
+
+Continue on GitHub
+Weider op GitHub
+
+Copied.
+Kopéiert.
+
+Write what happened first.
+Schreif fir d'éischt, wat geschitt ass.
+
+Your text is long: it is copied, paste it in the first box.
+Däin Text ass laang: En ass kopéiert, setz en an dat éischt Feld.
+
+Close CS2 first.
+Maach fir d'éischt CS2 zou.
+
+Close the game running in Steam first.
+Maach fir d'éischt d'Spill zou, dat mat Steam leeft.
+
+Steam will close and reopen by itself: that is where the size of CS2 is stored.
+Steam geet zou an erëm vum selwen op: Do ass d'Gréisst vun CS2 gespäichert.
+
+Close League of Legends first, including the client: it would put the old size back.
+Maach fir d'éischt League of Legends zou, och de Client: Soss kënnt déi al Gréisst zréck.
+
+Close Valorant first: it would put the old size back. The Riot client can stay open.
+Maach fir d'éischt Valorant zou: Soss kënnt déi al Gréisst zréck. De Riot-Client kann op bleiwen.
+
+{0} h {1}
+{0} h {1}
+
+Close CS2 first: its window would shift.
+Maach fir d'éischt CS2 zou: Seng Fënster géif sech réckelen.
+
+welcome page
+Begréissungssäit
+
+tips
+Tipps
+
+suggested content in Settings
+proposéierten Inhalt an den Astellungen
+
+messages in Settings
+Messagen an den Astellungen
+
+setup screen
+Ariichtungsecran
+
+targeted ads
+geziilt Reklamm

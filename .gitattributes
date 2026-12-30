@@ -1,0 +1,13 @@
+* text=auto
+*.cs text eol=lf
+*.nsi text eol=lf
+*.nsh text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.cmd text eol=crlf
+*.ico binary
+*.bmp binary
+*.webp binary
+*.png binary
+*.gif binary
+*.woff2 binary

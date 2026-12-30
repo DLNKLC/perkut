@@ -1,0 +1,1178 @@
+# Perkut, Türkçe. The English text, then its translation. {0} and {1} stand for names and numbers: keep them.
+# When one English word needs several translations, the French word comes after it in brackets.
+
+Add a game or app
+Oyun veya uygulama ekle
+
+Start your game, then come back here with Alt+Tab: it is at the top of the list.
+Oyununu başlat, sonra Alt+Tab ile buraya dön: Listenin en üstünde olur.
+
+Search
+Ara
+
+Search for a game
+Oyun ara
+
+Browse for a program...
+Program seç...
+
+Cancel
+İptal
+
+Open right now
+Şu anda açık
+
+Open, probably a game
+Açık, büyük ihtimalle bir oyun
+
+Installed on this PC
+Bu bilgisayarda yüklü
+
+Looking for installed games...
+Yüklü oyunlar aranıyor...
+
+Nothing by that name. Start your game, it will show up here.
+Bu adla bir şey yok. Oyununu başlat, burada görünür.
+
+Nothing open yet. Start your game.
+Henüz açık bir şey yok. Oyununu başlat.
+
+Programs
+Programlar
+
++ Choose an app
++ Uygulama seç
+
++ Below
++ Altına
+
+full screen for now
+şimdilik tam ekran
+
+keeps its size
+boyutunu koruyor
+
+your apps appear on top
+uygulamaların üstte duruyor
+
+{0}-inch size
+{0} inç
+
+like a {0}-inch screen
+{0} inçlik bir ekran gibi
+
+none
+yok
+
+wheel
+tekerlek
+
+mouse {0}
+fare {0}
+
+{0} points out of {1} at their best
+{1} noktadan {0} tanesi en iyi durumda
+
+{0}: {1}
+{0}: {1}
+
+My PC is at its best
+Bilgisayarım en iyi durumda
+
+My PC is at {0} points out of {1}
+Bilgisayarım {1} üzerinden {0} puan aldı
+
+How about yours?
+Ya seninki?
+
+{0} beta
+{0} beta
+
+My games and apps
+Oyunlarım ve uygulamalarım
+
+Playtime
+Oyun süresi
+
+Settings
+Ayarlar
+
++ Add a game or app
++ Oyun veya uygulama ekle
+
+Today
+Bugün
+
+Yesterday
+Dün
+
+Steam's file is not in the expected form.
+Steam dosyası beklenen biçimde değil.
+
+No Steam account found on this PC.
+Bu bilgisayarda Steam hesabı bulunamadı.
+
+Closing Steam...
+Steam kapatılıyor...
+
+Steam did not close. Close it, then try again.
+Steam kapanmadı. Kapat ve tekrar dene.
+
+Steam is reopening...
+Steam yeniden açılıyor...
+
+{0} GB
+{0} GB
+
+{0} MB
+{0} MB
+
+{0} and {1} more
+{0} ve {1} tane daha
+
+Update
+Güncelle
+
+Updating...
+Güncelleniyor...
+
+Failed, try again
+Olmadı, tekrar dene
+
+Check for updates
+Güncellemeleri denetle
+
+Checking...
+Bakılıyor...
+
+Version {0} is ready
+{0} sürümü hazır
+
+GitHub is not answering
+GitHub yanıt vermiyor
+
+Perkut is up to date
+Perkut güncel
+
+Open
+Aç
+
+Report a problem
+Sorun bildir
+
+Quit
+Çık
+
+Time for a break?
+Kısa bir mola?
+
+You have been playing for {0} straight.
+{0} süredir aralıksız oynuyorsun.
+
+{0} is calling you
+{0} seni çağırıyor
+
+Click here to go there.
+Gitmek için buraya tıkla.
+
+An update is ready. Click here to install it.
+Güncelleme hazır. Yüklemek için buraya tıkla.
+
+The taskbar will hide by itself, otherwise it would cover the bottom of the game. It comes back when you move the mouse down.
+Görev çubuğu kendiliğinden gizlenecek, yoksa oyunun alt kısmını kapatırdı. Fareyi aşağı indirince geri gelir.
+
+Change the size of {0}
+Boyutu değiştir: {0}
+
+OK
+Tamam
+
+One moment...
+Bir saniye...
+
+Done. Next time it starts, {0} will use this size.
+Tamam. {0} bir dahaki açılışta bu boyutta olacak.
+
+Not possible: {0}
+Olmadı: {0}
+
+Off: nothing happens for it.
+OFF: Bu oyun için hiçbir şey yapılmaz.
+
+Closed. Everything applies as soon as it comes to the front.
+Kapalı. Öne geldiği anda her şey uygulanır.
+
+Minimised. To keep the game visible with Alt+Tab, choose Borderless in its options.
+Simge durumunda. Oyun Alt+Tab ile görünür kalsın diye ayarlarından “Kenarlıksız” seçeneğini seç.
+
+Open, but minimised.
+Açık ama simge durumunda.
+
+Open right now.
+Şu anda açık.
+
+Open in full screen, with no room beside it.
+Tam ekran açık, yanında yer yok.
+
+Open right now, at {0}.
+Şu anda açık: {0}.
+
+Add your first game
+İlk oyununu ekle
+
+Start a game then click the button: it shows up in the list of open apps. Then choose its size on screen and the apps to put beside it.
+Bir oyun başlat ve düğmeye tıkla: Açık uygulamalar listesinde görünür. Sonra ekrandaki boyutunu ve yanına konacak uygulamaları seç.
+
+Add a game
+Oyun ekle
+
+Remove
+Kaldır
+
+Game size
+Oyunun boyutu
+
+Its place on screen
+Ekrandaki yeri
+
+Left
+Sol
+
+Centre
+Orta
+
+Right
+Sağ
+
+Free
+Serbest
+
+Dim around the game
+Oyunun çevresini karart
+
+{0}%
+%{0}
+
+Black
+Siyah
+
+While playing: the mouse stays in the game
+Maç sırasında: Fare oyunun içinde kalır
+
+In full screen: my apps on top, with Alt+Tab or a glance
+Tam ekranda: Alt+Tab veya göz atma ile uygulamalarım üstte
+
+Pause Wallpaper Engine
+Wallpaper Engine'i duraklat
+
+Full screen
+Tam ekran
+
+This week: {0}.
+Bu hafta: {0}.
+
+Apply to {0}
+Uygula: {0}
+
+Place the apps
+Uygulamaları yerleştir
+
+{0} fills the whole screen: pick a format to leave room for your apps.
+{0} tüm ekranı kaplıyor: Uygulamalarına yer açmak için bir biçim seç.
+
+Pick a format, or drag the edges of the game on the drawing.
+Bir biçim seç veya çizimde oyunun kenarlarını sürükle.
+
+{0} is still set to full screen, borderless.
+{0} hâlâ kenarlıksız tam ekranda.
+
+{0} is still set to full screen.
+{0} hâlâ tam ekranda.
+
+{0} still follows its own settings.
+{0} hâlâ kendi ayarlarını kullanıyor.
+
+{0} is still set to {1}.
+{0} hâlâ {1} boyutunda.
+
+Free place: Perkut does not move this game.
+Serbest yer: Perkut bu oyunu taşımaz.
+
+{0} will open at this size.
+{0} bu boyutta açılacak.
+
+In the game's options, choose borderless windowed to keep your apps within reach.
+Uygulamaların elinin altında olsun diye oyunun ayarlarından “Kenarlıksız pencere” seç.
+
+In the game's options, choose Windowed and {0}. Perkut puts it in place.
+Oyunun ayarlarından “Pencere” ve {0} seç. Perkut onu yerine koyar.
+
+Only {0} px left on the left, too narrow for {1}. Try another place or format.
+Solda yalnızca {0} px kalıyor, {1} için çok dar. Başka bir yer veya biçim dene.
+
+Only {0} px left on the right, too narrow for {1}. Try another place or format.
+Sağda yalnızca {0} px kalıyor, {1} için çok dar. Başka bir yer veya biçim dene.
+
+{0} needs {1} px, there are {2}. The extra edge will go behind the game.
+{0} için {1} px gerekiyor, {2} px var. Taşan kısım oyunun arkasında kalır.
+
+In place: {0}
+Yerleştirildi: {0}
+
+Choose an app on one side first.
+Önce bir tarafa uygulama seç.
+
+Nothing to place: apps closed, or not wide enough.
+Yerleştirilecek bir şey yok: Uygulamalar kapalı veya yer dar.
+
+hold “{0}” to see the sides
+yanları görmek için “{0}” tuşunu basılı tut
+
+Alt+Tab frees the mouse
+Alt+Tab fareyi serbest bırakır
+
+While playing: {0}.
+Oyunda: {0}.
+
+Remove {0}?
+{0} kaldırılsın mı?
+
+Its settings in Perkut will be lost. The game itself does not change.
+Perkut'taki ayarları silinir. Oyunun kendisi değişmez.
+
+One is missing? Open it first.
+Eksik mi var? Önce onu aç.
+
+In the works: not available to download yet. Here is what it will add.
+Üzerinde çalışılıyor: Henüz indirilemiyor. İşte getirecekleri.
+
+It will keep your games and settings. Lite stays free.
+Oyunların ve ayarların kalacak. Lite ücretsiz kalıyor.
+
+Follow the project
+Projeyi takip et
+
+The scan's settings in one click
+Taramadaki ayarlar tek tıkla
+
+Everything is set in one go, and undone in one go.
+Her şey bir kerede ayarlanır, bir kerede geri alınır.
+
+Where each hiccup comes from
+Her takılma nereden geliyor
+
+The PC, your router or the Internet: the session report tells you, with the time.
+Bilgisayar, modemin veya internet: Oyun raporu saatiyle birlikte söyler.
+
+A dashboard beside the game
+Oyunun yanında bir gösterge paneli
+
+Frames per second, temperature, memory and network. Never on top of the game.
+FPS, sıcaklık, bellek ve ağ. Asla oyunun üstünde değil.
+
+A PC that stays set up
+Ayarı bozulmayan bir bilgisayar
+
+Perkut tells you when an update changes a setting, and frees up space on the drive.
+Bir güncelleme ayar değiştirince Perkut haber verir, diskte de yer açar.
+
+Several apps per side
+Her yanda birkaç uygulama
+
+One key switches the app shown beside the game, without leaving it.
+Tek tuş, oyundan çıkmadan yandaki uygulamayı değiştirir.
+
+Start Perkut with Windows
+Perkut'u Windows ile başlat
+
+Glance: the key to hold
+Göz atma: basılı tutulacak tuş
+
+Shows the sides without leaving the game. Click to change the key, Delete for none.
+Oyundan çıkmadan yanları gösterir. Tuşu değiştirmek için tıkla, kapatmak için Delete.
+
+Tell me when a game needs me
+Bir oyun beni çağırınca haber ver
+
+When a game from the list flashes, for example when a match is found. Experimental.
+Listedeki bir oyun yanıp sönünce, örneğin maç bulununca. Deneme aşamasında.
+
+Try
+Dene
+
+A game
+Bir oyun
+
+Protect the screen: dim what is not in use
+Ekranı koru: Kullanılmayan yeri karart
+
+Outside games, from the edges, never during a video. Good for OLED.
+Oyun dışında, kenarlardan başlayarak, videoda asla. OLED için iyi.
+
+{0} min
+{0} dk
+
+Suggest a break after
+Şu süreden sonra mola öner
+
+The message waits until you leave a full screen game.
+Mesaj, tam ekran oyundan çıkmanı bekler.
+
+{0} h
+{0} sa
+
+Something wrong?
+Bir sorun mu var?
+
+Perkut prepares the message. You read it, then send it on GitHub.
+Perkut mesajı hazırlar. Sen okur, sonra GitHub'da gönderirsin.
+
+Report
+Bildir
+
+Open the settings folder
+Ayar klasörünü aç
+
+Language
+Dil
+
+Same as Windows: {0}
+Windows gibi: {0}
+
+Same as Windows
+Windows gibi
+
+Theme
+Tema
+
+Your image...
+Kendi resmin...
+
+{0} theme
+{0} teması
+
+Choose an image
+Bir resim seç
+
+This image does not open
+Bu resim açılmıyor
+
+Try a PNG or JPG image.
+PNG veya JPG bir resim dene.
+
+Press...
+Bas...
+
+PC scan
+PC taraması
+
+Copy as image
+Resim olarak kopyala
+
+The image of your scan is copied. Paste it wherever you like.
+Taramanın resmi kopyalandı. İstediğin yere yapıştır.
+
+Cannot copy: {0}
+Kopyalanamadı: {0}
+
+at its best
+en iyi durumda
+
+1 point to improve
+1 nokta iyileştirilebilir
+
+{0} points to improve
+{0} nokta iyileştirilebilir
+
+Screen, graphics card, memory, drives, network and Windows
+Ekran, ekran kartı, bellek, diskler, ağ ve Windows
+
+Scanning...
+Taranıyor...
+
+Scan again
+Yeniden tara
+
+Is your PC giving all it has?
+Bilgisayarın elinden geleni yapıyor mu?
+
+The scan compares each part to what it can do, then tells you what to change and what you gain. It takes about ten seconds. It changes nothing and sends nothing.
+Tarama her parçayı yapabildikleriyle karşılaştırır, sonra neyi değiştireceğini ve ne kazanacağını söyler. Yaklaşık on saniye sürer. Hiçbir şeyi değiştirmez ve göndermez.
+
+Scan my PC
+Bilgisayarımı tara
+
+Everything is at its best
+Her şey en iyi durumda
+
+Scanned today at {0}
+Bugün tarandı, saat {0}
+
+Scanned yesterday at {0}
+Dün tarandı, saat {0}
+
+Scanned on {0} at {1}
+{0} günü tarandı, saat {1}
+
+Comfort, no effect on frame rate
+Rahatlık, FPS'ye etkisi yok
+
+Small effect
+Küçük etki
+
+Medium effect
+Orta etki
+
+Strong effect
+Büyük etki
+
+Needs a part or a cable
+Parça veya kablo gerekiyor
+
+At its best
+En iyi durumda
+
+Good to know
+Bilmekte fayda var
+
+Left as you like it
+İstediğin gibi bırakıldı
+
+Learn more
+Daha fazla bilgi
+
+Perkut Pro, in the works, will change some of these in one click.
+Üzerinde çalışılan Perkut Pro, bunların bir kısmını tek tıkla yapacak.
+
+Download
+İndir
+
+Skip
+Yoksay
+
+Track again
+Yeniden izle
+
+Cannot open: {0}
+Açılamadı: {0}
+
+refresh rate, connection, G-SYNC
+yenileme hızı, bağlantı, G-SYNC
+
+driver, slot, power in games
+sürücü, yuva, oyunda güç
+
+speed, power, heat
+hız, güç, ısı
+
+amount, speed, dual channel
+miktar, hız, çift kanal
+
+SSD, free space, health
+SSD, boş alan, sağlık
+
+cable or Wi-Fi, router response
+kablo veya Wi-Fi, modemin yanıtı
+
+Game Mode, recording, restart
+Oyun Modu, kayıt, yeniden başlatma
+
+what is using the processor and memory
+işlemciyi ve belleği kullananlar
+
+Time spent in the foreground over the last 7 days.
+Son 7 günde ön planda geçen süre.
+
+Nothing yet. Time counts as soon as you open a game from your list.
+Henüz bir şey yok. Listendeki bir oyunu açtığın anda süre sayılır.
+
+This week
+Bu hafta
+
+In total
+Toplam
+
+Windows antivirus
+Windows'un virüs koruması
+
+Windows Search
+Windows Arama
+
+Windows Update
+Windows Update
+
+A Windows service
+Bir Windows hizmeti
+
+File Explorer
+Dosya Gezgini
+
+A virtual machine
+Bir sanal makine
+
+Windows
+Windows
+
+Windows display
+Windows görüntüsü
+
+then {0}
+sonra {0}
+
+then {0} more
+sonra {0} tane daha
+
+{0} GB of memory
+{0} GB bellek
+
+Screen
+Ekran
+
+Graphics card
+Ekran kartı
+
+Processor
+İşlemci
+
+Memory
+Bellek
+
+Drives
+Diskler
+
+Network
+Ağ
+
+Open programs
+Açık programlar
+
+Screen refresh rate
+Ekranın yenileme hızı
+
+{0} of {1} Hz
+{0} / {1} Hz
+
+Your screen shows {0} frames per second. It can show {1}.
+Ekranın saniyede {0} kare gösteriyor. {1} kare gösterebilir.
+
+Settings > Display > Advanced display: pick the highest refresh rate.
+Ayarlar > Sistem > Ekran > Gelişmiş ekran: En yüksek hızı seç.
+
+Screen plugged into the graphics card
+Ekran, ekran kartına takılı
+
+yes
+evet
+
+no
+hayır
+
+It is connected to the processor's own chip ({0}), not to your {1}.
+İşlemcinin kendi çipine bağlı ({0}), ekran kartına değil ({1}).
+
+At the back of the PC, plug the screen cable into the graphics card, not the motherboard.
+Bilgisayarın arkasında ekran kablosunu anakarta değil, ekran kartına tak.
+
+G-SYNC or FreeSync
+G-SYNC veya FreeSync
+
+on [actif]
+açık
+
+off [coupé]
+kapalı
+
+It is off. The screen and the card run at different paces: the picture tears or stutters.
+Kapalı. Ekran ile kart aynı tempoda çalışmıyor: Görüntü yırtılıyor veya takılıyor.
+
+Turn on FreeSync or Adaptive-Sync in the screen's own menu, then G-SYNC in the NVIDIA Control Panel.
+Ekranın kendi menüsünde FreeSync veya Adaptive-Sync'i aç, sonra NVIDIA Denetim Masası'nda G-SYNC'i aç.
+
+Graphics driver
+Ekran kartı sürücüsü
+
+missing
+yok
+
+from {0}
+{0} tarihli
+
+Windows is using a fallback driver. Games run very badly with it.
+Windows yedek bir sürücü kullanıyor. Oyunlar onunla çok kötü çalışır.
+
+It is from {0}. Makers release a new one for every big game.
+{0} tarihli. Üreticiler her büyük oyun için yenisini çıkarır.
+
+Get the latest from the maker's website, then restart.
+Üreticinin sitesinden en yenisini al, sonra yeniden başlat.
+
+Games on the powerful graphics card
+Oyunlar güçlü ekran kartında
+
+set
+ayarlı
+
+to set
+ayarlanacak
+
+Your PC has two graphics chips, and Windows picks one by itself for: {0}.
+Bilgisayarında iki grafik çipi var ve Windows şunlar için kendisi seçiyor: {0}.
+
+Settings > Display > Graphics: add the game, then choose High performance.
+Ayarlar > Sistem > Ekran > Grafikler: Oyunu ekle, sonra “Yüksek performans” seç.
+
+NVIDIA: maximum performance in games
+NVIDIA: oyunda en yüksek performans
+
+In light games, the card lowers its clock speed. To set for: {0}.
+Hafif oyunlarda kart hızını düşürür. Ayarlanacaklar: {0}.
+
+NVIDIA App > Graphics > the game > Power management mode: prefer maximum performance.
+NVIDIA App > Grafikler > oyun > Güç yönetimi modu: En yüksek performansı tercih et.
+
+Graphics card slot
+Ekran kartı yuvası
+
+x{0} of x{1}
+x{0} / x{1}
+
+It uses 1 lane instead of {0}. In recent games, it waits for its data.
+{0} yerine 1 hat kullanıyor. Yeni oyunlarda verilerini bekliyor.
+
+It uses {0} lanes instead of {1}. In recent games, it waits for its data.
+{1} yerine {0} hat kullanıyor. Yeni oyunlarda verilerini bekliyor.
+
+With the PC off, move it to the long slot closest to the processor. An SSD can also take some of its lanes: the motherboard manual tells you.
+Bilgisayar kapalıyken kartı işlemciye en yakın uzun yuvaya tak. Bir SSD de hatlarını alabilir: Anakartın kılavuzunda yazar.
+
+It is off. The processor sees the card's memory in small pieces, and some games lose a few frames per second.
+Kapalı. İşlemci kartın belleğini küçük parçalar halinde görüyor ve bazı oyunlar birkaç FPS kaybediyor.
+
+In the BIOS, turn on Above 4G Decoding, then Resizable BAR (Smart Access Memory with AMD). If there is nothing, your motherboard does not allow it.
+BIOS'ta “Above 4G Decoding”, sonra “Resizable BAR” (AMD'de “Smart Access Memory”) seçeneğini aç. Yoksa anakartın desteklemiyor demektir.
+
+Hardware GPU scheduling
+Donanımsal GPU zamanlaması
+
+on [active]
+açık
+
+after the next restart
+bir sonraki yeniden başlatmada
+
+off [coupée]
+kapalı
+
+It is off. The card then relies on the processor to organise its work, and DLSS frame generation does not work.
+Kapalı. Kart işlerini işlemcinin yardımıyla düzenliyor ve DLSS kare üretimi çalışmıyor.
+
+Settings > Display > Graphics > Default settings: turn it on, then restart.
+Ayarlar > Sistem > Ekran > Grafikler > Varsayılan ayarlar: Aç, sonra yeniden başlat.
+
+Power mode
+Güç modu
+
+performance
+performans
+
+on battery
+pilde
+
+power saver
+tasarruf
+
+balanced
+dengeli
+
+On battery, a laptop holds back its power to last longer.
+Dizüstü bilgisayar pilde daha uzun dayanmak için gücünü kısar.
+
+Windows is saving power and slowing the processor down.
+Windows enerji tasarrufu yapıyor ve işlemciyi yavaşlatıyor.
+
+In balanced mode, the processor takes a moment to get back to full speed.
+Dengeli modda işlemcinin tam hıza dönmesi biraz zaman alır.
+
+Plug in the charger, then scan again.
+Şarj aletini tak, sonra yeniden tara.
+
+Settings > System > Power: choose Best performance.
+Ayarlar > Sistem > Güç: “En iyi performans” seç.
+
+Processor at full speed
+İşlemci tam hızda
+
+Windows limits it to {0}%. It loses its turbo speed.
+Windows onu %{0} ile sınırlıyor. Turbo hızını kaybediyor.
+
+Processor power management > Maximum processor state: 100%.
+İşlemci güç yönetimi > En yüksek işlemci durumu: %100.
+
+Processor slowdowns
+İşlemci yavaşlamaları
+
+none in 7 days
+7 günde hiç
+
+{0} in 7 days
+7 günde {0}
+
+In 7 days, the motherboard slowed it down {0} times. It is often heat, or a charger that is too weak.
+Anakart onu 7 günde {0} kez yavaşlattı. Nedeni çoğu zaman ısı ya da zayıf bir şarj aletidir.
+
+Clean out the dust and check that the fans spin. On a laptop, play with the original charger.
+Bilgisayarın tozunu al ve fanların döndüğünü kontrol et. Dizüstünde orijinal şarj aletiyle oyna.
+
+Amount of memory
+Bellek miktarı
+
+{0} GB is tight for recent games. The rest spills onto the drive, which is much slower.
+{0} GB yeni oyunlar için az. Kalanı çok daha yavaş olan diske taşar.
+
+Aim for 16 GB, as two sticks. Until then, close your browser before you play.
+Hedef: iki modülle 16 GB. O zamana kadar oynamadan önce tarayıcını kapat.
+
+Memory speed
+Bellek hızı
+
+{0} of {1} MT/s
+{0} / {1} MT/s
+
+It runs at {0} MT/s. Your sticks are made for {1}.
+{0} MT/s hızında çalışıyor. Modüllerin {1} için yapılmış.
+
+In the BIOS, turn on the XMP, DOCP or EXPO profile. If there is none, your motherboard does not allow it.
+BIOS'ta XMP, DOCP veya EXPO profilini aç. Yoksa anakartın desteklemiyor demektir.
+
+Dual channel memory
+Çift kanallı bellek
+
+a single stick
+tek modül
+
+same channel
+aynı kanal
+
+With a single stick, memory has half the bandwidth.
+Tek modülle belleğin bant genişliği yarıya iner.
+
+Your sticks share the same channel, so memory has half the bandwidth.
+Modüllerin aynı kanalda: Belleğin bant genişliği yarıya iner.
+
+Add a second identical stick, if a slot is free.
+Boş yuva varsa aynısından ikinci bir modül ekle.
+
+Move one stick. The motherboard manual shows the right slots, often the 2nd and 4th.
+Bir modülün yerini değiştir. Anakartın kılavuzu doğru yuvaları gösterir, genelde 2. ve 4.
+
+Page file
+Disk belleği dosyası
+
+It is off. A game can close suddenly when memory is full.
+Kapalı. Bellek dolunca oyun birden kapanabilir.
+
+Advanced > Virtual memory > Change: tick automatic management.
+Gelişmiş > Sanal bellek > Değiştir: Otomatik yönetimi işaretle.
+
+Windows on an SSD
+Windows SSD'de
+
+hard drive
+sabit disk
+
+Windows is on a hard drive. The whole PC waits for it, at startup and in games.
+Windows sabit diskte. Açılışta da oyunda da tüm bilgisayar onu bekliyor.
+
+A 500 GB SSD is enough. Many makers provide the tool that copies Windows onto it.
+500 GB'lık bir SSD yeter. Çoğu üretici Windows'u kopyalayan aracı da verir.
+
+Games on an SSD
+Oyunlar SSD'de
+
+{0} on a hard drive
+{0} tanesi sabit diskte
+
+On a hard drive: {0}. Loading is slow and the picture can stutter.
+Sabit diskte: {0}. Yüklemeler uzun sürer ve görüntü takılabilir.
+
+In Steam: right-click the game > Properties > Installed files > Move install folder. Elsewhere, reinstall it on the SSD.
+Steam'de: Oyuna sağ tıkla > Özellikler > Yüklü dosyalar > Yükleme klasörünü taşı. Diğerlerinde oyunu SSD'ye yeniden yükle.
+
+Free space on the Windows drive
+Windows diskinde boş alan
+
+{0} of {1} GB
+{0} / {1} GB
+
+Only {0} GB left. When almost full, an SSD slows down and updates fail.
+{0} GB kaldı. SSD dolmaya yakınken yavaşlar ve güncellemeler başarısız olur.
+
+Settings > System > Storage: Windows suggests what to remove.
+Ayarlar > Sistem > Depolama: Windows neyin silinebileceğini önerir.
+
+Drive health
+Disklerin sağlığı
+
+good
+iyi
+
+at risk
+riskli
+
+Windows reports a problem with: {0}.
+Windows şunda sorun bildiriyor: {0}.
+
+Copy your important files somewhere else right away, then replace this drive.
+Önemli dosyalarını hemen başka bir yere kopyala, sonra bu diski değiştir.
+
+Wired connection
+Kablolu bağlantı
+
+cable
+kablo
+
+You play over Wi-Fi. Your ping can jump as soon as someone else uses it.
+Wi-Fi ile oynuyorsun. Başkası kullandığı anda ping fırlayabilir.
+
+Run a cable to the router. Too far? Powerline adapters use your power sockets.
+Modeme kadar kablo çek. Çok mu uzak? Powerline adaptörleri elektrik prizlerini kullanır.
+
+Network cable speed
+Ağ kablosunun hızı
+
+{0} Gbps
+{0} Gb/sn
+
+{0} Mbps
+{0} Mb/sn
+
+The cable or the port tops out at {0} Mbps. Downloads drag on.
+Kablo veya giriş en fazla {0} Mb/sn veriyor. İndirmeler uzuyor.
+
+Try another cable, marked Cat 5e or Cat 6.
+Üzerinde Cat 5e veya Cat 6 yazan başka bir kablo dene.
+
+Router response
+Modemin yanıtı
+
+{0} ms, 1 lost
+{0} ms, 1 kayıp
+
+{0} ms, {1} lost
+{0} ms, {1} kayıp
+
+It takes up to {0} ms to answer. Online, that makes games jumpy.
+Yanıt vermesi {0} ms'yi buluyor. Çevrim içi oyunlarda bu takılma yapar.
+
+It takes up to {0} ms to answer and loses 1 message out of {1}. Online, that makes games jumpy.
+Yanıt vermesi {0} ms'yi buluyor ve {1} mesajdan 1 tanesini kaybediyor. Çevrim içi oyunlarda bu takılma yapar.
+
+It takes up to {0} ms to answer and loses {1} messages out of {2}. Online, that makes games jumpy.
+Yanıt vermesi {0} ms'yi buluyor ve {2} mesajdan {1} tanesini kaybediyor. Çevrim içi oyunlarda bu takılma yapar.
+
+Play with a cable, or move closer to the router and use its 5 GHz Wi-Fi.
+Kabloyla oyna ya da modeme yaklaş ve 5 GHz Wi-Fi'ı kullan.
+
+Windows Game Mode
+Windows Oyun Modu
+
+It is off. It keeps Windows from installing a driver or restarting during a match.
+Kapalı. Maçın ortasında Windows'un sürücü yüklemesini veya yeniden başlamasını engeller.
+
+Settings > Gaming > Game Mode: turn it on.
+Ayarlar > Oyun > Oyun Modu: Aç.
+
+Optimizations for windowed games
+Pencereli oyunlar için iyileştirmeler
+
+They are off. They reduce display lag for DirectX 10 and 11 games in a window.
+Kapalı. Penceredeki DirectX 10 ve 11 oyunlarında görüntü gecikmesini azaltır.
+
+Settings > Display > Graphics > Default settings: turn them on.
+Ayarlar > Sistem > Ekran > Grafikler > Varsayılan ayarlar: Aç.
+
+Constant video recording
+Sürekli video kaydı
+
+Windows is always filming your games, just in case. The graphics card and the drive work for nothing.
+Windows ne olur ne olmaz diye oyunlarını sürekli kaydediyor. Ekran kartı ve disk boşuna çalışıyor.
+
+Settings > Gaming > Captures: turn off Record what happened.
+Ayarlar > Oyun > Yakalamalar: “Olanları kaydet” seçeneğini kapat.
+
+Sticky Keys shortcut
+Yapışkan tuşlar kısayolu
+
+Pressing Shift five times opens a Windows message, even during a match.
+Shift'e beş kez basmak maçın ortasında bile bir Windows penceresi açar.
+
+Settings > Accessibility > Keyboard > Sticky keys: turn off the keyboard shortcut.
+Ayarlar > Erişilebilirlik > Klavye > Yapışkan tuşlar: Klavye kısayolunu kapat.
+
+Last restart
+Son yeniden başlatma
+
+pending
+bekliyor
+
+today or yesterday
+bugün veya dün
+
+1 day ago
+1 gün önce
+
+{0} days ago
+{0} gün önce
+
+Windows is waiting for a restart to finish an update.
+Windows bir güncellemeyi bitirmek için yeniden başlatma bekliyor.
+
+The PC has not restarted for {0} days. Shut down does not count: Windows then keeps part of its memory.
+Bilgisayar {0} gündür yeniden başlatılmadı. “Kapat” sayılmaz: Windows o zaman belleğinin bir kısmını saklar.
+
+Start menu > Power > Restart.
+Başlat menüsü > Güç > Yeniden başlat.
+
+Windows suggestions and ads
+Windows önerileri ve reklamları
+
+off [coupées]
+kapalı
+
+on [actives]
+açık
+
+On: {0}.
+Açık olanlar: {0}.
+
+Settings > Privacy & security > General, then System > Notifications.
+Ayarlar > Gizlilik ve güvenlik > Genel, sonra Sistem > Bildirimler.
+
+Memory integrity
+Bellek bütünlüğü
+
+It protects Windows and can cost a few frames per second. Keep it: some online games require it.
+Windows'u korur ve birkaç FPS'ye mal olabilir. Açık bırak: Bazı çevrim içi oyunlar bunu ister.
+
+It is a Windows protection. Some online games require it.
+Bu bir Windows korumasıdır. Bazı çevrim içi oyunlar bunu ister.
+
+Pointer precision
+İşaretçi hassasiyeti
+
+The mouse goes further when you move it fast. For shooters, many players turn it off: up to you.
+Fareyi hızlı oynatınca daha uzağa gider. Nişancı oyunlarında çoğu kişi kapatır: Karar senin.
+
+The mouse always moves the same way, as many prefer in shooters.
+Fare hep aynı şekilde hareket eder; nişancı oyunlarında çoğu kişi bunu tercih eder.
+
+Processor free before playing
+Oyundan önce boş işlemci
+
+{0}% free
+%{0} boş
+
+{0}% is already in use, with no game: {1}.
+Oyun yokken bile %{0} dolu: {1}.
+
+Let updates and scans finish, then close what you do not need.
+Güncellemelerin ve taramaların bitmesini bekle, sonra gerekmeyenleri kapat.
+
+Memory free before playing
+Oyundan önce boş bellek
+
+{0} of {1}
+{0} / {1}
+
+Only {0} left with no game. The biggest: {1}.
+Oyun yokken {0} kalıyor. En çok kullananlar: {1}.
+
+Close the ones you do not need while playing.
+Oynarken gerekmeyenleri kapat.
+
+Startup programs
+Başlangıç programları
+
+1 program
+1 program
+
+{0} programs
+{0} program
+
+These can wait until you open them: {0}.
+Şunlar sen açana kadar bekleyebilir: {0}.
+
+Settings > Apps > Startup: turn them off. They stay installed.
+Ayarlar > Uygulamalar > Başlangıç: Kapat. Yüklü kalırlar.
+
+many small programs
+çok sayıda küçük program
+
+What were you doing, and what did you see? Write in your own language.
+Ne yapıyordun ve ne gördün? Kendi dilinde yaz.
+
+What goes with your message
+Mesajınla birlikte gidenler
+
+Your PC and what Perkut logged, without your name. Remove anything you like.
+Bilgisayarın ve Perkut'un notları, adın olmadan. İstediğini sil.
+
+The rest happens on GitHub, a public page: nothing is sent until you submit it there. You need a free GitHub account.
+Gerisi herkese açık bir sayfa olan GitHub'da: Orada göndermeden hiçbir şey gitmez. Ücretsiz bir GitHub hesabı gerekir.
+
+Problems already reported
+Daha önce bildirilen sorunlar
+
+Copy
+Kopyala
+
+Continue on GitHub
+GitHub'da devam et
+
+Copied.
+Kopyalandı.
+
+Write what happened first.
+Önce ne olduğunu yaz.
+
+Your text is long: it is copied, paste it in the first box.
+Metnin uzun: Kopyalandı, ilk kutuya yapıştır.
+
+Close CS2 first.
+Önce CS2'yi kapat.
+
+Close the game running in Steam first.
+Önce Steam'de açık olan oyunu kapat.
+
+Steam will close and reopen by itself: that is where the size of CS2 is stored.
+Steam kapanıp kendiliğinden yeniden açılacak: CS2'nin boyutu orada saklanır.
+
+Close League of Legends first, including the client: it would put the old size back.
+Önce League of Legends'ı kapat, istemciyi de: Yoksa eski boyutu geri getirir.
+
+Close Valorant first: it would put the old size back. The Riot client can stay open.
+Önce Valorant'ı kapat: Yoksa eski boyutu geri getirir. Riot istemcisi açık kalabilir.
+
+{0} h {1}
+{0} sa {1} dk
+
+Close CS2 first: its window would shift.
+Önce CS2'yi kapat: Penceresi kayardı.
+
+welcome page
+karşılama sayfası
+
+tips
+ipuçları
+
+suggested content in Settings
+Ayarlar'da önerilen içerik
+
+messages in Settings
+Ayarlar'daki mesajlar
+
+setup screen
+kurulum ekranı
+
+targeted ads
+hedefli reklam

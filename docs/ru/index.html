@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<!-- data-depot : « pseudo/depot » si le site n'est pas sur github.io (nom de domaine à soi). Sinon, l'adresse suffit. -->
+<html lang="ru" data-depot="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perkut, ваш ПК способен на большее</title>
+<meta name="description" content="Perkut проверяет ваш ПК, сравнивает каждую деталь с тем, на что она способна, и говорит, что изменить, чтобы играть лучше. Бесплатно, для Windows 10 и 11.">
+<link rel="canonical" href="https://dlnklc.github.io/perkut/ru/">
+<link rel="alternate" hreflang="en" href="https://dlnklc.github.io/perkut/">
+<link rel="alternate" hreflang="fr" href="https://dlnklc.github.io/perkut/fr/">
+<link rel="alternate" hreflang="de" href="https://dlnklc.github.io/perkut/de/">
+<link rel="alternate" hreflang="es" href="https://dlnklc.github.io/perkut/es/">
+<link rel="alternate" hreflang="it" href="https://dlnklc.github.io/perkut/it/">
+<link rel="alternate" hreflang="lb" href="https://dlnklc.github.io/perkut/lb/">
+<link rel="alternate" hreflang="pt" href="https://dlnklc.github.io/perkut/pt/">
+<link rel="alternate" hreflang="tr" href="https://dlnklc.github.io/perkut/tr/">
+<link rel="alternate" hreflang="ru" href="https://dlnklc.github.io/perkut/ru/">
+<link rel="alternate" hreflang="x-default" href="https://dlnklc.github.io/perkut/">
+<meta property="og:title" content="Perkut, ваш ПК способен на большее">
+<meta property="og:description" content="Perkut проверяет ваш ПК, сравнивает каждую деталь с тем, на что она способна, и говорит, что изменить, чтобы играть лучше. Бесплатно, для Windows 10 и 11.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dlnklc.github.io/perkut/ru/">
+<meta property="og:image" content="https://dlnklc.github.io/perkut/images/partage-ru.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../images/icone.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Anybody;src:url(../polices/anybody.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap}
+@font-face{font-family:Archivo;src:url(../polices/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Anybody;src:url(../polices/anybody-ext.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap;unicode-range:U+100-130,U+132-151,U+154-17F}
+@font-face{font-family:Archivo;src:url(../polices/archivo-ext.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+100-130,U+132-151,U+154-17F}
+@font-face{font-family:Anybody;src:url(../polices/cyrillique.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap;unicode-range:U+400-45F,U+490-491,U+2116}
+@font-face{font-family:Archivo;src:url(../polices/cyrillique.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+400-45F,U+490-491,U+2116}
+:root{color-scheme:light dark;--ambre:light-dark(#FFC12E,#EDAD1D);--encre:#12212B;--fond:light-dark(#FFFFFF,#101A20);--texte:light-dark(#12212B,#E9EFF2);--doux:light-dark(#4A5D69,#A3B5BF);--trait:light-dark(#C9D3D8,#33444F);--app:#16232B;--corail:#EF4E2B;--alerte:light-dark(#B8310F,#FF9A7D);--l:min(calc(100vw - 32px),1240px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.6 Archivo,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure,fieldset,dl,dd{margin:0;padding:0;border:0}ul,ol{list-style:none}
+h2{font:800 clamp(28px,3.4vw,48px)/1.08 Anybody,"Arial Black",sans-serif;font-stretch:118%;letter-spacing:-.01em;text-wrap:balance}
+h3{font-size:20px;line-height:1.3;font-weight:700}
+a{color:inherit;text-underline-offset:.18em}img{max-width:100%;display:block}
+code{font:.88em/1.5 "Cascadia Mono",Consolas,ui-monospace,monospace;overflow-wrap:anywhere}
+button{font:inherit;color:inherit;cursor:pointer}[hidden]{display:none!important}p{text-wrap:pretty}.uni{white-space:nowrap}
+:focus-visible{outline:3px solid var(--corail);outline-offset:3px}
+.bande{padding:clamp(56px,7vw,112px) calc((100% - var(--l))/2)}
+.petrole{background:var(--app);color:#E9EFF2;--doux:#A3B5BF;--trait:#33444F;--texte:#E9EFF2}
+.ambre{background:var(--ambre);color:var(--encre);--doux:#12212B;--trait:#12212B}
+.intro{max-width:62ch;margin-top:16px;color:var(--doux)}
+.bouton{display:inline-block;background:var(--encre);color:#fff;font-weight:700;text-decoration:none;padding:13px 24px;border-radius:6px}
+.bouton:hover{background:#000}.petrole .bouton{background:var(--ambre);color:var(--encre)}.petrole .bouton:hover{background:#FFD46B}
+.choix{display:inline-flex;border:2px solid var(--texte);border-radius:7px;overflow:hidden}
+.choix button{border:0;background:none;padding:0 14px;min-height:40px;font-weight:600;border-left:2px solid var(--texte);white-space:nowrap}.choix button:first-child{border-left:0}
+.choix button:hover{background:light-dark(#E8EEF1,#22343F)}.choix button[aria-pressed=true]{background:var(--texte);color:var(--fond)}
+.choix button:disabled{opacity:.35;cursor:default;background:none}.choix :focus-visible{outline-offset:-5px}
+.force{width:20px;height:18px;flex:none}.force rect{fill:var(--marque,var(--texte))}.force .non{fill:var(--trait)}
+@media(min-width:2000px){:root{--l:min(88vw,2400px)}body{font-size:19px}h3{font-size:23px}h2{font-size:60px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+
+</head>
+<body>
+<style>
+nav{display:flex;align-items:center;gap:8px 28px;padding:18px calc((100% - var(--l))/2);font-weight:600;font-size:16px}
+nav a,nav button{text-decoration:none;background:none;border:0;padding:9px 0}nav a:hover,nav button:hover{text-decoration:underline}nav .bouton{padding:11px 20px;background:var(--encre)}nav .bouton:hover{background:#000;text-decoration:none}
+nav .nom{margin-right:auto}nav .nom svg{display:block;height:27px;width:137px}nav>*{white-space:nowrap}nav select{font:inherit;color:inherit;background:none;border:0;border-bottom:2px solid;border-radius:0;padding:7px 2px;cursor:pointer;max-width:9.5em}nav select option{color:#12212B;background:#fff}
+@media(max-width:1180px){nav .menu{display:none}}
+@media(max-width:560px){nav{gap:12px;padding-block:12px;font-size:14px}nav .nom svg{height:20px;width:101px}nav .bouton{padding:9px 11px}nav select{max-width:7.4em}}
+#haut{--S:clamp(170px,35svh,560px);--j:clamp(2px,.4vw,14px)}
+.accueil{padding:clamp(18px,4.500svh,64px) calc((100% - var(--l))/2) 0}.accueil>div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px 48px;margin-top:clamp(14px,2.200svh,30px)}
+h1{font:800 clamp(39px,min(6.600vw,11.500svh),230px)/1.01 Anybody,"Arial Black",sans-serif;font-stretch:112%;letter-spacing:-.018em}
+.accueil p{font-size:clamp(18px,1.45vw,32px);line-height:1.42;text-wrap:pretty;max-width:46ch}
+.accueil .prendre{max-width:none;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;font-size:16px}
+#ligne{position:relative;height:var(--S);margin-top:148px;display:flex;gap:var(--j);padding-inline:var(--j);cursor:default;touch-action:pan-y}
+#ligne i{flex:1 1 0;background:var(--fond);position:relative;display:block;border-radius:3px 3px 0 0;transition:opacity .16s}#ligne i+.debut{margin-left:clamp(2px,.5vw,18px)}
+#ligne b{position:absolute;inset:auto 0 0;height:var(--h,0);background:var(--texte);border-radius:3px 3px 0 0;transition:height .5s cubic-bezier(.2,.8,.3,1)}#ligne b.bas{background:var(--corail)}
+#ligne.vise i:not(.vu){opacity:.42}
+#bulle{position:absolute;bottom:calc(100% + 17px);left:0;width:min(390px,calc(100vw - 32px));background:var(--encre);color:#fff;border-radius:6px;padding:10px 15px 11px;font-size:15px;line-height:1.4;transform:translateX(var(--x,16px));pointer-events:none}
+#bulle strong{display:flex;justify-content:space-between;gap:16px;font-size:16px}#bulle strong span{color:#FFC12E;text-align:right;white-space:nowrap}#bulle.bas strong span{color:#FF9A7D}#bulle p{color:#C9D6DC;margin-top:2px}
+#pointe{position:absolute;bottom:calc(100% + 8px);left:-9px;width:18px;height:10px;background:var(--encre);clip-path:polygon(0 0,100% 0,50% 100%);transform:translateX(var(--p,40px));pointer-events:none}
+#ligne.calme #bulle,#ligne.calme #pointe{transition:transform .22s cubic-bezier(.2,.8,.3,1)}
+#scan{padding-top:30px}
+.tete{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-end;justify-content:space-between}
+.tete h2{font-size:clamp(27px,2.75vw,40px);font-variant-numeric:tabular-nums}.tete .intro{margin-top:8px}
+.tete fieldset{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}.tete legend{float:left;font-weight:600;padding:0}
+#scan .legende{margin-top:22px;padding-top:16px;border-top:3px solid var(--texte);color:var(--doux)}
+#liste{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,4.500vw,72px);margin-top:28px;transition:opacity .3s}#liste.attend{opacity:.22}
+#liste li{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:3px 14px;align-content:start}#liste .force{margin-top:4px;--marque:var(--corail)}#liste h3{font-size:18px;line-height:1.45}#liste li>span{font-weight:600;color:var(--alerte);text-align:right;line-height:1.55}
+#liste p{grid-column:2/4;color:var(--doux);line-height:1.5}#liste p+p{color:var(--texte)}
+#tous{margin-top:28px;background:none;border:2px solid var(--texte);border-radius:7px;padding:9px 18px;font-weight:600}#tous:hover{background:light-dark(#E8EEF1,#22343F)}
+@media(max-width:900px){#liste{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){h1 br{display:none}h1{text-wrap:balance}#ligne{margin-top:142px}#haut{--S:clamp(150px,27svh,240px)}.tete fieldset,.tete .choix{width:100%}.tete .choix button{flex:1 1 auto;padding:0 6px}}
+@media(min-width:2000px){#liste{grid-template-columns:repeat(4,minmax(0,1fr))}.tete h2{font-size:56px}#ligne{margin-top:190px}#bulle{width:460px;font-size:19px}#bulle strong{font-size:21px}#liste h3{font-size:21px}}
+</style>
+<header class="ambre" id="haut">
+<nav>
+  <a class="nom" href="#haut" aria-label="Perkut"><svg viewBox="0 0 512 101" aria-hidden="true"><path fill="#12212B" d="M2 100H28V74H43Q60 74 61 62Q63 50 63 37Q63 24 61 12Q60 0 43 0H2ZM28 55V19H33Q36 19 36 22Q37 26 37 37Q37 48 36 52Q36 55 33 55Z M78 100H123V81H105V59H122V40H105V19H123V0H78Z M139 100H165V58H180Q197 58 198 49Q200 40 200 30Q200 21 199 10Q197 0 181 0H139ZM175 100H201L192 52L167 54ZM165 42V19H171Q173 19 173 22Q174 25 174 30Q174 36 173 39Q173 42 171 42Z M225 100H264V59L316 100H362L300 50L362 0H315L264 41V0H225Z M410 100Q426 100 434 95Q441 90 441 77V0H414V74Q414 78 414 80Q412 82 410 82Q407 82 406 80Q405 78 405 74V0H379V77Q379 90 386 95Q393 100 410 100Z M471 100H497V19H510V0H457V19H471Z"/></svg></a>
+  <a class="menu" href="#scan">Проверка</a>
+  <a class="menu" href="#large">Широкий экран</a>
+  <a class="menu" href="#difference">В чём отличие</a>
+  <a class="menu" href="#pro">Lite и Pro</a>
+  <a class="menu" data-lien="depot" href="#versions" hidden>GitHub</a>
+  <select id="langue" aria-label="Language"><option lang="en" value="../index.html">English</option><option lang="fr" value="../fr/index.html">Français</option><option lang="de" value="../de/index.html">Deutsch</option><option lang="es" value="../es/index.html">Español</option><option lang="it" value="../it/index.html">Italiano</option><option lang="lb" value="../lb/index.html">Lëtzebuergesch</option><option lang="pt" value="../pt/index.html">Português</option><option lang="tr" value="../tr/index.html">Türkçe</option><option lang="ru" value="../ru/index.html" selected>Русский</option></select>
+  <a class="bouton" data-lien="setup" href="#installer">Скачать</a>
+</nav>
+<div class="accueil">
+  <h1>Ваш ПК способен <br>на большее.</h1>
+  <div>
+    <p>Perkut проверяет ваш ПК, сравнивает каждую деталь с тем, на что она способна, и говорит, что изменить, чтобы играть лучше.</p>
+    <p class="prendre"><a class="bouton" data-lien="setup" href="#installer">Скачать Perkut Lite</a> Бесплатно, Windows 10 и 11, девять языков</p>
+  </div>
+</div>
+<div id="ligne" role="img" aria-label="Scan"><div id="bulle"></div><div id="pointe"></div></div>
+</header>
+<main>
+<section class="bande" id="scan">
+  <div class="tete">
+    <div><h2 id="note">21 из 29 пунктов на максимуме</h2>
+      <p class="intro" id="pc-essai"></p></div>
+    <fieldset><legend>Попробуйте на</legend><div class="choix" id="pcs"></div></fieldset>
+  </div>
+  <p class="legende">По столбику на каждый пункт проверки. Чем он шире, тем важнее в играх. Чем выше, тем лучше используется деталь.</p>
+  <ul id="liste"></ul>
+  <button id="tous" type="button" aria-expanded="false" aria-controls="liste"></button>
+</section>
+<style>
+#difference ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(32px,3.600vw,56px) clamp(24px,3.600vw,64px);margin-top:clamp(32px,4vw,56px)}
+#difference li{border-top:4px solid var(--ambre);padding-top:16px}#difference h3{font:800 clamp(21px,1.900vw,27px)/1.16 Anybody,"Arial Black",sans-serif;font-stretch:104%;text-wrap:balance}#difference li p{margin-top:10px;color:var(--doux)}
+@media(max-width:900px){#difference ul{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){#difference ul{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:2000px){#difference h3{font-size:33px}}
+</style>
+<section class="bande petrole" id="difference">
+  <h2>Не очередной бустер</h2>
+  <ul>
+    <li><h3>ПК и экран, одно приложение</h3>
+      <p>Оно проверяет ваш компьютер и ставит игру в нужный размер на широком экране. Установщик весит около 400 КБ.</p></li>
+    <li><h3>Измерения, а не обещания</h3>
+      <p>Никаких «+50 % кадров в секунду». Вы видите, что даёт каждая деталь, что она могла бы дать и важно ли это.</p></li>
+    <li><h3>Ничего не прячется в Windows</h3>
+      <p>Ни драйвера, ни виртуального экрана. Lite никогда не просит прав администратора и работает и в Windows 10, и в Windows 11.</p></li>
+    <li><h3>Ничего за вашей спиной</h3>
+      <p>Проверка читает и ничего не меняет. По каждому пункту решаете вы, и объяснение у вас перед глазами.</p></li>
+    <li><h3>Умеет сказать «нет»</h3>
+      <p>Отключить антивирус, брандмауэр или обновления? Такого оно не предложит: выигрыш был бы мал, а защита пропала бы.</p></li>
+    <li><h3>Код, который может прочитать каждый</h3>
+      <p>Код Perkut Lite лежит на GitHub. Можно проверить, что он делает, и даже собрать его самому.</p></li>
+  </ul>
+</section>
+<style>
+.duo{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,4.500vw,72px);align-items:center}
+.duo.envers{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}
+.duo h2{font-size:clamp(28px,2.7vw,40px)}.duo p{color:var(--doux);margin-top:16px}
+.capture{border-radius:9px;overflow:hidden;border:1px solid #33444F;background:#1C1F21}
+.capture figcaption{font-size:14px;line-height:34px;padding:0 14px;color:#C3CDD2;display:flex;align-items:center;gap:9px}.capture figcaption svg{width:17px;height:17px}
+.capture figcaption i{margin-left:auto;font-style:normal;color:#8D9BA3}
+.capture img{width:100%;height:auto}
+#regarde{margin-top:clamp(48px,6vw,88px);border-top:3px solid var(--texte);padding-top:22px}
+#regarde>div{display:flex;flex-wrap:wrap;gap:10px 34px;justify-content:space-between;align-items:baseline}#regarde dl{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px;color:var(--doux)}#regarde dl div{display:flex;align-items:center;gap:9px}
+#pieces{columns:4;column-gap:clamp(24px,3vw,48px);margin-top:26px}#pieces>li{break-inside:avoid;padding-bottom:26px}#pieces h4{margin:0 0 8px;font-size:17px;line-height:1.4}#pieces li li{display:flex;gap:11px;font-size:15px;line-height:1.4;color:var(--doux);padding:4px 0}
+@media(max-width:1100px){#pieces{columns:2}}
+@media(max-width:900px){.duo,.duo.envers{grid-template-columns:minmax(0,1fr)}.duo.envers>figure{order:2}}
+@media(max-width:600px){.capture{margin-inline:-16px;border-radius:0;border-inline:0}.capture picture{display:block;overflow-x:auto}.capture img{width:580px;max-width:none}#pieces{columns:1}}
+@media(min-width:2000px){#pieces{columns:8}.duo h2{font-size:52px}}
+</style>
+<section class="bande" id="methode">
+  <div class="duo">
+    <div>
+      <h2>Ваш ПК сравнивается с самим собой</h2>
+      <p>Нет настройки, которая подходит всем. Поэтому Perkut смотрит, что ваши детали дают и что могли бы дать: экран на 165 Гц, оставшийся на 60, видеокарта, застрявшая на четырёх линиях, игра на самом медленном диске, кабель не в том разъёме.</p>
+      <p>Всё отсортировано по эффекту: сильный, средний или слабый. Если пункт влияет только на удобство, это тоже сказано.</p>
+      <p>У вас есть объяснение, шаги и кнопка, которая открывает нужную страницу Windows. Если нужно купить деталь, вы узнаете об этом заранее.</p>
+    </div>
+    <figure class="capture"><figcaption><svg viewBox="0 0 256 256" aria-hidden="true"><rect width="256" height="256" rx="51.2" fill="#FFC12E"/><path transform="translate(16.24 58.37)" d="M14.4 139.3H72.6V82.5L140.1 139.3H209L125.9 69.7L208.8 0H139.9L72.6 56.7V0H14.4Z" fill="#12212B"/></svg>Perkut Lite <i>Данные для примера</i></figcaption>
+      <picture><source media="(max-width:600px)" srcset="../images/scan-ru-m.webp" width="1120" height="1078"><img src="../images/scan-ru.webp" width="1600" height="1139" loading="lazy" alt="Проверка в приложении: ряд столбиков, 21 из 29 пунктов на максимуме, затем пункты для улучшения по эффекту. Частота экрана, 60 из 165 Гц, с объяснением, путём в Windows и кнопкой «Открыть»."></picture>
+    </figure>
+  </div>
+  <div id="regarde">
+    <div><h3>Всё, что оно смотрит</h3><dl id="effets"></dl></div>
+    <ul id="pieces"></ul>
+  </div>
+</section>
+<style>
+#large{background:linear-gradient(var(--ambre) calc(100% - var(--table)),var(--fond) 0);--table:0px;padding-top:clamp(40px,5vw,84px)}
+#large{--L:max(min(calc(100vw - 32px),640px),min(calc(100vw - 32px),2300px,calc((100svh - 334px)*2.1)))}
+#demo{--a:25%;--b:50%;--c:25%;--e:100%;width:var(--L);margin:auto}
+@supports(background:paint(x)) or (width:round(1px,1px)){#demo{transition:--a .4s ease,--b .4s ease,--c .4s ease}}
+@property --a{syntax:"<percentage>";inherits:true;initial-value:25%}
+@property --b{syntax:"<percentage>";inherits:true;initial-value:50%}
+@property --c{syntax:"<percentage>";inherits:true;initial-value:25%}
+.phrase{padding:4px calc((100% - var(--l))/2) 0;font-size:clamp(18px,1.72vw,24.500px);line-height:1.4;text-wrap:pretty}@media(min-width:2000px){.phrase{font-size:34px}}
+#pose{height:calc(var(--L)*.386 + var(--pied) + var(--H) + 38px);--H:max(62px,calc(var(--L)*.05));--pied:max(60px,calc(var(--L)*.045 + 14px));display:flex;flex-direction:column;justify-content:flex-end;align-items:center;margin-top:12px;position:relative}
+#ecran{width:var(--e);transition:width .4s ease}
+#ecran>*{display:flex}
+#ecran h2{height:var(--H);align-items:flex-end;font:800 28px/1.02 Anybody,"Arial Black",sans-serif;font-size:calc(var(--L)*.0375);letter-spacing:0;font-stretch:61%;white-space:nowrap}
+#ecran h2 span{overflow:visible;transition:font-stretch .4s ease,font-size .4s ease;padding-left:3px}#ecran h2 span span{display:block;padding:0;transition:none}
+#ecran h2>:nth-child(1),.cotes>:nth-child(1){width:var(--a)}#ecran h2>:nth-child(2),.cotes>:nth-child(2){width:var(--b)}#ecran h2>:nth-child(3),.cotes>:nth-child(3){width:var(--c)}
+#ecran h2>:nth-child(2){font-stretch:128%}
+.cotes{height:36px;margin-bottom:calc(var(--L)*.0045);font-size:15px;line-height:36px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cotes>*{display:flex;align-items:center;gap:9px;border-inline:2px solid;height:15px;margin:11px 0 10px;overflow:hidden}
+.cotes>*+*{border-left:0}.cotes>*::before,.cotes>*::after{content:"";flex:1;height:2px;background:currentColor}
+.cotes>.rien{visibility:hidden}
+#moniteur{position:relative;aspect-ratio:var(--r,32/9);background:#0A1115;border-radius:calc(var(--L)*.007);box-shadow:0 0 0 calc(var(--L)*.0055) #0A1115;overflow:hidden;color:#fff;background:linear-gradient(160deg,#2C4756,#1A2C37 60%)}
+#pied{height:var(--pied);width:calc(var(--L)*.3);margin:calc(var(--L)*.0055) auto 0;display:block;position:relative;z-index:2}
+#pied svg{width:100%;height:100%;display:block;overflow:visible}
+#jeu{position:absolute;inset:0 auto 0 var(--a);width:var(--b);height:100%;cursor:none;touch-action:manipulation;background:#C3D1D6}
+.cote{position:absolute;inset-block:0;padding:.5%;transition:opacity .18s;container-type:size}.gauche{left:0;width:var(--pa,var(--a))}.droite{right:0;width:var(--pc,var(--c))}
+.voile{position:absolute;inset:0;background:#000;opacity:0;transition:opacity .18s;pointer-events:none}
+.sombre .voile{opacity:.62;transition-duration:.6s}.cote.vide{visibility:hidden}.plein .cote{opacity:0;pointer-events:none}.plein.regard .cote{opacity:1}
+.fen{position:absolute;inset:3cqmin;border-radius:max(3px,1.6cqmin);overflow:hidden;font-size:clamp(5.500px,4.1cqmin,19px);line-height:1.35;display:grid;grid-template-rows:auto 1fr}
+.fen header{padding:.55em .9em;font-weight:700;display:flex;gap:.6em;align-items:center}
+.chat{background:#3A5362;color:#E9EFF2}.chat header{background:#2C4250}.chat>div{display:grid;grid-template-columns:3em 1fr}
+.rail{background:#2C4250;display:grid;gap:.6em;align-content:start;padding:.6em .5em}.rail i{aspect-ratio:1;border-radius:50%;background:#55717F}.rail i:first-child{background:#FFC12E;border-radius:30%}
+.fil{padding:.8em .9em;display:grid;gap:.85em;align-content:end;overflow:hidden}.fil li{display:grid;grid-template-columns:2em 1fr;column-gap:.7em}.fil li>i{width:2em;height:2em;border-radius:50%;grid-row:1/3}.fil b{color:#fff}
+.web{background:#F6F9FA;color:#22343F;grid-template-rows:auto auto 1fr}.web header{background:#D5DFE4;padding-block:.45em 0}.web header b{background:#F6F9FA;border-radius:.5em .5em 0 0;padding:.4em 1em}.web>i{margin:.6em .9em;height:1.7em;border-radius:1em;background:#E3EAED}
+.page{padding:.2em 1.2em 1em;display:grid;gap:.7em;align-content:start}.page strong{font-size:1.45em;line-height:1.15}.page svg{width:100%;height:auto;border-radius:.4em}
+#moniteur [hidden]{display:none}
+#table{--doux:light-dark(#4A5D69,#A3B5BF);background:var(--fond);color:var(--texte);padding:32px calc((100% - var(--l))/2) clamp(36px,4vw,64px);margin-top:-24px;position:relative}
+#table::before{content:"";position:absolute;inset:0 0 auto;height:34px;background:light-dark(#E3E9EC,#2C3E49)}
+.boutons{display:flex;flex-wrap:wrap;gap:16px 34px;justify-content:center;padding-top:26px}
+.boutons legend{float:left;padding:0 12px 0 0;line-height:44px;font-weight:600}
+.touche{position:absolute;bottom:4px;z-index:3;display:flex;align-items:flex-end;gap:12px;background:none;border:0;padding:0;font-weight:600;line-height:1.25;text-align:left;user-select:none;-webkit-user-select:none;touch-action:none}
+.touche{--loin:min(1%,calc((var(--L) - var(--l))/2));white-space:nowrap}#regard{left:var(--loin)}
+.touche kbd{flex:none;display:grid;place-items:center;width:50px;height:44px;margin-bottom:7px;border-radius:9px;background:#fff;color:#12212B;font:700 24px/1 Archivo,sans-serif;--cote:light-dark(#12212B,#6F8B99);box-shadow:0 7px 0 var(--cote),0 0 0 2px var(--cote),0 7px 0 2px var(--cote)}
+.touche>span{color:var(--encre);margin-bottom:26px}.touche:hover kbd{background:#F1F5F6}.touche:active kbd,.touche.tenu kbd{transform:translateY(5px);box-shadow:0 2px 0 var(--cote),0 0 0 2px var(--cote),0 2px 0 2px var(--cote);background:var(--ambre)}
+#etat{text-align:center;min-height:4em;padding-top:18px;color:var(--doux);max-width:70ch;margin:auto;text-wrap:balance}
+#etat.serre{color:light-dark(#B8310F,#FF9A7D);font-weight:600}
+@media(max-width:900px){#pose{--pied:calc(var(--L)*.045 + 14px);height:calc(var(--L)*.386 + var(--pied) + var(--H) + 106px)}#pied{margin-bottom:68px}#table{margin-top:-92px;padding-top:100px}.touche{bottom:-4px;align-items:center;white-space:normal}#regard{left:0;max-width:80%}.touche>span{font-size:15px;margin:0;color:var(--texte)}}
+@media(max-width:700px){.boutons{justify-content:flex-start;gap:12px 22px}.boutons fieldset{width:100%}.boutons legend{float:none;line-height:1.3;padding-bottom:6px}.choix{display:flex}.choix button{flex:1 1 auto;padding:0 6px}.cotes{font-size:13px}#etat{text-align:left;margin:0}}
+</style>
+<section class="ambre" id="large">
+<p class="phrase">У вас широкий экран? Дайте игре размер обычного экрана, а приложения держите рядом.</p>
+<div id="demo">
+  <div id="pose">
+    <div id="ecran">
+      <h2><span>Discord à gauche,</span> <span>ton jeu au centre,</span> <span>Chrome à droite.</span></h2>
+      <div class="cotes" aria-hidden="true"><span>1280 px</span><span>2560 x 1440</span><span>1280 px</span></div>
+      <div id="moniteur">
+        <canvas id="jeu" role="img" aria-label="Un petit jeu de tir sur cibles, à la taille choisie"></canvas>
+        <div class="cote gauche" aria-hidden="true">
+          <div class="fen chat"><header>Discord</header><div><div class="rail"><i></i><i></i><i></i><i></i></div>
+            <ul class="fil">
+              <li><i style="background:#E98B5F"></i><b>Nico</b><span>Одного не хватает, кто с нами?</span></li>
+              <li><i style="background:#6FB7A8"></i><b>Inès</b><span>Я, только доем</span></li>
+              <li><i style="background:#8FA8D6"></i><b>Sam</b><span>Гляньте видео, которое я скинул, прыжок выходит с первого раза</span></li>
+              <li><i style="background:#E98B5F"></i><b>Nico</b><span>Начинаем в 21:00</span></li>
+            </ul></div></div>
+          <div class="voile"></div>
+        </div>
+        <div class="cote droite" aria-hidden="true">
+          <div class="fen web"><header><b>Chrome</b></header><i></i><div class="page">
+            <strong>Как настроить чувствительность мыши</strong>
+            <svg viewBox="0 0 120 52"><rect width="120" height="52" fill="#BFD0D8"/><path d="M0 52V38l30-12 26 14 24-20 40 18v14z" fill="#8FA9B5"/><circle cx="92" cy="14" r="7" fill="#FFC12E"/><circle cx="60" cy="26" r="9" fill="#12212B"/><path d="M57 21.500l8 4.500-8 4.500z" fill="#fff"/></svg>
+            Выберите цель, развернитесь и подстраивайте, пока не попадёте на неё без поправки. Держите эту настройку неделю, прежде чем менять снова.
+          </div></div>
+          <div class="voile"></div>
+        </div>
+      </div>
+    </div>
+    <button class="touche" id="regard" type="button"><kbd>F8</kbd>Удерживайте, чтобы увидеть края</button>
+    <div id="pied" aria-hidden="true"><svg viewBox="0 0 300 50" preserveAspectRatio="none"><path d="M0 50 24 43H300L286 50Z" fill="#12212B" opacity=".18"/><path d="M128 0H172V40H128Z" fill="#1B2932"/><path d="M128 0H172V9H128Z" fill="#0A1115"/><path d="M36 47Q36 38 48 38H252Q264 38 264 47Z" fill="light-dark(#24343E,#0A1115)"/><path d="M48 38H252L250 40H50Z" fill="#4B626E"/></svg></div>
+  </div>
+</div>
+<div id="table">
+  <div class="boutons">
+    <fieldset><legend>Ваш экран</legend><div class="choix" id="ecrans-choix"><button type="button" data-e="34">34"</button><button type="button" data-e="45">45"</button><button type="button" data-e="45k">45" 5K2K</button><button type="button" data-e="49" aria-pressed="true">49"</button></div></fieldset>
+    <fieldset><legend>Размер игры</legend><div class="choix" id="formats"><button type="button">21:9</button><button type="button" aria-pressed="true">16:9</button><button type="button">4:3</button></div></fieldset>
+    <fieldset><legend>Место</legend><div class="choix" id="places"><button type="button" data-p="0">Слева</button><button type="button" data-p="1" aria-pressed="true">Центр</button><button type="button" data-p="2">Справа</button></div></fieldset>
+  </div>
+  <p id="etat" aria-live="polite"></p>
+</div>
+</section>
+<section class="bande petrole" id="taille">
+  <div class="duo envers">
+    <figure class="capture"><figcaption><svg viewBox="0 0 256 256" aria-hidden="true"><rect width="256" height="256" rx="51.2" fill="#FFC12E"/><path transform="translate(16.24 58.37)" d="M14.4 139.3H72.6V82.5L140.1 139.3H209L125.9 69.7L208.8 0H139.9L72.6 56.7V0H14.4Z" fill="#12212B"/></svg>Perkut Lite <i>Данные для примера</i></figcaption>
+      <picture><source media="(max-width:600px)" srcset="../images/jeu-ru-m.webp" width="1120" height="1078"><img src="../images/jeu-ru.webp" width="1600" height="1139" loading="lazy" alt="Страница игры: экран в масштабе, слева Discord, в центре Counter-Strike 2 в 2560 x 1440, как на 27-дюймовом экране, справа Google Chrome. Ниже: размер игры, место на экране и затемнение."></picture>
+    </figure>
+    <div>
+      <h2>Ваш экран в масштабе</h2>
+      <p>Выберите формат или потяните мышью за края игры. Приложение покажет, сколько пикселей остаётся с каждой стороны и какому размеру экрана это соответствует.</p>
+      <p>Кнопка «Применить» настраивает Counter-Strike 2, League of Legends или Valorant за вас. Для других игр приложение подскажет, что выбрать в их настройках, а затем поставит окно.</p>
+    </div>
+  </div>
+</section>
+<style>
+#partie ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(36px,4vw,64px) clamp(24px,3.2vw,56px);margin-top:clamp(32px,4vw,56px)}
+#partie li svg{width:100%;height:auto;display:block;margin-bottom:18px}#partie li p{color:var(--doux);margin-top:6px}
+@media(max-width:900px){#partie ol{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){#partie ol{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:2000px){#partie ol{grid-template-columns:repeat(6,minmax(0,1fr))}}
+</style>
+<section class="bande" id="partie">
+  <h2>Во время игры вам ничего не нужно делать</h2>
+  <ol id="film">
+    <li><h3>Вы открываете игру</h3>
+      <p>Она открывается в выбранном размере. Discord и браузер встают рядом, но только если они открыты.</p></li>
+    <li><h3>Вы играете</h3>
+      <p>Края темнеют, от 40 % до полностью чёрного. Если у вас есть Wallpaper Engine, он ставится на паузу.</p></li>
+    <li><h3>Вы хотите прочитать сообщение</h3>
+      <p>Удерживайте клавишу: края снова загораются, а вы остаётесь в игре.</p></li>
+    <li><h3>Игра занимает весь экран</h3>
+      <p>В режиме без рамки та же клавиша или Alt+Tab показывает приложения поверх игры, которая продолжается в центре.</p></li>
+    <li><h3>Матч найден</h3>
+      <p>Читали что-то другое? Появится крупное сообщение, и один клик вернёт вас в игру. Эта функция пока пробная.</p></li>
+    <li><h3>Вы закрываете игру</h3>
+      <p>Всё возвращается как было, а сеанс добавляется к вашему времени в игре за неделю.</p></li>
+  </ol>
+</section>
+<style>
+#pro table{width:100%;border-collapse:collapse;margin-top:clamp(28px,3.500vw,48px);text-align:left;border-top:3px solid var(--encre)}
+#pro th,#pro td{padding:14px 28px 14px 0;vertical-align:top;border-bottom:1px solid rgba(18,33,43,.35);width:33.3%}#pro td.oui{font-weight:600}
+#pro thead th{font:800 clamp(19px,1.700vw,26px)/1.2 Anybody,sans-serif;font-stretch:108%}
+#pro .suite{margin-top:28px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center}
+@media(max-width:600px){#pro th,#pro td{padding-right:14px;font-size:15px;line-height:1.45}#pro tbody th{width:33%}#pro td:nth-child(2){width:26%}#pro td:last-child{width:41%;padding-right:0}}
+</style>
+<section class="bande ambre" id="pro">
+  <h2>Perkut Pro, в работе</h2>
+  <p class="intro">Lite показывает, что делать. Pro сделает это за вас, а потом будет смотреть, что происходит, пока вы играете. Я ещё работаю над ней: скачивать пока нечего.</p>
+  <table>
+    <thead><tr><td></td><th scope="col">Lite</th><th scope="col">Pro, скоро</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Проверка ПК с объяснениями</th><td class="oui">Да</td><td class="oui">Да</td></tr>
+      <tr><th scope="row">Игра в нужном размере, тёмные края</th><td class="oui">Да</td><td class="oui">Да</td></tr>
+      <tr><th scope="row">Исправить найденное проверкой</th><td>Вы сами, шаг за шагом</td><td class="oui">Одним кликом. Ещё один вернёт всё как было</td></tr>
+      <tr><th scope="row">Приложения рядом с игрой</th><td>По одному на место</td><td class="oui">Несколько, с клавишей для переключения</td></tr>
+      <tr><th scope="row">Узнать, откуда фриз</th><td class="non">Нет</td><td class="oui">ПК, роутер, интернет или игра, и во сколько</td></tr>
+      <tr><th scope="row">Панель показателей рядом с игрой</th><td class="non">Нет</td><td class="oui">Кадры в секунду, температура, память, сеть</td></tr>
+      <tr><th scope="row">Программы, которые работают, пока вы играете</th><td class="non">Нет</td><td class="oui">Замедляются, потом возвращаются как были</td></tr>
+      <tr><th scope="row">После обновления изменилась настройка</th><td>Проверить снова</td><td class="oui">Pro вам сообщит</td></tr>
+      <tr><th scope="row">Место на диске</th><td>Скажет, если его мало</td><td class="oui">Уберёт вместе с вами и покажет игры, которые вы больше не открываете</td></tr>
+      <tr><th scope="row">Цвета приложения</th><td>Цвета Perkut или вашей картинки</td><td class="oui">Ещё четыре темы с рисунками</td></tr>
+      <tr><th scope="row">Код</th><td class="oui">Открыт, на GitHub</td><td>Закрыт</td></tr>
+    </tbody>
+  </table>
+  <div class="suite"><a class="bouton" data-lien="depot" href="#installer">Следить за проектом на GitHub</a><p>Там я и скажу, когда Pro будет готова.</p></div>
+</section>
+<section class="bande petrole" id="accrocs">
+  <div class="duo">
+    <div>
+      <h2>Фриз? Pro скажет, откуда он</h2>
+      <p>ПК, роутер, интернет или сама игра: у каждого будет своя строка с точным временем. Прежде чем винить видеокарту, посмотрите, не роутер ли это.</p>
+      <p>Пока вы играете, панель показателей сможет стоять рядом с игрой, как Discord. Никогда не поверх.</p>
+      <p>Эти функции включаются по одной. Они смотрят на Windows, ваш роутер и сеть, но никогда внутрь игры.</p>
+    </div>
+    <figure class="capture"><figcaption><svg viewBox="0 0 256 256" aria-hidden="true"><rect width="256" height="256" rx="51.2" fill="#FFC12E"/><path transform="translate(16.24 58.37)" d="M14.4 139.3H72.6V82.5L140.1 139.3H209L125.9 69.7L208.8 0H139.9L72.6 56.7V0H14.4Z" fill="#12212B"/></svg>Perkut Pro <i>Предпросмотр, данные для примера</i></figcaption>
+      <picture><source media="(max-width:600px)" srcset="../images/bilan-ru-m.webp" width="1120" height="1078"><img src="../images/bilan-ru.webp" width="1600" height="1139" loading="lazy" alt="Отчёт о сеансе Counter-Strike 2: в среднем 231 кадр в секунду, видеокарта 67 °C и четыре строки с фризами. ПК: 1, роутер: 0, интернет: 5, игра: 1. Вывод: сбоев интернета 5, ПК и роутер ни при чём."></picture>
+    </figure>
+  </div>
+</section>
+<style>
+#installer ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,64px);margin-top:clamp(28px,3.500vw,48px)}
+#installer li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 20px;align-content:start}#installer li>b{font:800 76px/.8 Anybody,sans-serif;font-stretch:80%;grid-row:1/3}#installer li p{color:var(--doux);margin-top:6px}#installer li strong{color:var(--texte)}
+#installer .bouton{margin-top:14px;background:var(--texte);color:var(--fond)}#attente{font-size:15px}
+#questions{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px clamp(28px,4.500vw,72px)}
+details{border-bottom:1px solid var(--trait)}details:first-child{border-top:3px solid var(--texte)}summary{cursor:pointer;font-weight:700;font-size:19px;padding:17px 40px 17px 0;list-style:none;position:relative}summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:24px;width:10px;height:10px;border:solid;border-width:0 3px 3px 0;transform:rotate(45deg)}[open]>summary::after{transform:translateY(5px) rotate(225deg)}
+details p{color:var(--doux);padding-bottom:18px;max-width:68ch}
+@media(max-width:900px){#installer ol,#questions{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="bande" id="installer">
+  <h2>Три шага, без учётной записи</h2>
+  <ol>
+    <li><b aria-hidden="true">1</b><h3>Скачайте установщик</h3>
+      <div>
+      <p><strong>Perkut-Setup.exe</strong> весит около 400 КБ. GitHub показывает рядом его <span class="uni">SHA-256</span>, чтобы можно было проверить, что это тот самый файл.</p>
+      <a class="bouton" data-lien="setup" href="#installer">Скачать для Windows</a>
+      <p id="attente">Ссылка заработает, когда этот сайт появится на GitHub.</p></div></li>
+    <li><b aria-hidden="true">2</b><h3>Пройдите предупреждение Windows</h3>
+      <div>
+      <p>Приложение не подписано: сертификат слишком дорог для маленького проекта. Поэтому Windows сообщает, что «защитила ваш компьютер». Нажмите <strong>Подробнее</strong>, затем <strong>Выполнить в любом случае</strong>. Делайте это только с файлом, взятым здесь или на странице проекта на GitHub.</p></div></li>
+    <li><b aria-hidden="true">3</b><h3>Запустите первую проверку</h3>
+      <div>
+      <p>Нажмите <strong>Проверить мой ПК</strong> и начните с пунктов с сильным эффектом. Потом добавьте игры: приложение находит игры Steam, Epic, GOG, Xbox и других магазинов.</p></div></li>
+  </ol>
+</section>
+<style>
+#change table{width:100%;border-collapse:collapse;margin-top:clamp(28px,3.500vw,48px);text-align:left;font-size:16px;border-top:3px solid var(--texte)}
+#change th,#change td{padding:15px 28px 15px 0;vertical-align:top;border-bottom:1px solid var(--trait)}#change tbody th{width:25%;font-weight:700}#change td{color:var(--doux)}#change td:nth-child(2){width:45%}#change code{color:var(--texte)}#change .ligne{display:block}
+#jamais{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,64px);margin-top:clamp(36px,4vw,56px)}#jamais p{color:var(--doux);margin-top:6px}
+@media(max-width:760px){#change thead{display:none}#change tr{display:block;border-bottom:1px solid var(--trait);padding:14px 0}#change tbody th,#change td{display:block;width:auto!important;border:0;padding:0}#change td{padding-top:4px}#jamais{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="bande petrole" id="change">
+  <h2>Что меняет приложение и где</h2>
+  <table>
+    <thead><tr><th scope="col">Настройка</th><th scope="col">Где записана</th><th scope="col">Как вернуть</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Настройки ПК</th>
+        <td>Нигде: проверка только смотрит и открывает страницу Windows, когда вы нажимаете</td>
+        <td>Вы меняете их сами, там же</td></tr>
+      <tr><th scope="row">Размер Counter-Strike 2</th>
+        <td>Параметры запуска Steam, ваши не трогаются: <code class="ligne">-sw -w 2560 -h 1440 -x 1280 -y 0</code></td>
+        <td>Рядом хранится копия файла Steam</td></tr>
+      <tr><th scope="row">Размер League of Legends</th>
+        <td>Три строки в <code>game.cfg</code>: ширина, высота и режим окна</td>
+        <td>Выберите другой размер, в приложении или в игре</td></tr>
+      <tr><th scope="row">Размер Valorant</th>
+        <td>Строки экрана в <code>GameUserSettings.ini</code></td>
+        <td>Выберите другой размер. Рядом хранится копия файла</td></tr>
+      <tr><th scope="row">Место окон</th>
+        <td>Нигде: окно перемещается, как мышью</td>
+        <td>Переместите его</td></tr>
+      <tr><th scope="row">Тёмные края</th>
+        <td>Нигде: чёрные окна спереди, сквозь которые проходят клики</td>
+        <td>Они исчезают вместе с игрой</td></tr>
+      <tr><th scope="row">Запуск вместе с Windows</th>
+        <td>Список автозагрузки, только для вашей учётной записи</td>
+        <td>Переключатель в настройках приложения</td></tr>
+    </tbody>
+  </table>
+  <div id="jamais">
+    <div><h3>Что оно не трогает</h3>
+      <p>Антивирус, брандмауэр, обновления Windows и виртуализацию. О целостности памяти оно упоминает, но не советует её отключать: некоторые онлайн-игры её требуют.</p></div>
+    <div><h3>Ваши игры</h3>
+      <p>Оно ничего в них не добавляет и не читает их память. Оно использует настройки, которые уже есть в каждой игре.</p></div>
+    <div><h3>Ваши данные</h3>
+      <p>Без вас ничего не уходит. Проверка пингует роутер, чтобы измерить его ответ, а приложение спрашивает у GitHub, есть ли версия новее. Если вы сообщаете о проблеме, вы читаете всё перед отправкой.</p></div>
+  </div>
+</section>
+<section class="bande" id="questions">
+  <h2>Вопросы</h2>
+  <div>
+    <details open><summary>Станет ли больше кадров в секунду?</summary>
+      <p>Зависит от того, что найдёт проверка. Экран, оставшийся на 60 Гц, кабель в материнской плате или ноутбук, который играет не на том графическом чипе: это чувствуется сразу. Если всё уже на максимуме, Perkut так и скажет: дальше поможет только более мощное железо.</p></details>
+    <details><summary>Могут ли меня забанить?</summary>
+      <p>Приложение не входит в игры, не читает их память и не отправляет ни нажатий, ни кликов. Оно записывает параметры, которые Steam и игры уже предлагают, и ставит окна рядом. Но решают только Valve и Riot, а Riot не проверяла Perkut: обещать за них я не могу.</p></details>
+    <details><summary>Почему две версии?</summary>
+      <p>Lite бесплатна, и её код открыт: её и можно скачать. Pro пойдёт дальше, но я ещё над ней работаю, и её код не будет опубликован. Когда она будет готова, я планирую её продавать. Lite останется бесплатной.</p></details>
+    <details><summary>С какими ПК, играми и экранами это работает?</summary>
+      <p>Проверка работает на любом ПК с Windows 10 или 11, настольном или ноутбуке. Размер игры настраивается сам в Counter-Strike 2, League of Legends и Valorant, а в других играх с небольшой вашей помощью. Больше всего от приложений рядом с игрой выигрывают широкие экраны.</p>
+      <p>Perkut опробован на моём настольном ПК с Windows 11 и 49-дюймовым экраном и на совершенно новой Windows. Ноутбуки, карты AMD и Intel и другие экраны проверены в симуляции. Если у вас что-то не так, сообщите мне из приложения: «Настройки», затем «Сообщить».</p></details>
+    <details><summary>Windows не предлагает «Выполнить в любом случае»</summary>
+      <p>На вашем ПК включено интеллектуальное управление приложениями Windows 11 (Smart App Control): оно отклоняет неподписанные приложения. Это хорошая защита, не отключайте её только ради этого приложения.</p></details>
+    <details><summary>А если размер моей игры не меняется?</summary>
+      <p>Оставьте её на весь экран, в режиме без рамки. Приложения появятся поверх, пока вы удерживаете клавишу, или по Alt+Tab.</p></details>
+    <details><summary>У меня OLED-экран, это ему поможет?</summary>
+      <p>Немного: вне игры приложение может затемнять части экрана, которые не используются уже несколько минут, кроме как во время видео. Время выбираете вы, или можно отключить.</p></details>
+    <details><summary>Как его удалить?</summary>
+      <p>Верните игры на весь экран, затем удалите Perkut через приложения Windows. Он спросит, удалить ли и ваши настройки.</p></details>
+  </div>
+</section>
+</main>
+<style>
+#versions{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px clamp(28px,4.500vw,72px);}#versions li{border-top:1px solid var(--trait);padding:18px 0}#versions p{color:var(--doux)}
+footer{border-top:1px solid #33444F;padding:36px calc((100% - var(--l))/2) 48px;font-size:15px;display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between}footer p{max-width:72ch;color:var(--doux)}footer ul{display:flex;flex-wrap:wrap;gap:4px 26px}footer li a{display:inline-block;padding:8px 0}footer .riot{font-size:13px}footer ul.langues{border-top:1px solid #33444F;padding-top:14px;width:100%}
+@media(max-width:900px){#versions{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="bande petrole" id="versions">
+  <div><h2>Что нового</h2></div>
+  <ul>
+    <li><h3>1.7</h3><p>Первая публичная версия. Приложение говорит на девяти языках. Дайте ему свою картинку, и оно возьмёт её цвета. Если что-то не так, кнопка подготовит сообщение. Когда выходит новая версия, появляется кнопка «Обновить», а файл проверяется перед установкой.</p></li>
+  </ul>
+</section>
+<footer class="petrole">
+  <p>Perkut это независимый проект, не связанный с Valve, Riot Games, Discord, Google, NVIDIA, Microsoft, Intel, AMD и другими упомянутыми марками. Их названия принадлежат их владельцам. © 2026 Perkut</p>
+  <ul><li><a href="#haut">Наверх</a></li><li><a href="#methode">Как это работает</a></li><li><a href="#large">Широкий экран</a></li><li><a href="#change">Что меняет приложение</a></li><li><a href="#pro">Lite и Pro</a></li><li><a href="#installer">Установка</a></li><li><a href="#questions">Вопросы</a></li>
+  <li data-lien="problemes" hidden><a href="#questions">Сообщить о проблеме</a></li></ul>
+  <p lang="en-US" class="riot">Perkut isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+  <ul class="langues"><li><a href="../index.html" hreflang="en" lang="en">English</a></li><li><a href="../fr/index.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../de/index.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../es/index.html" hreflang="es" lang="es">Español</a></li><li><a href="../it/index.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../lb/index.html" hreflang="lb" lang="lb">Lëtzebuergesch</a></li><li><a href="../pt/index.html" hreflang="pt" lang="pt">Português</a></li><li><a href="../tr/index.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../ru/index.html" hreflang="ru" lang="ru" aria-current="page">Русский</a></li></ul>
+</footer>
+<script>
+{
+const racine = document.documentElement, $ = i => document.getElementById(i), borne = (v, a, b) => Math.min(b, Math.max(a, v));
+const doux = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const doigt = matchMedia('(hover:none)').matches;
+const LANGUE = 'ru', TEXTES = {"{0} points out of {1} at their best":"{0} из {1} пунктов на максимуме","Needs a part or a cable.":"Нужна деталь или кабель.","Show less":"Показать меньше","Show the other {0}":"Показать остальные: {0}","{0}. Sample PC.":"{0}. ПК для примера.","{0}, for information":"{0}, для сведения","Your game in full screen,|your apps when you want.":"Игра на весь экран,|приложения когда захотите.","Your game|on the left,":"Игра|слева,","{0}|on the right.":"{0}|справа.","{0}|on the left,":"{0}|слева,","your game|on the right.":"игра|справа.","your game|in the middle,":"игра|в центре,","Full screen":"Весь экран","Only {0} px left for {1}, that is too narrow. Try another position or size.":"Для {1} остаётся только {0} px, это слишком узко. Попробуйте другое место или формат.","Hold the key: your apps come over the game.":"Удерживайте клавишу: приложения встанут поверх игры.","The game is the size of a {0}-inch screen. Tap the targets, then a side: it lights up.":"Игра размером с {0}-дюймовый экран. Нажимайте на мишени, потом на край: он загорится.","The game is the size of a {0}-inch screen. Shoot the targets, then move to a side: it lights up.":"Игра размером с {0}-дюймовый экран. Стреляйте по мишеням, потом наведите мышь на край: он загорится.","target hit":"попадание","targets hit":"попаданий","ms per target":"мс на мишень","Your game is calling":"Игра зовёт вас","Click to go there":"Нажмите для перехода","This week: 7 h 20 min":"За неделю: 7 ч 20 мин","A small target shooting game, at the chosen size":"Небольшой тир с мишенями, в выбранном размере","Screen":"Экран","Graphics card":"Видеокарта","Processor":"Процессор","Memory":"Память","Drives":"Диски","Network":"Сеть","Open programs":"Открытые программы","Comfort":"Удобство","Small effect":"Слабый эффект","Medium effect":"Средний эффект","Strong effect":"Сильный эффект","Memory integrity":"Целостность памяти","Pointer precision":"Точность указателя","Desktop":"Настольный ПК","Laptop":"Ноутбук","Older PC":"ПК постарше"};
+const T = (f, e) => LANGUE === 'fr' ? f : TEXTES[e] || e;
+const avec = (f, e, ...v) => T(f, e).replace(/\{(\d)\}/g, (_, i) => v[i]);
+// ------------------------------------------------ L'adresse du dépôt : celle du site, « pseudo.github.io/depot »
+const chez = location.hostname.match(/^([\w-]+)\.github\.io$/i);
+const depot = racine.dataset.depot || (chez ? chez[1] + '/' + (location.pathname.split('/')[1] || chez[0] + '.github.io') : '');
+if (depot) {
+  const base = 'https://github.com/' + depot;
+  for (const a of document.querySelectorAll('[data-lien=setup]')) a.href = base + '/releases/latest/download/Perkut-Setup.exe';
+  for (const a of document.querySelectorAll('[data-lien=depot]')) { a.href = base; a.hidden = false; }
+  for (const li of document.querySelectorAll('[data-lien=problemes]')) { li.firstElementChild.href = base + '/issues/new/choose'; li.hidden = false; }
+  $('attente').hidden = true;
+}
+// ------------------------------------------------ Le scan d'exemple. Les textes sont ceux de l'app.
+// POINTS : pièce, poids, titre. PC : ce que le scan a lu, hauteur, effet, mesure, puis pourquoi et comment si ça peut s'améliorer.
+const POINTS = {"frequence":[0,3,"Частота экрана"],"synchro":[0,2,"G-SYNC или FreeSync"],"branchement":[0,3,"Экран подключён к видеокарте"],"pilote":[1,2,"Драйвер видеокарты"],"deux cartes":[1,3,"Игры на мощной видеокарте"],"nvidia":[1,1,"NVIDIA: максимальная производительность в игре"],"port":[1,2,"Слот видеокарты"],"rebar":[1,1,"Resizable BAR"],"planification":[1,1,"Аппаратное планирование GPU"],"energie":[2,1,"Режим питания"],"bride":[2,3,"Процессор на полной скорости"],"freinage":[2,3,"Замедления процессора"],"memoire taille":[3,2,"Объём памяти"],"memoire vitesse":[3,2,"Скорость памяти"],"memoire canaux":[3,2,"Двухканальная память"],"echange":[3,2,"Файл подкачки"],"windows ssd":[4,3,"Windows на SSD"],"jeux ssd":[4,2,"Игры на SSD"],"place":[4,2,"Свободное место на диске Windows"],"sante":[4,3,"Состояние дисков"],"liaison":[5,2,"Подключение по кабелю"],"cable":[5,1,"Скорость сетевого кабеля"],"box":[5,2,"Ответ роутера"],"mode jeu":[6,1,"Игровой режим Windows"],"jeux en fenetre":[6,2,"Оптимизация для игр в окне"],"enregistrement":[6,2,"Постоянная запись видео"],"remanentes":[6,1,"Сочетание для залипания клавиш"],"redemarrage":[6,1,"Последняя перезагрузка"],"suggestions":[6,0,"Советы и реклама Windows"],"processeur libre":[7,2,"Свободный процессор перед игрой"],"memoire libre":[7,2,"Свободная память перед игрой"],"demarrage":[7,1,"Программы при запуске"]};
+const PC = {"tour":{"nom":["PC fixe","Desktop"],"pc":"Core i5-12400, GeForce RTX 4060, 16 ГБ памяти","bons":21,"total":29,"p":{"frequence":[36,3,"60 из 165 Гц","Ваш экран показывает 60 кадров в секунду. Он может показывать 165.","Параметры > Система > Дисплей > Расширенный дисплей: выберите самую высокую частоту.",0],"branchement":[42,3,"нет","Он подключён к чипу процессора (Intel UHD Graphics 730), а не к видеокарте (GeForce RTX 4060).","Сзади ПК подключите кабель экрана к видеокарте, а не к материнской плате.",0],"pilote":[100,2,"от 18 ноября 2026"],"nvidia":[100,1,"настроено"],"port":[100,2,"x8"],"rebar":[42,1,"выкл","Выключено. Процессор видит память видеокарты маленькими кусками, и некоторые игры теряют несколько FPS.","В BIOS включите «Above 4G Decoding», затем «Resizable BAR» (у AMD «Smart Access Memory»). Если этого нет, материнская плата это не поддерживает.",0],"planification":[100,1,"вкл"],"energie":[100,1,"производительность"],"bride":[100,3,"100 %"],"freinage":[100,3,"ни одного за 7 дней"],"memoire taille":[100,2,"16 ГБ"],"memoire vitesse":[100,2,"3200 из 3200 MT/s"],"memoire canaux":[100,2,"да"],"echange":[100,2,"вкл"],"windows ssd":[100,3,"SSD"],"jeux ssd":[42,2,"на жёстком диске: 1","На жёстком диске: Counter-Strike 2. Загрузки долгие, а картинка может дёргаться.","В Steam: правый клик по игре > Свойства > Установленные файлы > Переместить папку установки. В других случаях переустановите игру на SSD.",0],"place":[100,2,"214 из 931 ГБ"],"sante":[100,3,"хорошее"],"liaison":[100,2,"кабель"],"cable":[100,1,"1 Гбит/с"],"box":[100,2,"1 ms"],"mode jeu":[100,1,"вкл"],"jeux en fenetre":[42,2,"выкл","Выключена. Она уменьшает задержку на экране в играх DirectX 10 и 11 в окне.","Параметры > Система > Дисплей > Графика > Параметры по умолчанию: включите.",0],"enregistrement":[100,2,"выкл"],"remanentes":[42,1,"вкл","Пять нажатий Shift открывают окно Windows, даже посреди матча.","Параметры > Специальные возможности > Клавиатура > Залипание клавиш: выключите сочетание клавиш.",0],"redemarrage":[42,1,"дней назад: 12","ПК не перезагружался уже дней: 12. «Завершение работы» не считается: Windows сохраняет часть памяти.","Меню «Пуск» > Выключение > Перезагрузка.",0],"suggestions":[42,0,"вкл","Включены: страница приветствия, советы и ещё 4.","Параметры > Конфиденциальность и защита > Общие, затем Система > Уведомления.",0],"processeur libre":[100,2,"свободно 96 %"],"memoire libre":[100,2,"9,6 ГБ из 15,8 ГБ"],"demarrage":[42,2,"программ: 9","Эти могут подождать, пока вы их откроете: Epic Games Launcher, Microsoft Teams, Adobe ARM, OneDrive, EA app.","Параметры > Приложения > Автозагрузка: выключите их. Они останутся установленными.",0]}},"portable":{"nom":["Portable","Laptop"],"pc":"Core i7-13700H, GeForce RTX 4060 Laptop GPU, 16 ГБ памяти","bons":19,"total":27,"p":{"frequence":[100,3,"144 из 144 Гц"],"pilote":[100,2,"от 18 ноября 2026"],"deux cartes":[42,3,"настроить","В вашем ПК два графических чипа, и Windows сама выбирает для: Counter-Strike 2, League of Legends.","Параметры > Система > Дисплей > Графика: добавьте игру и выберите «Высокая производительность».",0],"nvidia":[100,1,"настроено"],"rebar":[100,1,"вкл"],"planification":[100,1,"вкл"],"energie":[42,2,"от батареи","От батареи ноутбук сдерживает мощность, чтобы работать дольше.","Подключите зарядку и проверьте снова.",0],"bride":[100,3,"100 %"],"freinage":[42,3,"14 за 7 дней","За 7 дней материнская плата замедляла его, раз: 14. Чаще всего это нагрев или слабая зарядка.","Почистите ПК от пыли и проверьте, крутятся ли вентиляторы. На ноутбуке играйте с родной зарядкой.",0],"memoire taille":[100,2,"16 ГБ"],"memoire vitesse":[100,2,"5600 из 5600 MT/s"],"memoire canaux":[50,2,"одна планка","С одной планкой пропускная способность памяти вдвое ниже.","Добавьте вторую такую же планку, если есть свободный слот.",1],"echange":[100,2,"вкл"],"windows ssd":[100,3,"SSD"],"jeux ssd":[100,2,"да"],"place":[100,2,"188 из 476 ГБ"],"sante":[100,3,"хорошее"],"liaison":[42,2,"Wi-Fi","Вы играете по Wi-Fi. Пинг может скакать, как только им пользуется кто-то ещё.","Протяните кабель до роутера. Слишком далеко? Адаптеры Powerline работают через розетки.",1],"box":[42,2,"9 мс, 1 потерян","Он отвечает до 84 мс и теряет 1 сообщение из 20. В сетевых играх из-за этого рывки.","Играйте по кабелю или подойдите ближе к роутеру и выберите его Wi-Fi 5 ГГц.",0],"mode jeu":[100,1,"вкл"],"jeux en fenetre":[100,2,"вкл"],"enregistrement":[100,2,"выкл"],"remanentes":[42,1,"вкл","Пять нажатий Shift открывают окно Windows, даже посреди матча.","Параметры > Специальные возможности > Клавиатура > Залипание клавиш: выключите сочетание клавиш.",0],"redemarrage":[100,1,"дней назад: 2"],"suggestions":[42,0,"вкл","Включены: страница приветствия, советы и ещё 4.","Параметры > Конфиденциальность и защита > Общие, затем Система > Уведомления.",0],"processeur libre":[100,2,"свободно 93 %"],"memoire libre":[100,2,"9,0 ГБ из 15,7 ГБ"],"demarrage":[42,1,"программ: 5","Эти могут подождать, пока вы их откроете: Microsoft Teams, Adobe ARM.","Параметры > Приложения > Автозагрузка: выключите их. Они останутся установленными.",0]}},"vieux":{"nom":["PC plus ancien","Older PC"],"pc":"Core i5-7400, GeForce GTX 1060 6GB, 8 ГБ памяти","bons":17,"total":27,"p":{"frequence":[100,3,"75 из 75 Гц"],"synchro":[42,2,"выкл","Выключено. Экран и видеокарта работают в разном ритме: картинка рвётся или дёргается.","Включите FreeSync или Adaptive-Sync в меню экрана, затем G-SYNC в Панели управления NVIDIA.",0],"branchement":[100,3,"да"],"pilote":[42,2,"от 8 сентября 2025","Он от 8 сентября 2025. Производители выпускают новый к каждой крупной игре.","Скачайте последний с сайта производителя и перезагрузите ПК.",0],"nvidia":[100,1,"настроено"],"port":[100,2,"x16"],"energie":[100,1,"производительность"],"bride":[100,3,"100 %"],"freinage":[100,3,"ни одного за 7 дней"],"memoire taille":[50,2,"8 ГБ","8 ГБ маловато для новых игр. Остальное уходит на диск, а он намного медленнее.","Лучше 16 ГБ двумя планками. А пока закрывайте браузер перед игрой.",1],"memoire vitesse":[100,2,"2400 из 2400 MT/s"],"memoire canaux":[50,2,"одна планка","С одной планкой пропускная способность памяти вдвое ниже.","Добавьте вторую такую же планку, если есть свободный слот.",1],"echange":[100,2,"вкл"],"windows ssd":[42,3,"жёсткий диск","Windows на жёстком диске. Весь ПК ждёт его, и при запуске, и в игре.","Хватит SSD на 500 ГБ. Многие производители дают программу, которая перенесёт Windows.",1],"place":[100,2,"96 из 931 ГБ"],"sante":[100,3,"хорошее"],"liaison":[100,2,"кабель"],"cable":[12,1,"100 Мбит/с","Кабель или порт выдаёт не больше 100 Мбит/с. Загрузки тянутся.","Попробуйте другой кабель с маркировкой Cat 5e или Cat 6.",1],"box":[100,2,"2 ms"],"mode jeu":[100,1,"вкл"],"jeux en fenetre":[100,2,"вкл"],"enregistrement":[42,2,"вкл","Windows всё время снимает ваши игры, на всякий случай. Видеокарта и диск работают впустую.","Параметры > Игры > Захваты: выключите «Записывать, что произошло».",0],"remanentes":[100,1,"выкл"],"redemarrage":[42,1,"дней назад: 23","ПК не перезагружался уже дней: 23. «Завершение работы» не считается: Windows сохраняет часть памяти.","Меню «Пуск» > Выключение > Перезагрузка.",0],"suggestions":[42,0,"вкл","Включены: страница приветствия, советы и ещё 4.","Параметры > Конфиденциальность и защита > Общие, затем Система > Уведомления.",0],"processeur libre":[100,2,"свободно 91 %"],"memoire libre":[72,2,"2,3 ГБ из 8,0 ГБ","Без игры остаётся 2,3 ГБ. Самые прожорливые: Google Chrome 1,9 Go, Discord 480 Mo, Steam 390 Mo.","Закройте те, что не нужны во время игры.",0],"demarrage":[42,2,"программ: 11","Эти могут подождать, пока вы их откроете: Epic Games Launcher, Microsoft Teams, Adobe ARM, OneDrive и ещё 2.","Параметры > Приложения > Автозагрузка: выключите их. Они останутся установленными.",0]}}};
+const PIECES = [['Écran', 'Screen'], ['Carte graphique', 'Graphics card'], ['Processeur', 'Processor'], ['Mémoire', 'Memory'], ['Disques', 'Drives'], ['Réseau', 'Network'], ['Windows', 'Windows'], ['Programmes ouverts', 'Open programs']];
+const EFFETS = [['Confort', 'Comfort'], ['Petit effet', 'Small effect'], ['Effet moyen', 'Medium effect'], ['Effet fort', 'Strong effect']];
+const essai = { pc: 'tour', lus: 0, vise: '', tous: false, vite: false, fil: 0, barres: [] };
+const force = n => `<svg class="force" viewBox="0 0 20 18" role="img" aria-label="${T(...EFFETS[n])}">${[0, 1, 2].map(i => `<rect x="${i * 7}" y="${11 - 5 * i}" width="5" height="${7 + 5 * i}" rx="1.500"${i < n ? '' : ' class="non"'}/>`).join('')}</svg>`;
+const points = () => Object.entries(PC[essai.pc].p).map(([cle, v]) => ({ cle, piece: POINTS[cle][0], poids: POINTS[cle][1], titre: POINTS[cle][2], h: v[0], effet: v[1], mesure: v[2], bas: v.length > 3, pourquoi: v[3], comment: v[4], achat: v[5] }));
+const rang = p => p.achat ? .5 + p.effet / 10 : p.effet;           // les pièces à acheter après les réglages, le confort en dernier
+function dresser() {
+  const ligne = $('ligne'); let avant = -1;
+  for (const i of ligne.querySelectorAll('i')) i.remove();
+  essai.barres = points().filter(p => p.poids).map(p => {
+    const i = document.createElement('i'), b = document.createElement('b');
+    i.style.flexGrow = p.poids; if (p.piece !== avant) i.className = 'debut'; avant = p.piece;
+    if (p.bas) b.className = 'bas';
+    i.append(b); ligne.append(i);
+    return { ...p, i, b };
+  });
+}
+function bulle() {
+  const enCours = essai.lus < essai.barres.length, choisi = essai.barres.find(p => p.cle === essai.vise);
+  const p = enCours ? essai.barres[essai.lus] : choisi || essai.barres.filter(q => q.bas).sort((a, b) => b.effet - a.effet || rang(b) - rang(a))[0] || essai.barres[0];
+  $('ligne').classList.toggle('vise', !enCours && !!choisi); $('ligne').classList.toggle('calme', !enCours);
+  for (const q of essai.barres) q.i.classList.toggle('vu', q === p);
+  const b = $('bulle'); b.className = !enCours && p.bas ? 'bas' : '';
+  b.innerHTML = enCours ? `<strong>${T(...PIECES[p.piece])}...</strong>` : `<strong>${p.titre}<span>${p.mesure}</span></strong>${p.bas ? `<p>${p.pourquoi}</p>` : ''}`;
+  b.style.width = enCours ? 'auto' : '';
+  const x = p.i.offsetLeft + p.i.offsetWidth / 2, l = $('ligne').clientWidth;
+  $('ligne').style.setProperty('--p', borne(x, 28, l - 28) + 'px');
+  $('ligne').style.setProperty('--x', borne(x - b.offsetWidth * .3, 16, l - b.offsetWidth - 16) + 'px');
+}
+function noter() {
+  const n = essai.barres.slice(0, essai.lus).filter(p => !p.bas).length, t = essai.barres.length;
+  $('note').textContent = avec('{0} points sur {1} au maximum', '{0} points out of {1} at their best', n, t);
+}
+function lister() {
+  const l = points().filter(p => p.bas).sort((a, b) => rang(b) - rang(a)), reste = l.length - 4;
+  $('liste').innerHTML = l.slice(0, essai.tous ? 99 : 4).map(p => `<li data-cle="${p.cle}">${force(p.effet)}<h3>${p.titre}</h3><span>${p.mesure}</span><p>${p.pourquoi}</p><p>${p.comment}${p.achat ? ' ' + T('Demande une pièce ou un câble.', 'Needs a part or a cable.') : ''}</p></li>`).join('');
+  $('tous').textContent = essai.tous ? T('En montrer moins', 'Show less') : avec('Voir les {0} autres', 'Show the other {0}', reste);
+  $('tous').setAttribute('aria-expanded', essai.tous);
+  $('pc-essai').textContent = avec('{0}. PC d\'exemple.', '{0}. Sample PC.', PC[essai.pc].pc);
+  $('pcs').replaceChildren(...Object.entries(PC).map(([cle, p]) => { const b = document.createElement('button'); b.type = 'button'; b.dataset.pc = cle; b.textContent = T(...p.nom); b.setAttribute('aria-pressed', cle === essai.pc); return b; }));
+}
+function lire() {                   // une barre de plus
+  if (essai.lus < essai.barres.length) { const p = essai.barres[essai.lus]; p.b.style.setProperty('--h', p.h + '%'); essai.lus++; }
+  bulle(); noter();
+  const fini = essai.lus >= essai.barres.length;
+  $('liste').classList.toggle('attend', !fini);
+  if (!fini) essai.fil = setTimeout(lire, essai.vite ? 16 : 85);
+  else $('ligne').setAttribute('aria-label', $('note').textContent);
+}
+function scanner() {
+  clearTimeout(essai.fil); essai.lus = 0; essai.vise = '';
+  essai.vite = $('ligne').getBoundingClientRect().bottom < 120;          // les barres sont hors de l'écran : on ne fait pas attendre
+  dresser(); lister();
+  if (doux) { $('liste').classList.add('attend'); bulle(); noter(); essai.fil = setTimeout(lire, 250); }
+  else { for (const p of essai.barres) p.b.style.setProperty('--h', p.h + '%'); essai.lus = essai.barres.length; lire(); }
+}
+const viserBarre = cle => { if (essai.vise !== cle && essai.lus >= essai.barres.length) { essai.vise = cle; bulle(); } };
+const sousDoigt = ev => {
+  const r = $('ligne').getBoundingClientRect(); if (ev.clientY < r.top) return;
+  const x = ev.clientX - r.left, p = essai.barres.reduce((a, b) => Math.abs(b.i.offsetLeft + b.i.offsetWidth / 2 - x) - b.i.offsetWidth / 2 < Math.abs(a.i.offsetLeft + a.i.offsetWidth / 2 - x) - a.i.offsetWidth / 2 ? b : a);
+  viserBarre(p.cle);
+};
+$('ligne').addEventListener('pointermove', sousDoigt); $('ligne').addEventListener('pointerdown', sousDoigt);
+$('ligne').addEventListener('pointerleave', ev => { if (ev.pointerType === 'mouse') viserBarre(''); });
+$('liste').addEventListener('pointerover', ev => { const li = ev.target.closest('li'); if (li && POINTS[li.dataset.cle][1]) viserBarre(li.dataset.cle); });
+$('liste').addEventListener('pointerleave', () => viserBarre(''));
+$('pcs').addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b) return; essai.pc = b.dataset.pc; essai.tous = false; scanner(); $('pcs').querySelector(`[data-pc=${essai.pc}]`).focus({ preventScroll: true }); });
+$('tous').addEventListener('click', () => { essai.tous = !essai.tous; lister(); });
+function expliquer() {
+  $('effets').innerHTML = [3, 2, 1, 0].map(n => `<div>${force(n)}<span>${T(...EFFETS[n])}</span></div>`).join('');
+  const l = Object.values(POINTS), savoir = [['Intégrité de la mémoire', 'Memory integrity'], ['Précision du pointeur', 'Pointer precision']];
+  $('pieces').innerHTML = PIECES.map((p, d) => `<li><h4>${T(...p)}</h4><ul>${l.filter(q => q[0] === d).sort((a, b) => b[1] - a[1]).map(q => `<li>${force(q[1])}${q[2]}</li>`).join('')}${d === 6 ? savoir.map(s => `<li>${force(0)}${avec('{0}, pour info', '{0}, for information', T(...s))}</li>`).join('') : ''}</ul></li>`).join('');
+}
+// ------------------------------------------------ L'écran à essayer. Mêmes règles que dans l'app.
+const ECRANS = {
+  '34': { nom: 34, px: [3440, 1440], mm: [797, 334] },
+  '45': { nom: 45, px: [3440, 1440], mm: [1043, 436] },
+  '45k': { nom: 45, px: [5120, 2160], mm: [1041, 439] },
+  '49': { nom: 49, px: [5120, 1440], mm: [1193, 336] }
+};
+const RAPPORTS = [['21:9', 64 / 27], ['16:9', 16 / 9], ['16:10', 1.6], ['4:3', 4 / 3]];
+const LARGEURS = { Discord: 940, Chrome: 500 };
+const larg = (nom, h) => nom === '21:9' ? h === 1440 ? 3440 : Math.round(h * 64 / 27 / 8) * 8 : Math.round(h * RAPPORTS.find(r => r[0] === nom)[1] / 4) * 4;
+const formats = e => RAPPORTS.map(r => r[0]).filter(n => larg(n, e.px[1]) < e.px[0] * .92 && !(n === '16:10' && e.px[0] > e.px[1] * 2.8)).slice(0, 3);
+const etat = { e: '49', f: '16:9', p: 1, regard: false, enJeu: false };
+{ // Un visiteur qui a déjà un écran large voit le sien.
+  const l = screen.width * devicePixelRatio, r = screen.width / screen.height;
+  if (r > 3.2) etat.e = '49';
+  else if (r > 2.2 && r < 2.6) { etat.e = l > 4000 ? '45k' : '34'; etat.p = 0; }
+}
+const pouces = (e, l) => { const d = Math.hypot(e.mm[0] * l / e.px[0], e.mm[1]) / 25.4, r = Math.abs(d - Math.round(d)) < .25 ? Math.round(d) : Math.round(d * 2) / 2; return LANGUE === 'en' ? r : String(r).replace('.', ','); };
+function zones() {
+  const e = ECRANS[etat.e], l = e.px[0], jeu = etat.f === 'plein' ? l : larg(etat.f, e.px[1]);
+  const g = etat.p === 0 ? 0 : etat.p === 2 ? l - jeu : (l - jeu) / 2;
+  return { e, l, jeu, g, d: l - jeu - g };
+}
+function phrases(z) {
+  const gauche = 'Discord';
+  if (etat.f === 'plein') return ['', T('Ton jeu en plein écran,|tes apps quand tu veux.', 'Your game in full screen,|your apps when you want.'), ''];
+  if (!z.g) return ['', T('Ton jeu|à gauche,', 'Your game|on the left,'), avec('{0}|à droite.', '{0}|on the right.', 'Chrome')];
+  if (!z.d) return [avec('{0}|à gauche,', '{0}|on the left,', gauche), T('ton jeu|à droite.', 'your game|on the right.'), ''];
+  return [avec('{0}|à gauche,', '{0}|on the left,', gauche), T('ton jeu|au centre,', 'your game|in the middle,'), avec('{0}|à droite.', '{0}|on the right.', 'Chrome')];
+}
+// Le titre : chaque morceau s'étire à la largeur de sa zone, grâce à une police qui a une largeur réglable.
+const jauge = document.createElement('span'), PAS = [50, 75, 100, 125, 150], connues = {};
+jauge.style.cssText = 'position:absolute;white-space:nowrap;font:800 100px Anybody,sans-serif';
+const boite = document.createElement('div');
+boite.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden;visibility:hidden';
+boite.append(jauge); document.body.append(boite);
+const mesurer = t => connues[t] || (connues[t] = PAS.map(s => { jauge.style.fontStretch = s + '%'; jauge.textContent = t; return jauge.getBoundingClientRect().width / 100; }));
+const couper = t => t.split('|'), entier = t => [t.replace('|', ' ')];      // « | » : où passer à la ligne
+const serree = t => { const m = mesurer(t); return m[0] * .56 + m[1] * .44; };          // pas plus étroit que 61 %
+const etirer = (t, r) => { const m = mesurer(t); for (let i = 1; i < 5; i++) if (r <= m[i]) return borne(PAS[i - 1] + 25 * (r - m[i - 1]) / (m[i] - m[i - 1]), 61, 150); return 150; };
+function titrer(z) {
+  const L = $('demo').offsetWidth * z.e.mm[0] / 1193, morceaux = phrases(z), h = $('demo').querySelector('h2'), haut = h.offsetHeight;
+  const place = [z.g, z.jeu, z.d].map(v => v / z.l * L - Math.max(8, L * .019));
+  const essai = lignes => Math.min(...morceaux.map((t, i) => t ? place[i] / Math.max(...(lignes === 1 ? entier(t) : couper(t)).map(serree)) : 1e9), haut * (lignes === 1 ? .84 : .47));
+  const s1 = essai(1), s2 = essai(2), n = s2 > s1 * 1.15 ? 2 : 1, s = Math.max(12, n === 1 ? s1 : s2);
+  [...h.children].forEach((c, i) => {
+    const t = morceaux[i], l = t ? n === 1 ? entier(t) : couper(t) : [];
+    const texte = l.join('\n');
+    if (c.dataset.t !== texte) { c.dataset.t = texte; c.replaceChildren(...l.map((x, j) => { const y = document.createElement('span'); y.textContent = x + (j < l.length - 1 ? ' ' : ''); return y; })); }
+    c.style.fontSize = s + 'px';
+    if (t) c.style.fontStretch = Math.min(...l.map(x => etirer(x, place[i] / s))) + '%';
+  });
+}
+function montrer() {
+  const z = zones(), pc = v => v / z.l * 100 + '%', D = $('demo').style, plein = etat.f === 'plein', large = $('demo').offsetWidth * z.e.mm[0] / 1193;
+  D.setProperty('--e', z.e.mm[0] / 11.93 + '%'); D.setProperty('--r', z.e.px[0] + '/' + z.e.px[1]);
+  D.setProperty('--a', pc(z.g)); D.setProperty('--b', pc(z.jeu)); D.setProperty('--c', pc(z.d));
+  D.setProperty('--pa', plein ? '25%' : 'var(--a)'); D.setProperty('--pc', plein ? '25%' : 'var(--c)');
+  const m = $('moniteur').classList;
+  m.toggle('plein', plein); m.toggle('regard', etat.regard); m.toggle('sombre', etat.enJeu && !etat.regard);
+  document.querySelector('.gauche').classList.toggle('vide', !plein && !z.g); document.querySelector('.droite').classList.toggle('vide', !plein && !z.d);
+  const c = document.querySelectorAll('.cotes>*'), dit = [z.g, z.jeu, z.d];
+  dit.forEach((v, i) => { c[i].classList.toggle('rien', !v); c[i].textContent = !v ? '' : i === 1 ? (v / z.l * large > 130 ? v + ' x ' + z.e.px[1] : v) : v / z.l * large > 78 ? v + ' px' : v; });
+  titrer(z);
+  for (const b of document.querySelectorAll('[data-e]')) b.setAttribute('aria-pressed', b.dataset.e === etat.e);
+  for (const b of document.querySelectorAll('[data-p]')) { b.setAttribute('aria-pressed', !plein && +b.dataset.p === etat.p); b.disabled = plein; }
+  const liste = [['plein', T('Plein écran', 'Full screen')], ...formats(z.e).map(f => [f, f])];
+  if ($('formats').dataset.l !== liste.join()) {
+    $('formats').dataset.l = liste.join();
+    $('formats').replaceChildren(...liste.map(([f, n]) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = n; b.dataset.f = f; return b; }));
+  }
+  for (const b of $('formats').children) b.setAttribute('aria-pressed', b.dataset.f === etat.f);
+  const app = 'Discord', serre = plein ? null : z.g && z.g < LARGEURS[app] ? [z.g, app] : z.d && z.d < LARGEURS.Chrome ? [z.d, 'Chrome'] : null;
+  $('etat').classList.toggle('serre', !!serre);
+  $('etat').textContent = serre
+    ? avec('Il reste {0}\u00a0px pour {1}, c\'est trop étroit. Essaie une autre place ou un autre format.', 'Only {0} px left for {1}, that is too narrow. Try another position or size.', ...serre)
+    : plein ? T('Garde la touche appuyée\u00a0: tes apps passent par-dessus le jeu.', 'Hold the key: your apps come over the game.')
+    : doigt ? avec('Le jeu fait la taille d\'un écran de {0} pouces. Touche les cibles, puis un côté\u00a0: il se rallume.', 'The game is the size of a {0}-inch screen. Tap the targets, then a side: it lights up.', pouces(z.e, z.jeu))
+    : avec('Le jeu fait la taille d\'un écran de {0} pouces. Vise les cibles, puis passe la souris sur un côté\u00a0: il se rallume.', 'The game is the size of a {0}-inch screen. Shoot the targets, then move to a side: it lights up.', pouces(z.e, z.jeu));
+}
+document.querySelector('.boutons').addEventListener('click', ev => {
+  const b = ev.target.closest('button'); if (!b) return;
+  if (b.dataset.e) { etat.e = b.dataset.e; if (etat.f !== 'plein' && !formats(ECRANS[etat.e]).includes(etat.f)) etat.f = '16:9'; }
+  else if (b.dataset.f) etat.f = b.dataset.f;
+  else if (b.dataset.p) etat.p = +b.dataset.p;
+  else return;
+  montrer();
+});
+const regarder = oui => { if (etat.regard === oui) return; etat.regard = oui; $('regard').classList.toggle('tenu', oui); montrer(); };
+$('regard').addEventListener('pointerdown', ev => { ev.preventDefault(); $('regard').focus(); regarder(true); });
+for (const x of ['pointerup', 'pointercancel', 'blur']) addEventListener(x, () => regarder(false));
+$('regard').addEventListener('contextmenu', ev => ev.preventDefault());
+$('regard').addEventListener('keydown', ev => { if (ev.key === ' ' || ev.key === 'Enter') { ev.preventDefault(); regarder(true); } });
+$('regard').addEventListener('keyup', () => regarder(false));
+// La vraie touche marche aussi : « < », ou F8.
+addEventListener('keydown', ev => { if (ev.repeat || ev.ctrlKey || ev.altKey || ev.metaKey) return; if (ev.code === 'IntlBackslash' || ev.key === 'F8') { ev.preventDefault(); regarder(true); } });
+addEventListener('keyup', ev => { if (ev.code === 'IntlBackslash' || ev.key === 'F8') regarder(false); });
+const entrer = oui => { if (etat.enJeu !== oui) { etat.enJeu = oui; montrer(); } };
+for (const c of document.querySelectorAll('.cote')) c.addEventListener('pointerenter', () => entrer(false));
+// ------------------------------------------------ Le jeu : un stand de tir en perspective
+const toile = $('jeu'), g = toile.getContext('2d');
+const S = { l: 0, h: 0, x: .5, y: .5, vx: .5, vy: .5, dedans: false, cibles: [], eclats: [], recul: 0, touches: 0, temps: [], dernier: 0, tourne: false };
+const CAISSES = [[-10.5, 13, 3.2, 2.2, 3], [-8.6, 15.5, 2, 3.6, 2], [8.2, 12, 2.6, 2.6, 2.6], [10.6, 19, 3.4, 1.6, 3], [-4.4, 25, 2.4, 1.5, 2], [3.6, 28, 5, 1.2, 1.6], [13, 24, 2.6, 4, 2.6], [-13.4, 23, 2.8, 2.6, 2.8]];
+const X = 17, H = 7.4, F = 38, OEIL = 1.75;
+function projeter(x, y, z) {
+  const f = S.h / 2 / .47, k = f / Math.max(z, .6);
+  return [S.l / 2 - (S.vx - .5) * S.h * .5 + x * k, S.h * .47 - (S.vy - .5) * S.h * .16 - (y - OEIL) * k, k];
+}
+function pan(couleur, ...points) {
+  g.fillStyle = couleur; g.beginPath();
+  for (const p of points) { const [x, y] = projeter(...p); g.lineTo(x, y); }
+  g.closePath(); g.fill();
+}
+const sol = (c, x1, x2, z1, z2) => pan(c, [x1, 0, z1], [x2, 0, z1], [x2, 0, z2], [x1, 0, z2]);
+function decor() {
+  g.fillStyle = '#DCE6EA'; g.fillRect(0, 0, S.l, S.h);
+  sol('#BCCBD2', -X, X, .7, F);
+  for (const z of [6, 15, 24, 33]) { sol('#D2DEE3', -11, -2, z, z + 4.5); sol('#D2DEE3', 3, 12, z, z + 4.5); }
+  for (const x of [-6, 0, 6]) sol('#FFC12E', x - .07, x + .07, .7, F);
+  for (const z of [10, 20, 30]) sol('#F6F9FA', -X, X, z, z + .22);
+  pan('#93A8B2', [-X, H, .7], [X, H, .7], [X, H, F], [-X, H, F]);
+  for (const z of [3, 9, 15, 21, 27, 33]) for (const x of [-11, 2]) pan('#FBFDFD', [x, H, z], [x + 9, H, z], [x + 9, H, z + 3.4], [x, H, z + 3.4]);
+  pan('#E6EDF0', [-X, 0, F], [X, 0, F], [X, H, F], [-X, H, F]);
+  pan('#35596A', [-X, 0, F], [X, 0, F], [X, 1.3, F], [-X, 1.3, F]);
+  pan('#A9BAC2', [-X, 0, .7], [-X, H, .7], [-X, H, F], [-X, 0, F]); pan('#24424F', [-X, 0, .7], [-X, 1.3, .7], [-X, 1.3, F], [-X, 0, F]);
+  pan('#F1F5F6', [X, 0, .7], [X, H, .7], [X, H, F], [X, 0, F]); pan('#47707F', [X, 0, .7], [X, 1.3, .7], [X, 1.3, F], [X, 0, F]);
+  for (const z of [10, 20, 30]) for (const x of [-X, X]) pan(x < 0 ? '#8CA0AA' : '#D3DEE3', [x, 0, z], [x, H, z], [x, H, z + .9], [x, 0, z + .9]);
+}
+function caisse([x, z, l, h, p]) {
+  pan('#9DB0B9', [x - l / 2, 0, z], [x + l / 2, 0, z], [x + l / 2 + h * .75, 0, z + p * .6], [x + l / 2 + h * .75, 0, z + p + h * .3], [x + l / 2, 0, z + p]);
+  const a = x - l / 2, b = x + l / 2;
+  if (a > 0) pan('#5E8799', [a, 0, z], [a, h, z], [a, h, z + p], [a, 0, z + p]); else if (b < 0) pan('#1D3642', [b, 0, z], [b, h, z], [b, h, z + p], [b, 0, z + p]);
+  if (h < OEIL) pan('#8FB1C0', [a, h, z], [b, h, z], [b, h, z + p], [a, h, z + p]);
+  pan('#35596A', [a, 0, z], [b, 0, z], [b, h, z], [a, h, z]); pan('#47707F', [a + .16, .16, z], [b - .16, .16, z], [b - .16, h - .16, z], [a + .16, h - .16, z]);
+  pan('#35596A', [a + .16, .16, z], [a + .42, .16, z], [b - .16, h - .16, z], [b - .42, h - .16, z]);
+  pan('#8FB1C0', [a, h - .07, z], [b, h - .07, z], [b, h, z], [a, h, z]);
+}
+function cible(c, t) {
+  if (t < c.ne) return;
+  const grand = doux ? borne((t - c.ne) / 140, .01, 1) : 1, [x, y, k] = projeter(c.x, c.y, c.z), [, bas] = projeter(c.x, 0, c.z), r = .62 * k * grand;
+  g.fillStyle = '#9DB0B9'; g.beginPath(); g.ellipse(x + r * .5, bas, r * .95, r * .16, 0, 0, 7); g.fill();
+  g.fillStyle = '#12212B'; g.fillRect(x - k * .035, y, k * .07, bas - y); g.fillRect(x - k * .3, bas - k * .06, k * .6, k * .07);
+  for (const [q, u] of [[1, '#EF4E2B'], [.7, '#fff'], [.42, '#EF4E2B'], [.15, '#fff']]) { g.fillStyle = u; g.beginPath(); g.arc(x, y, r * q, 0, 7); g.fill(); }
+  g.save(); g.beginPath(); g.arc(x, y, r, 0, 7); g.clip(); g.fillStyle = 'rgba(18,33,43,.2)'; g.beginPath(); g.arc(x, y, r * 2, 0, 7); g.arc(x - r * .32, y - r * .28, r * 1.08, 0, 7, true); g.fill(); g.restore();
+}
+function nouvelle(t) {
+  const loin = borne(S.h / 13, 7, 25), pres = Math.min(7, loin - 1.5);
+  for (let i = 0; i < 40; i++) {
+    const z = pres + Math.random() * (loin - pres), demi = Math.min(X - 2.5, z * .47 * S.l / S.h - 1.1), c = { x: (Math.random() * 2 - 1) * demi, y: 1 + Math.random() * 2.3, z, ne: t };
+    const [x, y, k] = projeter(c.x, c.y, c.z);
+    if (S.cibles.every(o => { const [a, b, q] = projeter(o.x, o.y, o.z); return Math.hypot(a - x, b - y) > (k + q) * .75; }) && !CAISSES.some(b => b[1] < z && Math.abs(projeter(b[0], 0, b[1])[0] - x) < (b[2] / 2 + .3) * projeter(0, 0, b[1])[2] + k * .5 && c.y - .8 < b[3])) { S.cibles.push(c); return; }
+  }
+}
+function dessiner(t) {
+  if (!S.l || !S.h) return;
+  g.setTransform(toile.width / S.l, 0, 0, toile.height / S.h, 0, 0);
+  decor();
+  [...CAISSES.map(c => [c[1], () => caisse(c)]), ...S.cibles.map(c => [c.z, () => cible(c, t)])].sort((a, b) => b[0] - a[0]).forEach(o => o[1]());
+  for (const e of S.eclats) { const a = (t - e.t) / 420; g.save(); g.globalAlpha = 1 - a; g.translate(e.x + e.vx * a, e.y + e.vy * a + 1.6 * e.r * a * a); g.rotate(e.o + e.vo * a); g.fillStyle = e.u; g.beginPath(); g.moveTo(0, 0); g.arc(0, 0, e.r, 0, .8); g.fill(); g.restore(); }
+  if (S.h > 150) {
+    const u = borne(S.h / 22, 11, 30), moyenne = S.temps.length ? Math.round(S.temps.reduce((a, b) => a + b) / S.temps.length) : 0;
+    g.fillStyle = '#12212B'; g.textBaseline = 'alphabetic'; g.font = `800 ${u * 1.7}px Anybody,sans-serif`;
+    g.textAlign = 'left'; g.fillText(S.touches, u, S.h - u); const w = g.measureText(S.touches).width;
+    g.font = `600 ${u * .8}px Archivo,sans-serif`; g.fillText((S.touches === 1 ? T('cible touchée', 'target hit') : T('cibles touchées', 'targets hit')), u + w + u * .5, S.h - u);
+    if (moyenne) { g.textAlign = 'right'; g.fillText(T('ms par cible', 'ms per target'), S.l - u, S.h - u); const v = g.measureText(T('ms par cible', 'ms per target')).width; g.font = `800 ${u * 1.7}px Anybody,sans-serif`; g.fillText(moyenne, S.l - u - v - u * .5, S.h - u); }
+  }
+  const cx = S.x * S.l, cy = S.y * S.h, a = borne(S.h / 42, 5, 13), o = a * .6 + S.recul * a;
+  for (const [u, e] of [['#fff', 5], ['#12212B', 2.4]]) { g.strokeStyle = u; g.lineWidth = e; g.lineCap = 'round'; g.beginPath(); for (const [i, j] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { g.moveTo(cx + i * o, cy + j * o); g.lineTo(cx + i * (o + a), cy + j * (o + a)); } g.stroke(); }
+}
+function boucle(t) {
+  S.eclats = S.eclats.filter(e => t - e.t < 420); S.recul = doux ? S.recul * .8 : 0;
+  if (doux) { S.vx += (S.x - S.vx) * .14; S.vy += (S.y - S.vy) * .14; }
+  dessiner(t);
+  const bouge = S.eclats.length || S.recul > .02 || Math.abs(S.x - S.vx) + Math.abs(S.y - S.vy) > .004 && doux || S.cibles.some(c => t - c.ne < 200);
+  if (bouge) requestAnimationFrame(boucle); else S.tourne = false;
+}
+const animer = () => { if (!S.tourne) { S.tourne = true; requestAnimationFrame(boucle); } };
+const viser = ev => { const r = toile.getBoundingClientRect(); S.x = borne((ev.clientX - r.left) / r.width, 0, 1); S.y = borne((ev.clientY - r.top) / r.height, 0, 1); animer(); };
+toile.addEventListener('pointermove', viser);
+for (const x of ['pointerenter', 'pointerdown']) toile.addEventListener(x, () => entrer(true));
+toile.addEventListener('pointerdown', ev => {
+  viser(ev);
+  const t = performance.now(), px = S.x * S.l, py = S.y * S.h, marge = ev.pointerType === 'mouse' ? 3 : 16;
+  S.recul = 1;
+  const vue = S.cibles.filter(c => { const [x, y, k] = projeter(c.x, c.y, c.z); return Math.hypot(x - px, y - py) < .62 * k + marge; }).sort((a, b) => a.z - b.z)[0];
+  if (vue) {
+    const [x, y, k] = projeter(vue.x, vue.y, vue.z);
+    S.cibles.splice(S.cibles.indexOf(vue), 1); S.touches++;
+    if (S.dernier && t - S.dernier < 4000) { S.temps.push(t - S.dernier); if (S.temps.length > 20) S.temps.shift(); }
+    S.dernier = t;
+    if (doux) for (let i = 0; i < 9; i++) { const a = i / 9 * 6.28; S.eclats.push({ t, x, y, r: .5 * k, o: a, vo: (Math.random() - .5) * 5, vx: Math.cos(a + .4) * k * (.8 + Math.random()), vy: Math.sin(a + .4) * k * (.8 + Math.random()), u: i % 3 ? '#EF4E2B' : '#fff' }); }
+    nouvelle(t + 120);
+  }
+});
+const taille = new ResizeObserver(() => {
+  const l = toile.clientWidth, h = toile.clientHeight, d = Math.min(devicePixelRatio || 1, 2);
+  if (!l || !h) return;
+  const autre = Math.abs(l / h - S.l / (S.h || 1)) > .02 || Math.abs(h - S.h) > 30;
+  S.l = l; S.h = h; toile.width = Math.round(l * d); toile.height = Math.round(h * d);
+  if (autre) { S.cibles = S.cibles.filter(c => { const [x, , k] = projeter(c.x, c.y, c.z); return x > k * .7 && x < l - k * .7 && c.z < borne(h / 13, 7, 25) + .1; }); while (S.cibles.length < 3) { const n = S.cibles.length; nouvelle(-1e4); if (S.cibles.length === n) break; } }
+  dessiner(performance.now());
+});
+taille.observe(toile);
+// ------------------------------------------------ Les six moments d'une partie
+const NOIR = '#0A1115', cadre = c => `<rect width="356" height="100" rx="3" fill="${NOIR}"/><rect x="4" y="4" width="348" height="92" fill="#2C4756"/>${c}<path d="M163 100h30v8h44q3 0 3 4H116q0-4 3-4h44z" fill="light-dark(#24343E,#4B626E)"/>`;
+const conversation = (x = 8) => `<g transform="translate(${x} 8)"><rect width="78" height="84" rx="2" fill="#E3EAED"/><rect width="13" height="84" rx="2" fill="#4B626E"/><circle cx="6.500" cy="9" r="3.500" fill="#FFC12E"/><circle cx="6.500" cy="20" r="3.500" fill="#8FA9B5"/><circle cx="6.500" cy="31" r="3.500" fill="#8FA9B5"/>${[[14, '#E98B5F', 34], [35, '#6FB7A8', 24], [56, '#8FA8D6', 40]].map(([y, c, l]) => `<circle cx="22" cy="${y}" r="4.500" fill="${c}"/><rect x="31" y="${y - 5}" width="14" height="3.500" rx="1.700" fill="#4B626E"/><rect x="31" y="${y + 1.500}" width="${l}" height="3.500" rx="1.700" fill="#A9BAC2"/>`).join('')}<rect x="17" y="72" width="57" height="8" rx="4" fill="#fff"/></g>`;
+const navigateur = (x = 270) => `<g transform="translate(${x} 8)"><rect width="78" height="84" rx="2" fill="#F6F9FA"/><path d="M0 2a2 2 0 0 1 2-2h74a2 2 0 0 1 2 2v7H0z" fill="#C3D1D6"/><rect x="4" y="2.500" width="26" height="6.500" rx="1.500" fill="#F6F9FA"/><rect x="6" y="15" width="48" height="5" rx="2" fill="#4B626E"/><rect x="6" y="25" width="66" height="30" rx="2" fill="#8FA9B5"/><path d="M36 34l10 6-10 6z" fill="#fff"/>${[61, 68, 75].map((y, i) => `<rect x="6" y="${y}" width="${[66, 60, 40][i]}" height="3.500" rx="1.700" fill="#A9BAC2"/>`).join('')}</g>`;
+const partie = (x = 91, l = 174) => `<svg x="${x}" y="4" width="${l}" height="92" viewBox="${-l / 2} 0 ${l} 92"><path d="M-200 0h400v92h-400z" fill="#DCE6EA"/><path d="M-200 0h400L64 26H-64z" fill="#93A8B2"/><path d="M-90 6h50l12 10h-44zM30 6h50L62 16H22z" fill="#fff"/><path d="M-200 92h400L64 52H-64z" fill="#BCCBD2"/><path d="M-64 47H64v5H-64z" fill="#35596A"/><path d="M-3 92h6L.5 52h-1z" fill="#FFC12E"/><path d="M-62 78h22v-26h-22z" fill="#47707F"/><path d="M-40 78l12-8V48l-12 4z" fill="#1D3642"/><path d="M42 74h26V56H42z" fill="#47707F"/><path d="M42 74l-9-6V53l9 3z" fill="#5E8799"/>${[[14, 36, 9, 62], [-16, 44, 5.500, 57]].map(([a, b, r, p]) => `<path d="M${a - .6} ${b}h1.200v${p - b}h-1.200z" fill="#12212B"/><circle cx="${a}" cy="${b}" r="${r}" fill="#EF4E2B"/><circle cx="${a}" cy="${b}" r="${r * .68}" fill="#fff"/><circle cx="${a}" cy="${b}" r="${r * .38}" fill="#EF4E2B"/>`).join('')}</svg>`;
+const ombre = '<path d="M4 4h87v92H4zM265 4h87v92h-87z" fill="#000" opacity=".64"/>';
+const fleche = (x, s) => `<path d="M${x} 50h${-s * 16}M${x - s * 10} 43l${-s * 7} 7 ${s * 7} 7" fill="none" stroke="#EF4E2B" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/>`;
+function film() {
+  const dessins = [
+    conversation(22) + navigateur(256) + partie() + fleche(20, 1) + fleche(336, -1),
+    conversation() + navigateur() + partie() + ombre,
+    conversation() + navigateur() + partie() + `<g transform="translate(178 74)"><rect x="-15" y="-13" width="30" height="27" rx="5" fill="#0A1115"/><rect x="-15" y="-13" width="30" height="23" rx="5" fill="#fff"/>${/en|ru/.test(LANGUE) ? '<text y="3" text-anchor="middle" font-size="13" font-weight="700" fill="#12212B">F8</text>' : '<path d="M4 -7l-9 5.500 9 5.500" fill="none" stroke="#12212B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'}</g>`,
+    partie(4, 348) + conversation(10) + navigateur(268),
+    conversation() + navigateur() + `<g opacity=".55">${partie()}</g><rect x="116" y="20" width="124" height="34" rx="3" fill="#12212B"/><rect x="116" y="20" width="3" height="34" fill="#FFC12E"/><circle cx="133" cy="37" r="7.500" fill="#EF4E2B"/><circle cx="133" cy="37" r="4.500" fill="#fff"/><text x="147" y="35" font-size="9.500" font-weight="700" fill="#fff">${T("Ton jeu t'appelle", 'Your game is calling')}</text><text x="147" y="46.500" font-size="8" fill="#A3B5BF">${T('Clique pour y aller', 'Click to go there')}</text>`,
+    conversation() + navigateur() + `<rect x="99" y="14" width="158" height="72" rx="4" fill="#12212B"/><text x="111" y="32" font-size="10.500" font-weight="700" fill="#fff">${T('Cette semaine : 7 h 20', 'This week: 7 h 20 min')}</text>${[18, 0, 30, 12, 0, 24, 36].map((h, i) => `<rect x="${113 + i * 19.500}" y="${78 - Math.max(1.500, h)}" width="12" height="${Math.max(1.500, h)}" rx="1.500" fill="${i === 6 ? '#FFC12E' : '#5E7D8C'}"/>`).join('')}`
+  ];
+  [...$('film').children].forEach((li, i) => { li.querySelector(':scope>svg')?.remove(); li.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 356 113" aria-hidden="true" font-family="Archivo,sans-serif">${cadre(dessins[i])}</svg>`); });
+}
+// ------------------------------------------------ Tout le reste
+function tout() {
+  toile.setAttribute('aria-label', T('Un petit jeu de tir sur cibles, à la taille choisie', 'A small target shooting game, at the chosen size'));
+  expliquer(); film(); montrer(); animer();
+}
+$('langue').addEventListener('change', ev => { const o = ev.target.selectedOptions[0]; try { localStorage.setItem('langue', o.lang); } catch (e) { } location.href = o.value + location.hash; });
+const place = new ResizeObserver(montrer);
+scanner(); tout();
+new ResizeObserver(() => { if (essai.barres.length) bulle(); }).observe($('ligne'));
+document.fonts.load('800 40px Anybody', document.title + document.querySelector('h1').textContent).then(() => { for (const t in connues) delete connues[t]; montrer(); place.observe($('table')); if (essai.barres.length) bulle(); });
+}
+</script>
+</body>
+</html>

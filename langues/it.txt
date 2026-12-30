@@ -1,0 +1,1178 @@
+# Perkut, Italiano. The English text, then its translation. {0} and {1} stand for names and numbers: keep them.
+# When one English word needs several translations, the French word comes after it in brackets.
+
+Add a game or app
+Aggiungi un gioco o un'app
+
+Start your game, then come back here with Alt+Tab: it is at the top of the list.
+Avvia il gioco e torna qui con Alt+Tab: lo trovi in cima alla lista.
+
+Search
+Cerca
+
+Search for a game
+Cerca un gioco
+
+Browse for a program...
+Cerca un programma...
+
+Cancel
+Annulla
+
+Open right now
+Aperto in questo momento
+
+Open, probably a game
+Aperto, probabilmente un gioco
+
+Installed on this PC
+Installato su questo PC
+
+Looking for installed games...
+Cerco i giochi installati...
+
+Nothing by that name. Start your game, it will show up here.
+Niente con questo nome. Avvia il gioco e comparirà qui.
+
+Nothing open yet. Start your game.
+Ancora niente di aperto. Avvia il gioco.
+
+Programs
+Programmi
+
++ Choose an app
++ Scegli un'app
+
++ Below
++ Sotto
+
+full screen for now
+per ora a schermo intero
+
+keeps its size
+mantiene la sua dimensione
+
+your apps appear on top
+le tue app stanno sopra
+
+{0}-inch size
+{0} pollici
+
+like a {0}-inch screen
+come uno schermo da {0} pollici
+
+none
+nessuno
+
+wheel
+rotellina
+
+mouse {0}
+mouse {0}
+
+{0} points out of {1} at their best
+{0} punti su {1} al massimo
+
+{0}: {1}
+{0}: {1}
+
+My PC is at its best
+Il mio PC è al massimo
+
+My PC is at {0} points out of {1}
+Il mio PC è a {0} punti su {1}
+
+How about yours?
+E il tuo?
+
+{0} beta
+{0} beta
+
+My games and apps
+I miei giochi e app
+
+Playtime
+Tempo di gioco
+
+Settings
+Impostazioni
+
++ Add a game or app
++ Aggiungi un gioco o un'app
+
+Today
+Oggi
+
+Yesterday
+Ieri
+
+Steam's file is not in the expected form.
+Il file di Steam non ha la forma prevista.
+
+No Steam account found on this PC.
+Nessun account Steam trovato su questo PC.
+
+Closing Steam...
+Chiusura di Steam...
+
+Steam did not close. Close it, then try again.
+Steam non si è chiuso. Chiudilo e riprova.
+
+Steam is reopening...
+Steam si sta riaprendo...
+
+{0} GB
+{0} GB
+
+{0} MB
+{0} MB
+
+{0} and {1} more
+{0} e altri {1}
+
+Update
+Aggiorna
+
+Updating...
+Aggiornamento in corso...
+
+Failed, try again
+Non riuscito, riprova
+
+Check for updates
+Cerca aggiornamenti
+
+Checking...
+Cerco...
+
+Version {0} is ready
+La versione {0} è pronta
+
+GitHub is not answering
+GitHub non risponde
+
+Perkut is up to date
+Perkut è aggiornato
+
+Open
+Apri
+
+Report a problem
+Segnala un problema
+
+Quit
+Esci
+
+Time for a break?
+Una pausa?
+
+You have been playing for {0} straight.
+Giochi da {0} di fila.
+
+{0} is calling you
+{0} ti chiama
+
+Click here to go there.
+Clicca qui per andarci.
+
+An update is ready. Click here to install it.
+È pronto un aggiornamento. Clicca qui per installarlo.
+
+The taskbar will hide by itself, otherwise it would cover the bottom of the game. It comes back when you move the mouse down.
+La barra delle applicazioni si nasconderà da sola, altrimenti coprirebbe la parte bassa del gioco. Torna quando abbassi il mouse.
+
+Change the size of {0}
+Cambiare la dimensione di {0}
+
+OK
+OK
+
+One moment...
+Un attimo...
+
+Done. Next time it starts, {0} will use this size.
+Fatto. Al prossimo avvio, {0} avrà questa dimensione.
+
+Not possible: {0}
+Impossibile: {0}
+
+Off: nothing happens for it.
+Su OFF: per lui non succede niente.
+
+Closed. Everything applies as soon as it comes to the front.
+Chiuso. Tutto si applica appena passa in primo piano.
+
+Minimised. To keep the game visible with Alt+Tab, choose Borderless in its options.
+Ridotto a icona. Per tenere visibile il gioco con Alt+Tab, scegli «Senza bordi» nelle sue opzioni.
+
+Open, but minimised.
+Aperto, ma ridotto a icona.
+
+Open right now.
+Aperto in questo momento.
+
+Open in full screen, with no room beside it.
+Aperto a schermo intero, senza spazio accanto.
+
+Open right now, at {0}.
+Aperto in questo momento, a {0}.
+
+Add your first game
+Aggiungi il tuo primo gioco
+
+Start a game then click the button: it shows up in the list of open apps. Then choose its size on screen and the apps to put beside it.
+Avvia un gioco e clicca sul pulsante: compare nella lista delle app aperte. Poi scegli la sua dimensione sullo schermo e le app da mettere accanto.
+
+Add a game
+Aggiungi un gioco
+
+Remove
+Rimuovi
+
+Game size
+Dimensione del gioco
+
+Its place on screen
+Il suo posto sullo schermo
+
+Left
+Sinistra
+
+Centre
+Centro
+
+Right
+Destra
+
+Free
+Libero
+
+Dim around the game
+Scurisci intorno al gioco
+
+{0}%
+{0}%
+
+Black
+Nero
+
+While playing: the mouse stays in the game
+In piena partita: il mouse resta nel gioco
+
+In full screen: my apps on top, with Alt+Tab or a glance
+A schermo intero: le mie app sopra, con Alt+Tab o uno sguardo
+
+Pause Wallpaper Engine
+Metti in pausa Wallpaper Engine
+
+Full screen
+Schermo intero
+
+This week: {0}.
+Questa settimana: {0}.
+
+Apply to {0}
+Applica a {0}
+
+Place the apps
+Disponi le app
+
+{0} fills the whole screen: pick a format to leave room for your apps.
+{0} occupa tutto lo schermo: scegli un formato per lasciare spazio alle tue app.
+
+Pick a format, or drag the edges of the game on the drawing.
+Scegli un formato, o trascina i bordi del gioco sul disegno.
+
+{0} is still set to full screen, borderless.
+{0} è ancora a schermo intero senza bordi.
+
+{0} is still set to full screen.
+{0} è ancora a schermo intero.
+
+{0} still follows its own settings.
+{0} segue ancora le sue impostazioni.
+
+{0} is still set to {1}.
+{0} è ancora a {1}.
+
+Free place: Perkut does not move this game.
+Posto libero: Perkut non sposta questo gioco.
+
+{0} will open at this size.
+{0} si aprirà con questa dimensione.
+
+In the game's options, choose borderless windowed to keep your apps within reach.
+Nelle opzioni del gioco, scegli «Finestra senza bordi» per avere le app a portata di mano.
+
+In the game's options, choose Windowed and {0}. Perkut puts it in place.
+Nelle opzioni del gioco, scegli «Finestra» e {0}. Perkut lo mette al suo posto.
+
+Only {0} px left on the left, too narrow for {1}. Try another place or format.
+Restano solo {0} px a sinistra, troppo pochi per {1}. Prova un altro posto o un altro formato.
+
+Only {0} px left on the right, too narrow for {1}. Try another place or format.
+Restano solo {0} px a destra, troppo pochi per {1}. Prova un altro posto o un altro formato.
+
+{0} needs {1} px, there are {2}. The extra edge will go behind the game.
+{0} ha bisogno di {1} px, ne restano {2}. Il bordo in più finirà dietro il gioco.
+
+In place: {0}
+A posto: {0}
+
+Choose an app on one side first.
+Scegli prima un'app su un lato.
+
+Nothing to place: apps closed, or not wide enough.
+Niente da disporre: app chiuse o spazio insufficiente.
+
+hold “{0}” to see the sides
+tieni premuto «{0}» per vedere i lati
+
+Alt+Tab frees the mouse
+Alt+Tab libera il mouse
+
+While playing: {0}.
+In gioco: {0}.
+
+Remove {0}?
+Rimuovere {0}?
+
+Its settings in Perkut will be lost. The game itself does not change.
+Le sue impostazioni in Perkut andranno perse. Il gioco non cambia.
+
+One is missing? Open it first.
+Ne manca una? Aprila prima.
+
+In the works: not available to download yet. Here is what it will add.
+In lavorazione: non si può ancora scaricare. Ecco cosa aggiungerà.
+
+It will keep your games and settings. Lite stays free.
+Manterrà i tuoi giochi e le tue impostazioni. Lite resta gratis.
+
+Follow the project
+Segui il progetto
+
+The scan's settings in one click
+Le impostazioni della scansione in un clic
+
+Everything is set in one go, and undone in one go.
+Tutto si imposta in un colpo e si annulla in un colpo.
+
+Where each hiccup comes from
+Da dove viene ogni scatto
+
+The PC, your router or the Internet: the session report tells you, with the time.
+Il PC, il tuo router o Internet: il resoconto della partita lo dice, con l'ora.
+
+A dashboard beside the game
+Un pannello accanto al gioco
+
+Frames per second, temperature, memory and network. Never on top of the game.
+FPS, temperatura, memoria e rete. Mai sopra il gioco.
+
+A PC that stays set up
+Un PC che resta a posto
+
+Perkut tells you when an update changes a setting, and frees up space on the drive.
+Perkut ti avvisa quando un aggiornamento cambia un'impostazione, e libera spazio sul disco.
+
+Several apps per side
+Più app per lato
+
+One key switches the app shown beside the game, without leaving it.
+Un tasto cambia l'app accanto al gioco, senza uscirne.
+
+Start Perkut with Windows
+Avvia Perkut con Windows
+
+Glance: the key to hold
+Sguardo: il tasto da tenere premuto
+
+Shows the sides without leaving the game. Click to change the key, Delete for none.
+Mostra i lati senza uscire dal gioco. Clicca per cambiare tasto, Canc per nessuno.
+
+Tell me when a game needs me
+Avvisami quando un gioco mi chiama
+
+When a game from the list flashes, for example when a match is found. Experimental.
+Quando un gioco della lista lampeggia, per esempio a partita trovata. In prova.
+
+Try
+Prova
+
+A game
+Un gioco
+
+Protect the screen: dim what is not in use
+Proteggi lo schermo: scurisci ciò che non serve
+
+Outside games, from the edges, never during a video. Good for OLED.
+Fuori dal gioco, a partire dai bordi, mai durante un video. Utile per gli OLED.
+
+{0} min
+{0} min
+
+Suggest a break after
+Proponimi una pausa dopo
+
+The message waits until you leave a full screen game.
+L'avviso aspetta che tu esca da un gioco a schermo intero.
+
+{0} h
+{0} h
+
+Something wrong?
+Un problema?
+
+Perkut prepares the message. You read it, then send it on GitHub.
+Perkut prepara il messaggio. Tu lo rileggi, poi lo invii su GitHub.
+
+Report
+Segnala
+
+Open the settings folder
+Apri la cartella delle impostazioni
+
+Language
+Lingua
+
+Same as Windows: {0}
+Come Windows: {0}
+
+Same as Windows
+Come Windows
+
+Theme
+Tema
+
+Your image...
+Tua immagine...
+
+{0} theme
+Tema {0}
+
+Choose an image
+Scegli un'immagine
+
+This image does not open
+Questa immagine non si apre
+
+Try a PNG or JPG image.
+Prova con un'immagine PNG o JPG.
+
+Press...
+Premi...
+
+PC scan
+Scansione del PC
+
+Copy as image
+Copia come immagine
+
+The image of your scan is copied. Paste it wherever you like.
+L'immagine della scansione è copiata. Incollala dove vuoi.
+
+Cannot copy: {0}
+Impossibile copiare: {0}
+
+at its best
+al massimo
+
+1 point to improve
+1 punto da migliorare
+
+{0} points to improve
+{0} punti da migliorare
+
+Screen, graphics card, memory, drives, network and Windows
+Schermo, scheda video, memoria, dischi, rete e Windows
+
+Scanning...
+Scansione in corso...
+
+Scan again
+Rifai la scansione
+
+Is your PC giving all it has?
+Il tuo PC dà tutto quello che ha?
+
+The scan compares each part to what it can do, then tells you what to change and what you gain. It takes about ten seconds. It changes nothing and sends nothing.
+La scansione confronta ogni pezzo con ciò che sa fare, poi ti dice cosa cambiare e cosa ci guadagni. Dura una decina di secondi. Non modifica niente e non invia niente.
+
+Scan my PC
+Scansiona il mio PC
+
+Everything is at its best
+È tutto al massimo
+
+Scanned today at {0}
+Fatta oggi alle {0}
+
+Scanned yesterday at {0}
+Fatta ieri alle {0}
+
+Scanned on {0} at {1}
+Fatta il {0} alle {1}
+
+Comfort, no effect on frame rate
+Comodità, senza effetto sugli FPS
+
+Small effect
+Effetto piccolo
+
+Medium effect
+Effetto medio
+
+Strong effect
+Effetto forte
+
+Needs a part or a cable
+Serve un pezzo o un cavo
+
+At its best
+Al massimo
+
+Good to know
+Buono a sapersi
+
+Left as you like it
+Lasciato come vuoi tu
+
+Learn more
+Scopri di più
+
+Perkut Pro, in the works, will change some of these in one click.
+Perkut Pro, in lavorazione, farà parte di queste impostazioni in un clic.
+
+Download
+Scarica
+
+Skip
+Ignora
+
+Track again
+Riprendi
+
+Cannot open: {0}
+Impossibile aprire: {0}
+
+refresh rate, connection, G-SYNC
+frequenza, collegamento, G-SYNC
+
+driver, slot, power in games
+driver, slot, potenza in gioco
+
+speed, power, heat
+velocità, alimentazione, calore
+
+amount, speed, dual channel
+quantità, velocità, doppio canale
+
+SSD, free space, health
+SSD, spazio libero, salute
+
+cable or Wi-Fi, router response
+cavo o Wi-Fi, risposta del router
+
+Game Mode, recording, restart
+Modalità gioco, registrazione, riavvio
+
+what is using the processor and memory
+cosa occupa il processore e la memoria
+
+Time spent in the foreground over the last 7 days.
+Il tempo passato in primo piano negli ultimi 7 giorni.
+
+Nothing yet. Time counts as soon as you open a game from your list.
+Ancora niente. Il tempo si conta appena apri un gioco della tua lista.
+
+This week
+Questa settimana
+
+In total
+In totale
+
+Windows antivirus
+L'antivirus di Windows
+
+Windows Search
+La ricerca di Windows
+
+Windows Update
+Windows Update
+
+A Windows service
+Un servizio di Windows
+
+File Explorer
+Esplora file
+
+A virtual machine
+Una macchina virtuale
+
+Windows
+Windows
+
+Windows display
+La visualizzazione di Windows
+
+then {0}
+poi {0}
+
+then {0} more
+poi altri {0}
+
+{0} GB of memory
+{0} GB di memoria
+
+Screen
+Schermo
+
+Graphics card
+Scheda video
+
+Processor
+Processore
+
+Memory
+Memoria
+
+Drives
+Dischi
+
+Network
+Rete
+
+Open programs
+Programmi aperti
+
+Screen refresh rate
+Frequenza dello schermo
+
+{0} of {1} Hz
+{0} Hz su {1}
+
+Your screen shows {0} frames per second. It can show {1}.
+Il tuo schermo mostra {0} immagini al secondo. Può mostrarne {1}.
+
+Settings > Display > Advanced display: pick the highest refresh rate.
+Impostazioni > Sistema > Schermo > Schermo avanzato: scegli la frequenza più alta.
+
+Screen plugged into the graphics card
+Schermo collegato alla scheda video
+
+yes
+sì
+
+no
+no
+
+It is connected to the processor's own chip ({0}), not to your {1}.
+È collegato al chip del processore ({0}), non alla tua {1}.
+
+At the back of the PC, plug the screen cable into the graphics card, not the motherboard.
+Dietro il PC, collega il cavo dello schermo alla scheda video, non alla scheda madre.
+
+G-SYNC or FreeSync
+G-SYNC o FreeSync
+
+on [actif]
+ON
+
+off [coupé]
+OFF
+
+It is off. The screen and the card run at different paces: the picture tears or stutters.
+È disattivato. Lo schermo e la scheda vanno a ritmi diversi: l'immagine si strappa o va a scatti.
+
+Turn on FreeSync or Adaptive-Sync in the screen's own menu, then G-SYNC in the NVIDIA Control Panel.
+Attiva FreeSync o Adaptive-Sync nel menu dello schermo, poi G-SYNC nel Pannello di controllo NVIDIA.
+
+Graphics driver
+Driver della scheda video
+
+missing
+assente
+
+from {0}
+del {0}
+
+Windows is using a fallback driver. Games run very badly with it.
+Windows usa un driver di riserva. Con quello i giochi vanno malissimo.
+
+It is from {0}. Makers release a new one for every big game.
+È del {0}. I produttori ne fanno uscire uno nuovo per ogni grande gioco.
+
+Get the latest from the maker's website, then restart.
+Prendi l'ultimo dal sito del produttore, poi riavvia.
+
+Games on the powerful graphics card
+Giochi sulla scheda video potente
+
+set
+impostato
+
+to set
+da impostare
+
+Your PC has two graphics chips, and Windows picks one by itself for: {0}.
+Il tuo PC ha due chip grafici, e Windows sceglie da solo per: {0}.
+
+Settings > Display > Graphics: add the game, then choose High performance.
+Impostazioni > Sistema > Schermo > Grafica: aggiungi il gioco, poi scegli «Prestazioni elevate».
+
+NVIDIA: maximum performance in games
+NVIDIA: prestazioni massime in gioco
+
+In light games, the card lowers its clock speed. To set for: {0}.
+Nei giochi leggeri la scheda abbassa la frequenza. Da impostare per: {0}.
+
+NVIDIA App > Graphics > the game > Power management mode: prefer maximum performance.
+NVIDIA App > Grafica > il gioco > Modalità di gestione dell'alimentazione: prestazioni massime.
+
+Graphics card slot
+Slot della scheda video
+
+x{0} of x{1}
+x{0} su x{1}
+
+It uses 1 lane instead of {0}. In recent games, it waits for its data.
+Usa 1 linea invece di {0}. Nei giochi recenti aspetta i suoi dati.
+
+It uses {0} lanes instead of {1}. In recent games, it waits for its data.
+Usa {0} linee invece di {1}. Nei giochi recenti aspetta i suoi dati.
+
+With the PC off, move it to the long slot closest to the processor. An SSD can also take some of its lanes: the motherboard manual tells you.
+A PC spento, mettila nello slot lungo più vicino al processore. Anche un SSD può toglierle delle linee: lo dice il manuale della scheda madre.
+
+It is off. The processor sees the card's memory in small pieces, and some games lose a few frames per second.
+È disattivato. Il processore vede la memoria della scheda a pezzetti, e alcuni giochi perdono qualche FPS.
+
+In the BIOS, turn on Above 4G Decoding, then Resizable BAR (Smart Access Memory with AMD). If there is nothing, your motherboard does not allow it.
+Nel BIOS, attiva «Above 4G Decoding», poi «Resizable BAR» («Smart Access Memory» con AMD). Se non c'è, la tua scheda madre non lo permette.
+
+Hardware GPU scheduling
+Pianificazione GPU hardware
+
+on [active]
+ON
+
+after the next restart
+al prossimo riavvio
+
+off [coupée]
+OFF
+
+It is off. The card then relies on the processor to organise its work, and DLSS frame generation does not work.
+È disattivata. La scheda si organizza con l'aiuto del processore, e la generazione di frame del DLSS non funziona.
+
+Settings > Display > Graphics > Default settings: turn it on, then restart.
+Impostazioni > Sistema > Schermo > Grafica > Impostazioni predefinite: attivala, poi riavvia.
+
+Power mode
+Modalità di alimentazione
+
+performance
+prestazioni
+
+on battery
+a batteria
+
+power saver
+risparmio
+
+balanced
+bilanciata
+
+On battery, a laptop holds back its power to last longer.
+A batteria, un portatile trattiene la potenza per durare di più.
+
+Windows is saving power and slowing the processor down.
+Windows risparmia energia e rallenta il processore.
+
+In balanced mode, the processor takes a moment to get back to full speed.
+In modalità bilanciata, il processore ci mette un attimo a ripartire a pieno.
+
+Plug in the charger, then scan again.
+Collega il caricatore, poi rifai la scansione.
+
+Settings > System > Power: choose Best performance.
+Impostazioni > Sistema > Alimentazione: scegli «Prestazioni ottimali».
+
+Processor at full speed
+Processore a piena velocità
+
+Windows limits it to {0}%. It loses its turbo speed.
+Windows lo limita al {0}%. Perde la velocità turbo.
+
+Processor power management > Maximum processor state: 100%.
+Risparmio energia del processore > Livello massimo prestazioni del processore: 100%.
+
+Processor slowdowns
+Rallentamenti del processore
+
+none in 7 days
+nessuno in 7 giorni
+
+{0} in 7 days
+{0} in 7 giorni
+
+In 7 days, the motherboard slowed it down {0} times. It is often heat, or a charger that is too weak.
+In 7 giorni la scheda madre l'ha rallentato {0} volte. Spesso è il calore, o un caricatore troppo debole.
+
+Clean out the dust and check that the fans spin. On a laptop, play with the original charger.
+Togli la polvere dal PC e controlla che le ventole girino. Su un portatile, gioca con il caricatore originale.
+
+Amount of memory
+Quantità di memoria
+
+{0} GB is tight for recent games. The rest spills onto the drive, which is much slower.
+{0} GB sono pochi per i giochi recenti. Il resto finisce sul disco, molto più lento.
+
+Aim for 16 GB, as two sticks. Until then, close your browser before you play.
+Punta a 16 GB, in due moduli. Nel frattempo, chiudi il browser prima di giocare.
+
+Memory speed
+Velocità della memoria
+
+{0} of {1} MT/s
+{0} MT/s su {1}
+
+It runs at {0} MT/s. Your sticks are made for {1}.
+Va a {0} MT/s. I tuoi moduli sono fatti per {1}.
+
+In the BIOS, turn on the XMP, DOCP or EXPO profile. If there is none, your motherboard does not allow it.
+Nel BIOS, attiva il profilo XMP, DOCP o EXPO. Se non c'è, la tua scheda madre non lo permette.
+
+Dual channel memory
+Memoria in doppio canale
+
+a single stick
+un solo modulo
+
+same channel
+stesso canale
+
+With a single stick, memory has half the bandwidth.
+Con un solo modulo, la memoria ha metà della banda.
+
+Your sticks share the same channel, so memory has half the bandwidth.
+I tuoi moduli sono sullo stesso canale: la memoria ha metà della banda.
+
+Add a second identical stick, if a slot is free.
+Aggiungi un secondo modulo identico, se c'è uno slot libero.
+
+Move one stick. The motherboard manual shows the right slots, often the 2nd and 4th.
+Sposta un modulo. Il manuale della scheda madre mostra gli slot giusti, spesso il 2º e il 4º.
+
+Page file
+File di paging
+
+It is off. A game can close suddenly when memory is full.
+È disattivato. Un gioco può chiudersi di colpo quando la memoria è piena.
+
+Advanced > Virtual memory > Change: tick automatic management.
+Avanzate > Memoria virtuale > Cambia: spunta la gestione automatica.
+
+Windows on an SSD
+Windows su un SSD
+
+hard drive
+disco rigido
+
+Windows is on a hard drive. The whole PC waits for it, at startup and in games.
+Windows è su un disco rigido. Tutto il PC lo aspetta, all'avvio e in gioco.
+
+A 500 GB SSD is enough. Many makers provide the tool that copies Windows onto it.
+Basta un SSD da 500 GB. Molti produttori danno lo strumento che ci copia sopra Windows.
+
+Games on an SSD
+Giochi su un SSD
+
+{0} on a hard drive
+{0} su un disco rigido
+
+On a hard drive: {0}. Loading is slow and the picture can stutter.
+Su un disco rigido: {0}. I caricamenti sono lunghi e l'immagine può andare a scatti.
+
+In Steam: right-click the game > Properties > Installed files > Move install folder. Elsewhere, reinstall it on the SSD.
+In Steam: clic destro sul gioco > Proprietà > File installati > Sposta cartella d'installazione. Altrove, reinstallalo sull'SSD.
+
+Free space on the Windows drive
+Spazio libero sul disco di Windows
+
+{0} of {1} GB
+{0} GB su {1}
+
+Only {0} GB left. When almost full, an SSD slows down and updates fail.
+Restano {0} GB. Quasi pieno, un SSD rallenta e gli aggiornamenti falliscono.
+
+Settings > System > Storage: Windows suggests what to remove.
+Impostazioni > Sistema > Archiviazione: Windows propone cosa eliminare.
+
+Drive health
+Salute dei dischi
+
+good
+buona
+
+at risk
+a rischio
+
+Windows reports a problem with: {0}.
+Windows segnala un problema su: {0}.
+
+Copy your important files somewhere else right away, then replace this drive.
+Copia subito altrove i tuoi file importanti, poi sostituisci questo disco.
+
+Wired connection
+Connessione via cavo
+
+cable
+cavo
+
+You play over Wi-Fi. Your ping can jump as soon as someone else uses it.
+Giochi in Wi-Fi. Il ping può saltare appena qualcun altro lo usa.
+
+Run a cable to the router. Too far? Powerline adapters use your power sockets.
+Tira un cavo fino al router. Troppo lontano? Gli adattatori powerline passano dalle prese di corrente.
+
+Network cable speed
+Velocità del cavo di rete
+
+{0} Gbps
+{0} Gb/s
+
+{0} Mbps
+{0} Mb/s
+
+The cable or the port tops out at {0} Mbps. Downloads drag on.
+Il cavo o la presa si ferma a {0} Mb/s. I download vanno per le lunghe.
+
+Try another cable, marked Cat 5e or Cat 6.
+Prova un altro cavo, con scritto Cat 5e o Cat 6.
+
+Router response
+Risposta del router
+
+{0} ms, 1 lost
+{0} ms, 1 perso
+
+{0} ms, {1} lost
+{0} ms, {1} persi
+
+It takes up to {0} ms to answer. Online, that makes games jumpy.
+Ci mette fino a {0} ms a rispondere. Online si va a scatti.
+
+It takes up to {0} ms to answer and loses 1 message out of {1}. Online, that makes games jumpy.
+Ci mette fino a {0} ms a rispondere e perde 1 messaggio su {1}. Online si va a scatti.
+
+It takes up to {0} ms to answer and loses {1} messages out of {2}. Online, that makes games jumpy.
+Ci mette fino a {0} ms a rispondere e perde {1} messaggi su {2}. Online si va a scatti.
+
+Play with a cable, or move closer to the router and use its 5 GHz Wi-Fi.
+Gioca con un cavo, o avvicinati al router e usa il suo Wi-Fi a 5 GHz.
+
+Windows Game Mode
+Modalità gioco di Windows
+
+It is off. It keeps Windows from installing a driver or restarting during a match.
+È disattivata. Impedisce a Windows di installare un driver o di riavviare in piena partita.
+
+Settings > Gaming > Game Mode: turn it on.
+Impostazioni > Giochi > Modalità gioco: attivala.
+
+Optimizations for windowed games
+Ottimizzazioni per i giochi in finestra
+
+They are off. They reduce display lag for DirectX 10 and 11 games in a window.
+Sono disattivate. Riducono il ritardo sullo schermo dei giochi DirectX 10 e 11 in finestra.
+
+Settings > Display > Graphics > Default settings: turn them on.
+Impostazioni > Sistema > Schermo > Grafica > Impostazioni predefinite: attivale.
+
+Constant video recording
+Registrazione video continua
+
+Windows is always filming your games, just in case. The graphics card and the drive work for nothing.
+Windows filma sempre le tue partite, per ogni evenienza. La scheda video e il disco lavorano per niente.
+
+Settings > Gaming > Captures: turn off Record what happened.
+Impostazioni > Giochi > Acquisizioni: disattiva «Registra quello che è successo».
+
+Sticky Keys shortcut
+Scorciatoia dei tasti permanenti
+
+Pressing Shift five times opens a Windows message, even during a match.
+Premere cinque volte Maiusc apre una finestra di Windows, anche in piena partita.
+
+Settings > Accessibility > Keyboard > Sticky keys: turn off the keyboard shortcut.
+Impostazioni > Accessibilità > Tastiera > Tasti permanenti: disattiva la scelta rapida.
+
+Last restart
+Ultimo riavvio
+
+pending
+in attesa
+
+today or yesterday
+oggi o ieri
+
+1 day ago
+1 giorno fa
+
+{0} days ago
+{0} giorni fa
+
+Windows is waiting for a restart to finish an update.
+Windows aspetta un riavvio per finire un aggiornamento.
+
+The PC has not restarted for {0} days. Shut down does not count: Windows then keeps part of its memory.
+Il PC non si riavvia da {0} giorni. «Arresta» non conta: Windows conserva allora una parte della memoria.
+
+Start menu > Power > Restart.
+Menu Start > Arresta > Riavvia il sistema.
+
+Windows suggestions and ads
+Suggerimenti e pubblicità di Windows
+
+off [coupées]
+OFF
+
+on [actives]
+ON
+
+On: {0}.
+Attivi: {0}.
+
+Settings > Privacy & security > General, then System > Notifications.
+Impostazioni > Privacy e sicurezza > Generale, poi Sistema > Notifiche.
+
+Memory integrity
+Integrità della memoria
+
+It protects Windows and can cost a few frames per second. Keep it: some online games require it.
+Protegge Windows e può costare qualche FPS. Tienila: alcuni giochi online la richiedono.
+
+It is a Windows protection. Some online games require it.
+È una protezione di Windows. Alcuni giochi online la richiedono.
+
+Pointer precision
+Precisione del puntatore
+
+The mouse goes further when you move it fast. For shooters, many players turn it off: up to you.
+Il mouse va più lontano quando lo muovi in fretta. Negli sparatutto molti la disattivano: decidi tu.
+
+The mouse always moves the same way, as many prefer in shooters.
+Il mouse si muove sempre allo stesso modo, come molti preferiscono negli sparatutto.
+
+Processor free before playing
+Processore libero prima di giocare
+
+{0}% free
+{0}% libero
+
+{0}% is already in use, with no game: {1}.
+Il {0}% è già occupato, senza nessun gioco: {1}.
+
+Let updates and scans finish, then close what you do not need.
+Lascia finire aggiornamenti e analisi, poi chiudi ciò che non serve.
+
+Memory free before playing
+Memoria libera prima di giocare
+
+{0} of {1}
+{0} su {1}
+
+Only {0} left with no game. The biggest: {1}.
+Restano {0} senza nessun gioco. I più ingordi: {1}.
+
+Close the ones you do not need while playing.
+Chiudi quelli che non ti servono mentre giochi.
+
+Startup programs
+Programmi all'avvio
+
+1 program
+1 programma
+
+{0} programs
+{0} programmi
+
+These can wait until you open them: {0}.
+Questi possono aspettare che tu li apra: {0}.
+
+Settings > Apps > Startup: turn them off. They stay installed.
+Impostazioni > App > Avvio: disattivali. Restano installati.
+
+many small programs
+tanti piccoli programmi
+
+What were you doing, and what did you see? Write in your own language.
+Cosa stavi facendo, e cosa hai visto? Scrivi nella tua lingua.
+
+What goes with your message
+Cosa parte con il tuo messaggio
+
+Your PC and what Perkut logged, without your name. Remove anything you like.
+Il tuo PC e ciò che Perkut ha annotato, senza il tuo nome. Togli quello che vuoi.
+
+The rest happens on GitHub, a public page: nothing is sent until you submit it there. You need a free GitHub account.
+Il resto avviene su GitHub, una pagina pubblica: non parte niente finché non lo invii lì. Serve un account GitHub, gratuito.
+
+Problems already reported
+Problemi già segnalati
+
+Copy
+Copia
+
+Continue on GitHub
+Continua su GitHub
+
+Copied.
+Copiato.
+
+Write what happened first.
+Scrivi prima cos'è successo.
+
+Your text is long: it is copied, paste it in the first box.
+Il testo è lungo: è copiato, incollalo nella prima casella.
+
+Close CS2 first.
+Chiudi prima CS2.
+
+Close the game running in Steam first.
+Chiudi prima il gioco avviato con Steam.
+
+Steam will close and reopen by itself: that is where the size of CS2 is stored.
+Steam si chiuderà e si riaprirà da solo: è lì che si salva la dimensione di CS2.
+
+Close League of Legends first, including the client: it would put the old size back.
+Chiudi prima League of Legends, anche il client: rimetterebbe la vecchia dimensione.
+
+Close Valorant first: it would put the old size back. The Riot client can stay open.
+Chiudi prima Valorant: rimetterebbe la vecchia dimensione. Il client Riot può restare aperto.
+
+{0} h {1}
+{0} h {1}
+
+Close CS2 first: its window would shift.
+Chiudi prima CS2: la sua finestra si sposterebbe.
+
+welcome page
+pagina di benvenuto
+
+tips
+consigli
+
+suggested content in Settings
+contenuti suggeriti nelle Impostazioni
+
+messages in Settings
+messaggi nelle Impostazioni
+
+setup screen
+schermata di configurazione
+
+targeted ads
+pubblicità mirata
