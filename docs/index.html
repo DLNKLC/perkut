@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Perkut, your PC has more under the hood</title>
-<meta name="description" content="Perkut scans your PC, compares each part to what it can do and tells you what to change to play better. Free, for Windows 10 and 11.">
+<title>Perkut, your game in the middle, your apps beside it</title>
+<meta name="description" content="Perkut puts your game at the size you want and keeps your apps beside it. It also scans your PC, to see what it could still give. Free, for Windows 10 and 11.">
 <link rel="canonical" href="https://dlnklc.github.io/perkut/">
 <link rel="alternate" hreflang="en" href="https://dlnklc.github.io/perkut/">
 <link rel="alternate" hreflang="fr" href="https://dlnklc.github.io/perkut/fr/">
@@ -17,8 +17,8 @@
 <link rel="alternate" hreflang="tr" href="https://dlnklc.github.io/perkut/tr/">
 <link rel="alternate" hreflang="ru" href="https://dlnklc.github.io/perkut/ru/">
 <link rel="alternate" hreflang="x-default" href="https://dlnklc.github.io/perkut/">
-<meta property="og:title" content="Perkut, your PC has more under the hood">
-<meta property="og:description" content="Perkut scans your PC, compares each part to what it can do and tells you what to change to play better. Free, for Windows 10 and 11.">
+<meta property="og:title" content="Perkut, your game in the middle, your apps beside it">
+<meta property="og:description" content="Perkut puts your game at the size you want and keeps your apps beside it. It also scans your PC, to see what it could still give. Free, for Windows 10 and 11.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dlnklc.github.io/perkut/">
 <meta property="og:image" content="https://dlnklc.github.io/perkut/images/partage.png">
@@ -74,10 +74,11 @@ nav a,nav button{text-decoration:none;background:none;border:0;padding:9px 0}nav
 nav .nom{margin-right:auto}nav .nom svg{display:block;height:27px;width:137px}nav>*{white-space:nowrap}nav select{font:inherit;color:inherit;background:none;border:0;border-bottom:2px solid;border-radius:0;padding:7px 2px;cursor:pointer;max-width:9.5em}nav select option{color:#12212B;background:#fff}
 @media(max-width:1180px){nav .menu{display:none}}
 @media(max-width:560px){nav{gap:12px;padding-block:12px;font-size:14px}nav .nom svg{height:20px;width:101px}nav .bouton{padding:9px 11px}nav select{max-width:7.4em}}
-#haut{--S:clamp(170px,35svh,560px);--j:clamp(2px,.4vw,14px)}
-.accueil{padding:clamp(18px,4.500svh,64px) calc((100% - var(--l))/2) 0}.accueil>div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px 48px;margin-top:clamp(14px,2.200svh,30px)}
-h1{font:800 clamp(39px,min(6.600vw,11.500svh),230px)/1.01 Anybody,"Arial Black",sans-serif;font-stretch:112%;letter-spacing:-.018em}
-.accueil p{font-size:clamp(18px,1.45vw,32px);line-height:1.42;text-wrap:pretty;max-width:46ch}
+#scan{--S:clamp(170px,34svh,520px);--j:clamp(2px,.4vw,14px)}
+.accueil{padding:clamp(4px,1.200svh,20px) calc((100% - var(--l))/2) 0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 48px;transform:translateY(var(--vide,calc(var(--L)*.0434)));transition:transform .4s ease}
+.titre{padding:clamp(48px,6vw,96px) calc((100% - var(--l))/2) 0}.titre p{font-size:clamp(18px,1.450vw,30px);line-height:1.42;text-wrap:pretty;max-width:60ch;margin-top:clamp(12px,1.600vw,24px)}
+.titre h2{font:800 clamp(37px,5.600vw,190px)/1.01 Anybody,"Arial Black",sans-serif;font-stretch:112%;letter-spacing:-.018em}
+.accueil p{font-size:clamp(17px,1.350vw,28px);line-height:1.42;text-wrap:pretty;max-width:58ch}
 .accueil .prendre{max-width:none;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;font-size:16px}
 #ligne{position:relative;height:var(--S);margin-top:148px;display:flex;gap:var(--j);padding-inline:var(--j);cursor:default;touch-action:pan-y}
 #ligne i{flex:1 1 0;background:var(--fond);position:relative;display:block;border-radius:3px 3px 0 0;transition:opacity .16s}#ligne i+.debut{margin-left:clamp(2px,.5vw,18px)}
@@ -87,24 +88,92 @@ h1{font:800 clamp(39px,min(6.600vw,11.500svh),230px)/1.01 Anybody,"Arial Black",
 #bulle strong{display:flex;justify-content:space-between;gap:16px;font-size:16px}#bulle strong span{color:#FFC12E;text-align:right;white-space:nowrap}#bulle.bas strong span{color:#FF9A7D}#bulle p{color:#C9D6DC;margin-top:2px}
 #pointe{position:absolute;bottom:calc(100% + 8px);left:-9px;width:18px;height:10px;background:var(--encre);clip-path:polygon(0 0,100% 0,50% 100%);transform:translateX(var(--p,40px));pointer-events:none}
 #ligne.calme #bulle,#ligne.calme #pointe{transition:transform .22s cubic-bezier(.2,.8,.3,1)}
-#scan{padding-top:30px}
+#notes{padding-top:30px}
 .tete{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-end;justify-content:space-between}
 .tete h2{font-size:clamp(27px,2.75vw,40px);font-variant-numeric:tabular-nums}.tete .intro{margin-top:8px}
 .tete fieldset{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}.tete legend{float:left;font-weight:600;padding:0}
-#scan .legende{margin-top:22px;padding-top:16px;border-top:3px solid var(--texte);color:var(--doux)}
+#notes .legende{margin-top:22px;padding-top:16px;border-top:3px solid var(--texte);color:var(--doux)}
 #liste{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,4.500vw,72px);margin-top:28px;transition:opacity .3s}#liste.attend{opacity:.22}
 #liste li{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:3px 14px;align-content:start}#liste .force{margin-top:4px;--marque:var(--corail)}#liste h3{font-size:18px;line-height:1.45}#liste li>span{font-weight:600;color:var(--alerte);text-align:right;line-height:1.55}
 #liste p{grid-column:2/4;color:var(--doux);line-height:1.5}#liste p+p{color:var(--texte)}
 #tous{margin-top:28px;background:none;border:2px solid var(--texte);border-radius:7px;padding:9px 18px;font-weight:600}#tous:hover{background:light-dark(#E8EEF1,#22343F)}
 @media(max-width:900px){#liste{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:700px){h1 br{display:none}h1{text-wrap:balance}#ligne{margin-top:142px}#haut{--S:clamp(150px,27svh,240px)}.tete fieldset,.tete .choix{width:100%}.tete .choix button{flex:1 1 auto;padding:0 6px}}
+@media(max-width:700px){.titre br{display:none}.titre h2{text-wrap:balance}#ligne{margin-top:142px}#scan{--S:clamp(150px,27svh,240px)}.tete fieldset,.tete .choix{width:100%}.tete .choix button{flex:1 1 auto;padding:0 6px}}
 @media(min-width:2000px){#liste{grid-template-columns:repeat(4,minmax(0,1fr))}.tete h2{font-size:56px}#ligne{margin-top:190px}#bulle{width:460px;font-size:19px}#bulle strong{font-size:21px}#liste h3{font-size:21px}}
+</style>
+<style>
+#haut{--L:max(min(calc(100vw - 32px),640px),min(calc(100vw - 32px),2300px,calc((100svh - 334px)*2.1)))}
+#demo{--a:25%;--b:50%;--c:25%;--e:100%;width:var(--L);margin:auto}
+@supports(background:paint(x)) or (width:round(1px,1px)){#demo{transition:--a .4s ease,--b .4s ease,--c .4s ease}}
+@property --a{syntax:"<percentage>";inherits:true;initial-value:25%}
+@property --b{syntax:"<percentage>";inherits:true;initial-value:50%}
+@property --c{syntax:"<percentage>";inherits:true;initial-value:25%}
+.phrase{padding:4px calc((100% - var(--l))/2) 0;font-size:clamp(18px,1.72vw,24.500px);line-height:1.4;text-wrap:pretty}@media(min-width:2000px){.phrase{font-size:34px}}
+#pose{height:calc(var(--L)*.386 + var(--pied) + var(--H) + 38px);--H:max(62px,calc(var(--L)*.05));--pied:max(60px,calc(var(--L)*.045 + 14px));display:flex;flex-direction:column;justify-content:flex-end;align-items:center;margin-top:12px;position:relative}
+#ecran{width:var(--e);transition:width .4s ease}
+#ecran>*{display:flex}
+#ecran h1{height:var(--H);align-items:flex-end;font:800 28px/1.02 Anybody,"Arial Black",sans-serif;font-size:calc(var(--L)*.0375);letter-spacing:0;font-stretch:61%;white-space:nowrap}
+h1 span{overflow:visible;transition:font-stretch .4s ease,font-size .4s ease;padding-left:3px}h1 span span{display:block;padding:0;transition:none}
+h1>:nth-child(1),.cotes>:nth-child(1){width:var(--a)}h1>:nth-child(2),.cotes>:nth-child(2){width:var(--b)}h1>:nth-child(3),.cotes>:nth-child(3){width:var(--c)}
+h1>:nth-child(2){font-stretch:128%}
+.cotes{height:36px;margin-bottom:calc(var(--L)*.0045);font-size:15px;line-height:36px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cotes>*{display:flex;align-items:center;gap:9px;border-inline:2px solid;height:15px;margin:11px 0 10px;overflow:hidden}
+.cotes>*+*{border-left:0}.cotes>*::before,.cotes>*::after{content:"";flex:1;height:2px;background:currentColor}
+.cotes>.rien{visibility:hidden}
+#moniteur{position:relative;aspect-ratio:var(--r,32/9);background:#0A1115;border-radius:calc(var(--L)*.007);box-shadow:0 0 0 calc(var(--L)*.0055) #0A1115;overflow:hidden;color:#fff;background:linear-gradient(160deg,#2C4756,#1A2C37 60%)}
+#pied{height:var(--pied);width:calc(var(--L)*.3);margin:calc(var(--L)*.0055) auto 0;display:block;position:relative;z-index:2}
+#pied svg{width:100%;height:100%;display:block;overflow:visible}
+#ecran>#scene{display:block}#moniteur{width:100%}
+#grand{right:var(--loin);flex-direction:row-reverse;text-align:right}#grand svg{width:25px;height:25px}
+/* le simulateur sur tout l'écran : le moniteur sans son cadre, et ses réglages dans une carte */
+#scene:fullscreen{background:#000;display:flex!important;align-items:center;justify-content:center}
+#scene:fullscreen #moniteur{width:min(100vw,calc(100vh*var(--rn,3.556)));flex:none;border-radius:0;box-shadow:none}
+#carte{position:absolute;z-index:5;color:#E9EFF2;--texte:#E9EFF2;--fond:#12212B;--doux:#C9D6DC;--encre:#E9EFF2;font-size:16px;line-height:1.5}
+#carte .choix button:hover{background:#22343F}#carte .choix button[aria-pressed=true]{background:var(--texte);color:var(--fond)}
+#carte .touche{position:static;transform:none;align-items:center}#carte .touche>span{margin:0;color:inherit}#carte .touche kbd{--cote:#6F8B99}
+#carte #etat{padding-top:10px;min-height:0}#carte #etat.serre{color:#FF9A7D}
+#quitter{background:none;border:2px solid #6F8B99;border-radius:7px;padding:8px 14px;font-weight:600;white-space:nowrap}#quitter:hover{background:#22343F}
+#scene.avec:fullscreen{align-items:flex-end;padding-bottom:var(--bande)}
+#carte.bande{inset:auto 0 0;height:var(--bande);padding:0 28px;display:grid;grid-template:auto auto/1fr minmax(0,auto) 1fr;place-content:center stretch;align-items:center;gap:14px 28px}
+#carte.bande #commandes{display:contents}#carte.bande .boutons{grid-area:1/1/2/4;padding-top:0;gap:12px 30px}#carte.bande #regard{grid-area:2/1;white-space:normal}#carte.bande #etat{grid-area:2/2;padding:0;margin:0;max-width:46ch}#carte.bande #quitter{grid-area:2/3;justify-self:end;white-space:normal}
+#carte.flotte{bottom:22px;width:min(440px,calc(var(--place)*1px - 44px));background:#12212BF2;border-radius:14px;padding:20px 22px;display:grid;gap:16px;transition:opacity .3s}#carte.flotte.droit{right:22px}#carte.flotte.gauchi{left:22px}
+#carte.flotte .boutons{padding-top:0;display:grid;gap:12px;justify-content:stretch}#carte.flotte legend{float:none;line-height:1.3;padding:0 0 6px}#carte.flotte .choix{display:flex}#carte.flotte .choix button{flex:1 1 auto;padding:0 8px}#carte.flotte #etat{text-align:left;margin:0;font-size:15px}
+.sombre+#carte.flotte{opacity:.16}
+#carte.mini{top:10px;right:10px}#carte.mini>:not(#quitter){display:none}#carte.mini #quitter{background:#12212BCC}
+#jeu{position:absolute;inset:0 auto 0 var(--a);width:var(--b);height:100%;cursor:none;touch-action:manipulation;background:#C3D1D6}
+.cote{position:absolute;inset-block:0;padding:.5%;transition:opacity .18s;container-type:size}.gauche{left:0;width:var(--pa,var(--a))}.droite{right:0;width:var(--pc,var(--c))}
+.voile{position:absolute;inset:0;background:#000;opacity:0;transition:opacity .18s;pointer-events:none}
+.sombre .voile{opacity:.62;transition-duration:.6s}.cote.vide{visibility:hidden}.plein .cote{opacity:0;pointer-events:none}.plein.regard .cote{opacity:1}
+.fen{position:absolute;inset:3cqmin;border-radius:max(3px,1.6cqmin);overflow:hidden;font-size:clamp(5.500px,4.1cqmin,19px);line-height:1.35;display:grid;grid-template-rows:auto minmax(0,1fr)}
+.fen header{padding:.55em .9em;font-weight:700;display:flex;gap:.6em;align-items:center}
+.chat{background:#3A5362;color:#E9EFF2}.chat header{background:#2C4250}.chat>div{display:grid;grid-template:minmax(0,1fr)/3em 1fr;min-height:0}
+.rail{background:#2C4250;display:grid;gap:.6em;align-content:start;padding:.6em .5em}.rail i{aspect-ratio:1;border-radius:50%;background:#55717F}.rail i:first-child{background:#FFC12E;border-radius:30%}
+.fil{padding:.8em .9em;display:grid;gap:.85em;align-content:end;overflow:hidden}.fil li{display:grid;grid-template-columns:2em 1fr;column-gap:.7em}.fil li>i{width:2em;height:2em;border-radius:50%;grid-row:1/3}.fil b{color:#fff}
+.clip,.membres{display:none}.clip{grid-column:2;width:min(100%,15em);margin-top:.5em;border-radius:.4em;overflow:hidden}.clip svg{display:block;width:100%;height:auto}
+@container (min-height:330px){.clip{display:block}}
+@container (min-height:600px){.fil::after{content:"";height:2.6em;border-radius:.5em;background:#2C4250}.clip{width:min(100%,22em)}}
+@container (min-width:760px){.chat>div{grid-template-columns:3em 1fr 10.500em}.membres{display:grid;gap:.8em;align-content:start;padding:1em;background:#324957}.membres li{display:flex;align-items:center;gap:.7em}.membres i{width:1.700em;height:1.700em;border-radius:50%;background:#55717F}.membres li:nth-last-child(-n+2){opacity:.5}}
+.web{background:#F6F9FA;color:#22343F;grid-template-rows:auto auto 1fr}.web header{background:#D5DFE4;padding-block:.45em 0}.web header b{background:#F6F9FA;border-radius:.5em .5em 0 0;padding:.4em 1em}.web>i{margin:.6em .9em;height:1.7em;border-radius:1em;background:#E3EAED}
+.page{width:min(100%,64em);margin-inline:auto;padding:.2em 1.2em 1em;display:grid;gap:.7em;align-content:start}.page strong{font-size:1.45em;line-height:1.15}.page svg{width:100%;height:auto;border-radius:.4em}
+#moniteur [hidden]{display:none}
+#table{--doux:light-dark(#4A5D69,#A3B5BF);background:var(--fond);color:var(--texte);padding:32px calc((100% - var(--l))/2) clamp(36px,4vw,64px);margin-top:-24px;position:relative}
+#table::before{content:"";position:absolute;inset:0 0 auto;height:34px;background:light-dark(#E3E9EC,#2C3E49)}
+.boutons{display:flex;flex-wrap:wrap;gap:16px 34px;justify-content:center;padding-top:26px}
+.boutons legend{float:left;padding:0 12px 0 0;line-height:44px;font-weight:600}
+.touche{position:absolute;bottom:4px;z-index:3;display:flex;align-items:flex-end;gap:12px;background:none;border:0;padding:0;font-weight:600;line-height:1.25;text-align:left;user-select:none;-webkit-user-select:none;touch-action:none}
+.touche{--loin:min(1%,calc((var(--L) - var(--l))/2));white-space:nowrap}#regard{left:var(--loin)}
+.touche kbd{flex:none;display:grid;place-items:center;width:50px;height:44px;margin-bottom:7px;border-radius:9px;background:#fff;color:#12212B;font:700 24px/1 Archivo,sans-serif;--cote:light-dark(#12212B,#6F8B99);box-shadow:0 7px 0 var(--cote),0 0 0 2px var(--cote),0 7px 0 2px var(--cote)}
+.touche>span{color:var(--encre);margin-bottom:26px}.touche:hover kbd{background:#F1F5F6}.touche:active kbd,.touche.tenu kbd{transform:translateY(5px);box-shadow:0 2px 0 var(--cote),0 0 0 2px var(--cote),0 2px 0 2px var(--cote);background:var(--ambre)}
+#etat{text-align:center;min-height:4em;padding-top:18px;color:var(--doux);max-width:70ch;margin:auto;text-wrap:balance}
+#etat.serre{color:light-dark(#B8310F,#FF9A7D);font-weight:600}
+@media(max-width:900px){#pose{--pied:calc(var(--L)*.045 + 14px);height:calc(var(--L)*.386 + var(--pied) + var(--H) + 106px)}#pied{margin-bottom:68px}#table{margin-top:-92px;padding-top:100px}.touche{bottom:-4px;align-items:center;white-space:normal}#regard{left:0;max-width:48%}#grand{right:0;max-width:48%}.touche>span{font-size:15px;margin:0;color:var(--texte)}}
+@media(max-width:700px){.boutons{justify-content:flex-start;gap:12px 22px}.boutons fieldset{width:100%}.boutons legend{float:none;line-height:1.3;padding-bottom:6px}.choix{display:flex}.choix button{flex:1 1 auto;padding:0 6px}.cotes{font-size:13px}#etat{text-align:left;margin:0}}
 </style>
 <header class="ambre" id="haut">
 <nav>
   <a class="nom" href="#haut" aria-label="Perkut"><svg viewBox="0 0 512 101" aria-hidden="true"><path fill="#12212B" d="M2 100H28V74H43Q60 74 61 62Q63 50 63 37Q63 24 61 12Q60 0 43 0H2ZM28 55V19H33Q36 19 36 22Q37 26 37 37Q37 48 36 52Q36 55 33 55Z M78 100H123V81H105V59H122V40H105V19H123V0H78Z M139 100H165V58H180Q197 58 198 49Q200 40 200 30Q200 21 199 10Q197 0 181 0H139ZM175 100H201L192 52L167 54ZM165 42V19H171Q173 19 173 22Q174 25 174 30Q174 36 173 39Q173 42 171 42Z M225 100H264V59L316 100H362L300 50L362 0H315L264 41V0H225Z M410 100Q426 100 434 95Q441 90 441 77V0H414V74Q414 78 414 80Q412 82 410 82Q407 82 406 80Q405 78 405 74V0H379V77Q379 90 386 95Q393 100 410 100Z M471 100H497V19H510V0H457V19H471Z"/></svg></a>
+  <a class="menu" href="#taille">Wide screens</a>
   <a class="menu" href="#scan">The scan</a>
-  <a class="menu" href="#large">Wide screens</a>
   <a class="menu" href="#difference">The difference</a>
   <a class="menu" href="#pro">Lite and Pro</a>
   <a class="menu" data-lien="depot" href="#versions" hidden>GitHub</a>
@@ -112,16 +181,65 @@ h1{font:800 clamp(39px,min(6.600vw,11.500svh),230px)/1.01 Anybody,"Arial Black",
   <a class="bouton" data-lien="setup" href="#installer">Download</a>
 </nav>
 <div class="accueil">
-  <h1>Your PC has more <br>under the hood.</h1>
-  <div>
-    <p>Perkut scans your PC, compares each part to what it can do, and tells you what to change to play better.</p>
-    <p class="prendre"><a class="bouton" data-lien="setup" href="#installer">Download Perkut Lite</a> Free, Windows 10 and 11, nine languages</p>
+  <p>Perkut puts your game at the size you want and keeps your apps beside it. It also scans your PC, to see what it could still give.</p>
+  <p class="prendre"><a class="bouton" data-lien="setup" href="#installer">Download Perkut Lite</a> Free, Windows 10 and 11, nine languages</p>
+</div>
+<div id="demo">
+  <div id="pose">
+    <div id="ecran">
+      <h1><span>Discord à gauche,</span> <span>ton jeu au centre,</span> <span>Chrome à droite.</span></h1>
+      <div class="cotes" aria-hidden="true"><span>1280 px</span><span>2560 x 1440</span><span>1280 px</span></div>
+      <div id="scene"><div id="moniteur">
+        <canvas id="jeu" role="img" aria-label="Un petit jeu de tir sur cibles, à la taille choisie"></canvas>
+        <div class="cote gauche" aria-hidden="true">
+          <div class="fen chat"><header>Discord</header><div><div class="rail"><i></i><i></i><i></i><i></i></div>
+            <ul class="fil">
+              <li><i style="background:#8FA8D6"></i><b>Sam</b><span>Anyone up for tonight?</span></li>
+              <li><i style="background:#D9B45B"></i><b>Lou</b><span>Me, I'll be home around 8</span></li>
+              <li><i style="background:#8FA8D6"></i><b>Sam</b><span>Same map as yesterday?</span></li>
+              <li><i style="background:#E98B5F"></i><b>Nico</b><span>Yes, and I'm taking the roof this time</span></li>
+              <li><i style="background:#D9B45B"></i><b>Lou</b><span>You say that every time</span></li>
+              <li><i style="background:#E98B5F"></i><b>Nico</b><span>One spot left, who's in?</span></li>
+              <li><i style="background:#6FB7A8"></i><b>Inès</b><span>Me, just finishing dinner</span></li>
+              <li><i style="background:#8FA8D6"></i><b>Sam</b><span>Watch the clip I posted, that jump works first try</span><div class="clip"></div></li>
+              <li><i style="background:#E98B5F"></i><b>Nico</b><span>Starting at 9</span></li>
+            </ul><ul class="membres"><li><i style="background:#D9B45B"></i>Lou</li><li><i style="background:#6FB7A8"></i>Inès</li><li><i style="background:#E98B5F"></i>Nico</li><li><i style="background:#8FA8D6"></i>Sam</li><li><i></i>Jo</li><li><i></i>Max</li></ul></div></div>
+          <div class="voile"></div>
+        </div>
+        <div class="cote droite" aria-hidden="true">
+          <div class="fen web"><header><b>Chrome</b></header><i></i><div class="page">
+            <strong>Finding your mouse sensitivity</strong>
+            <svg viewBox="0 0 120 52"><rect width="120" height="52" fill="#BFD0D8"/><path d="M0 52V38l30-12 26 14 24-20 40 18v14z" fill="#8FA9B5"/><circle cx="92" cy="14" r="7" fill="#FFC12E"/><circle cx="60" cy="26" r="9" fill="#12212B"/><path d="M57 21.500l8 4.500-8 4.500z" fill="#fff"/></svg>
+            Pick a target, turn around, then adjust until you land on it without correcting. Keep the same setting for a week before changing it again.
+            <svg class="suite" viewBox="0 0 360 93"><g transform="translate(0)"><rect width="112" height="66" rx="3" fill="#FFC12E"/><rect x="40" y="10" width="32" height="46" rx="16" fill="#12212B"/><rect x="54" y="18" width="4" height="10" rx="2" fill="#FFC12E"/><rect y="75" width="104" height="6" rx="3" fill="#8FA9B5"/><rect y="87" width="70" height="6" rx="3" fill="#C3D1D6"/></g><g transform="translate(124)"><rect width="112" height="66" rx="3" fill="#47707F"/><path d="M36 40V32a20 20 0 0 1 40 0v8" fill="none" stroke="#fff" stroke-width="5"/><rect x="30" y="36" width="12" height="18" rx="5" fill="#fff"/><rect x="70" y="36" width="12" height="18" rx="5" fill="#fff"/><rect y="75" width="92" height="6" rx="3" fill="#8FA9B5"/><rect y="87" width="84" height="6" rx="3" fill="#C3D1D6"/></g><g transform="translate(248)"><rect width="112" height="66" rx="3" fill="#EF4E2B"/><rect x="20" y="16" width="72" height="24" rx="2" fill="#fff"/><rect x="38" y="16" width="36" height="24" fill="#12212B"/><path d="M52 40h8v8h10v4H42v-4h10z" fill="#fff"/><rect y="75" width="108" height="6" rx="3" fill="#8FA9B5"/><rect y="87" width="60" height="6" rx="3" fill="#C3D1D6"/></g></svg>
+          </div></div>
+          <div class="voile"></div>
+        </div>
+      </div><div id="carte" hidden><button id="quitter" type="button">Exit full screen</button></div></div>
+    </div>
+    <button class="touche" id="regard" type="button"><kbd>F8</kbd><span class="dire">Hold to see the sides</span></button>
+    <button class="touche" id="grand" type="button" hidden><kbd><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6" fill="none" stroke="#12212B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></kbd><span class="dire" id="grand-dit"></span></button>
+    <div id="pied" aria-hidden="true"><svg viewBox="0 0 300 50" preserveAspectRatio="none"><path d="M0 50 24 43H300L286 50Z" fill="#12212B" opacity=".18"/><path d="M128 0H172V40H128Z" fill="#1B2932"/><path d="M128 0H172V9H128Z" fill="#0A1115"/><path d="M36 47Q36 38 48 38H252Q264 38 264 47Z" fill="light-dark(#24343E,#0A1115)"/><path d="M48 38H252L250 40H50Z" fill="#4B626E"/></svg></div>
   </div>
 </div>
-<div id="ligne" role="img" aria-label="Scan"><div id="bulle"></div><div id="pointe"></div></div>
+<div id="table"><div id="commandes">
+  <div class="boutons">
+    <fieldset><legend>Your screen</legend><div class="choix" id="ecrans-choix"><button type="button" data-e="34">34"</button><button type="button" data-e="45">45"</button><button type="button" data-e="45k">45" 5K2K</button><button type="button" data-e="49" aria-pressed="true">49"</button></div></fieldset>
+    <fieldset><legend>Game size</legend><div class="choix" id="formats"><button type="button">21:9</button><button type="button" aria-pressed="true">16:9</button><button type="button">4:3</button></div></fieldset>
+    <fieldset><legend>Position</legend><div class="choix" id="places"><button type="button" data-p="0">Left</button><button type="button" data-p="1" aria-pressed="true">Centre</button><button type="button" data-p="2">Right</button></div></fieldset>
+  </div>
+  <p id="etat" aria-live="polite"></p>
+</div></div>
 </header>
 <main>
-<section class="bande" id="scan">
+<section class="ambre" id="scan">
+  <div class="titre">
+    <h2>Your PC has more <br>under the hood.</h2>
+    <p>Perkut scans your PC, compares each part to what it can do, and tells you what to change to play better.</p>
+  </div>
+  <div id="ligne" role="img" aria-label="Scan"><div id="bulle"></div><div id="pointe"></div></div>
+</section>
+<section class="bande" id="notes">
   <div class="tete">
     <div><h2 id="note">21 points out of 29 at their best</h2>
       <p class="intro" id="pc-essai"></p></div>
@@ -141,7 +259,7 @@ h1{font:800 clamp(39px,min(6.600vw,11.500svh),230px)/1.01 Anybody,"Arial Black",
   <h2>Not just another booster</h2>
   <ul>
     <li><h3>PC and screen, one app</h3>
-      <p>It scans your machine and fits your game on a wide screen. The installer is about 400 KB.</p></li>
+      <p>It scans your machine and fits your game on a wide screen. The installer is about 300 KB.</p></li>
     <li><h3>Measurements, not promises</h3>
       <p>No "+50% frame rate". You see what each part delivers, what it could deliver, and whether it matters.</p></li>
     <li><h3>Nothing buried in Windows</h3>
@@ -186,96 +304,6 @@ h1{font:800 clamp(39px,min(6.600vw,11.500svh),230px)/1.01 Anybody,"Arial Black",
     <div><h3>Everything it checks</h3><dl id="effets"></dl></div>
     <ul id="pieces"></ul>
   </div>
-</section>
-<style>
-#large{background:linear-gradient(var(--ambre) calc(100% - var(--table)),var(--fond) 0);--table:0px;padding-top:clamp(40px,5vw,84px)}
-#large{--L:max(min(calc(100vw - 32px),640px),min(calc(100vw - 32px),2300px,calc((100svh - 334px)*2.1)))}
-#demo{--a:25%;--b:50%;--c:25%;--e:100%;width:var(--L);margin:auto}
-@supports(background:paint(x)) or (width:round(1px,1px)){#demo{transition:--a .4s ease,--b .4s ease,--c .4s ease}}
-@property --a{syntax:"<percentage>";inherits:true;initial-value:25%}
-@property --b{syntax:"<percentage>";inherits:true;initial-value:50%}
-@property --c{syntax:"<percentage>";inherits:true;initial-value:25%}
-.phrase{padding:4px calc((100% - var(--l))/2) 0;font-size:clamp(18px,1.72vw,24.500px);line-height:1.4;text-wrap:pretty}@media(min-width:2000px){.phrase{font-size:34px}}
-#pose{height:calc(var(--L)*.386 + var(--pied) + var(--H) + 38px);--H:max(62px,calc(var(--L)*.05));--pied:max(60px,calc(var(--L)*.045 + 14px));display:flex;flex-direction:column;justify-content:flex-end;align-items:center;margin-top:12px;position:relative}
-#ecran{width:var(--e);transition:width .4s ease}
-#ecran>*{display:flex}
-#ecran h2{height:var(--H);align-items:flex-end;font:800 28px/1.02 Anybody,"Arial Black",sans-serif;font-size:calc(var(--L)*.0375);letter-spacing:0;font-stretch:61%;white-space:nowrap}
-#ecran h2 span{overflow:visible;transition:font-stretch .4s ease,font-size .4s ease;padding-left:3px}#ecran h2 span span{display:block;padding:0;transition:none}
-#ecran h2>:nth-child(1),.cotes>:nth-child(1){width:var(--a)}#ecran h2>:nth-child(2),.cotes>:nth-child(2){width:var(--b)}#ecran h2>:nth-child(3),.cotes>:nth-child(3){width:var(--c)}
-#ecran h2>:nth-child(2){font-stretch:128%}
-.cotes{height:36px;margin-bottom:calc(var(--L)*.0045);font-size:15px;line-height:36px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
-.cotes>*{display:flex;align-items:center;gap:9px;border-inline:2px solid;height:15px;margin:11px 0 10px;overflow:hidden}
-.cotes>*+*{border-left:0}.cotes>*::before,.cotes>*::after{content:"";flex:1;height:2px;background:currentColor}
-.cotes>.rien{visibility:hidden}
-#moniteur{position:relative;aspect-ratio:var(--r,32/9);background:#0A1115;border-radius:calc(var(--L)*.007);box-shadow:0 0 0 calc(var(--L)*.0055) #0A1115;overflow:hidden;color:#fff;background:linear-gradient(160deg,#2C4756,#1A2C37 60%)}
-#pied{height:var(--pied);width:calc(var(--L)*.3);margin:calc(var(--L)*.0055) auto 0;display:block;position:relative;z-index:2}
-#pied svg{width:100%;height:100%;display:block;overflow:visible}
-#jeu{position:absolute;inset:0 auto 0 var(--a);width:var(--b);height:100%;cursor:none;touch-action:manipulation;background:#C3D1D6}
-.cote{position:absolute;inset-block:0;padding:.5%;transition:opacity .18s;container-type:size}.gauche{left:0;width:var(--pa,var(--a))}.droite{right:0;width:var(--pc,var(--c))}
-.voile{position:absolute;inset:0;background:#000;opacity:0;transition:opacity .18s;pointer-events:none}
-.sombre .voile{opacity:.62;transition-duration:.6s}.cote.vide{visibility:hidden}.plein .cote{opacity:0;pointer-events:none}.plein.regard .cote{opacity:1}
-.fen{position:absolute;inset:3cqmin;border-radius:max(3px,1.6cqmin);overflow:hidden;font-size:clamp(5.500px,4.1cqmin,19px);line-height:1.35;display:grid;grid-template-rows:auto 1fr}
-.fen header{padding:.55em .9em;font-weight:700;display:flex;gap:.6em;align-items:center}
-.chat{background:#3A5362;color:#E9EFF2}.chat header{background:#2C4250}.chat>div{display:grid;grid-template-columns:3em 1fr}
-.rail{background:#2C4250;display:grid;gap:.6em;align-content:start;padding:.6em .5em}.rail i{aspect-ratio:1;border-radius:50%;background:#55717F}.rail i:first-child{background:#FFC12E;border-radius:30%}
-.fil{padding:.8em .9em;display:grid;gap:.85em;align-content:end;overflow:hidden}.fil li{display:grid;grid-template-columns:2em 1fr;column-gap:.7em}.fil li>i{width:2em;height:2em;border-radius:50%;grid-row:1/3}.fil b{color:#fff}
-.web{background:#F6F9FA;color:#22343F;grid-template-rows:auto auto 1fr}.web header{background:#D5DFE4;padding-block:.45em 0}.web header b{background:#F6F9FA;border-radius:.5em .5em 0 0;padding:.4em 1em}.web>i{margin:.6em .9em;height:1.7em;border-radius:1em;background:#E3EAED}
-.page{padding:.2em 1.2em 1em;display:grid;gap:.7em;align-content:start}.page strong{font-size:1.45em;line-height:1.15}.page svg{width:100%;height:auto;border-radius:.4em}
-#moniteur [hidden]{display:none}
-#table{--doux:light-dark(#4A5D69,#A3B5BF);background:var(--fond);color:var(--texte);padding:32px calc((100% - var(--l))/2) clamp(36px,4vw,64px);margin-top:-24px;position:relative}
-#table::before{content:"";position:absolute;inset:0 0 auto;height:34px;background:light-dark(#E3E9EC,#2C3E49)}
-.boutons{display:flex;flex-wrap:wrap;gap:16px 34px;justify-content:center;padding-top:26px}
-.boutons legend{float:left;padding:0 12px 0 0;line-height:44px;font-weight:600}
-.touche{position:absolute;bottom:4px;z-index:3;display:flex;align-items:flex-end;gap:12px;background:none;border:0;padding:0;font-weight:600;line-height:1.25;text-align:left;user-select:none;-webkit-user-select:none;touch-action:none}
-.touche{--loin:min(1%,calc((var(--L) - var(--l))/2));white-space:nowrap}#regard{left:var(--loin)}
-.touche kbd{flex:none;display:grid;place-items:center;width:50px;height:44px;margin-bottom:7px;border-radius:9px;background:#fff;color:#12212B;font:700 24px/1 Archivo,sans-serif;--cote:light-dark(#12212B,#6F8B99);box-shadow:0 7px 0 var(--cote),0 0 0 2px var(--cote),0 7px 0 2px var(--cote)}
-.touche>span{color:var(--encre);margin-bottom:26px}.touche:hover kbd{background:#F1F5F6}.touche:active kbd,.touche.tenu kbd{transform:translateY(5px);box-shadow:0 2px 0 var(--cote),0 0 0 2px var(--cote),0 2px 0 2px var(--cote);background:var(--ambre)}
-#etat{text-align:center;min-height:4em;padding-top:18px;color:var(--doux);max-width:70ch;margin:auto;text-wrap:balance}
-#etat.serre{color:light-dark(#B8310F,#FF9A7D);font-weight:600}
-@media(max-width:900px){#pose{--pied:calc(var(--L)*.045 + 14px);height:calc(var(--L)*.386 + var(--pied) + var(--H) + 106px)}#pied{margin-bottom:68px}#table{margin-top:-92px;padding-top:100px}.touche{bottom:-4px;align-items:center;white-space:normal}#regard{left:0;max-width:80%}.touche>span{font-size:15px;margin:0;color:var(--texte)}}
-@media(max-width:700px){.boutons{justify-content:flex-start;gap:12px 22px}.boutons fieldset{width:100%}.boutons legend{float:none;line-height:1.3;padding-bottom:6px}.choix{display:flex}.choix button{flex:1 1 auto;padding:0 6px}.cotes{font-size:13px}#etat{text-align:left;margin:0}}
-</style>
-<section class="ambre" id="large">
-<p class="phrase">Got a wide screen? Give your game the size of a normal one and keep your apps beside it.</p>
-<div id="demo">
-  <div id="pose">
-    <div id="ecran">
-      <h2><span>Discord à gauche,</span> <span>ton jeu au centre,</span> <span>Chrome à droite.</span></h2>
-      <div class="cotes" aria-hidden="true"><span>1280 px</span><span>2560 x 1440</span><span>1280 px</span></div>
-      <div id="moniteur">
-        <canvas id="jeu" role="img" aria-label="Un petit jeu de tir sur cibles, à la taille choisie"></canvas>
-        <div class="cote gauche" aria-hidden="true">
-          <div class="fen chat"><header>Discord</header><div><div class="rail"><i></i><i></i><i></i><i></i></div>
-            <ul class="fil">
-              <li><i style="background:#E98B5F"></i><b>Nico</b><span>One spot left, who's in?</span></li>
-              <li><i style="background:#6FB7A8"></i><b>Inès</b><span>Me, just finishing dinner</span></li>
-              <li><i style="background:#8FA8D6"></i><b>Sam</b><span>Watch the clip I posted, that jump works first try</span></li>
-              <li><i style="background:#E98B5F"></i><b>Nico</b><span>Starting at 9</span></li>
-            </ul></div></div>
-          <div class="voile"></div>
-        </div>
-        <div class="cote droite" aria-hidden="true">
-          <div class="fen web"><header><b>Chrome</b></header><i></i><div class="page">
-            <strong>Finding your mouse sensitivity</strong>
-            <svg viewBox="0 0 120 52"><rect width="120" height="52" fill="#BFD0D8"/><path d="M0 52V38l30-12 26 14 24-20 40 18v14z" fill="#8FA9B5"/><circle cx="92" cy="14" r="7" fill="#FFC12E"/><circle cx="60" cy="26" r="9" fill="#12212B"/><path d="M57 21.500l8 4.500-8 4.500z" fill="#fff"/></svg>
-            Pick a target, turn around, then adjust until you land on it without correcting. Keep the same setting for a week before changing it again.
-          </div></div>
-          <div class="voile"></div>
-        </div>
-      </div>
-    </div>
-    <button class="touche" id="regard" type="button"><kbd>F8</kbd>Hold to see the sides</button>
-    <div id="pied" aria-hidden="true"><svg viewBox="0 0 300 50" preserveAspectRatio="none"><path d="M0 50 24 43H300L286 50Z" fill="#12212B" opacity=".18"/><path d="M128 0H172V40H128Z" fill="#1B2932"/><path d="M128 0H172V9H128Z" fill="#0A1115"/><path d="M36 47Q36 38 48 38H252Q264 38 264 47Z" fill="light-dark(#24343E,#0A1115)"/><path d="M48 38H252L250 40H50Z" fill="#4B626E"/></svg></div>
-  </div>
-</div>
-<div id="table">
-  <div class="boutons">
-    <fieldset><legend>Your screen</legend><div class="choix" id="ecrans-choix"><button type="button" data-e="34">34"</button><button type="button" data-e="45">45"</button><button type="button" data-e="45k">45" 5K2K</button><button type="button" data-e="49" aria-pressed="true">49"</button></div></fieldset>
-    <fieldset><legend>Game size</legend><div class="choix" id="formats"><button type="button">21:9</button><button type="button" aria-pressed="true">16:9</button><button type="button">4:3</button></div></fieldset>
-    <fieldset><legend>Position</legend><div class="choix" id="places"><button type="button" data-p="0">Left</button><button type="button" data-p="1" aria-pressed="true">Centre</button><button type="button" data-p="2">Right</button></div></fieldset>
-  </div>
-  <p id="etat" aria-live="polite"></p>
-</div>
 </section>
 <section class="bande petrole" id="taille">
   <div class="duo envers">
@@ -368,7 +396,7 @@ details p{color:var(--doux);padding-bottom:18px;max-width:68ch}
   <ol>
     <li><b aria-hidden="true">1</b><h3>Download the installer</h3>
       <div>
-      <p><strong>Perkut-Setup.exe</strong> is about 400 KB. GitHub shows its <span class="uni">SHA-256</span> digest next to it, so you can check it is the right file.</p>
+      <p><strong>Perkut-Setup.exe</strong> is about 300 KB. GitHub shows its <span class="uni">SHA-256</span> digest next to it, so you can check it is the right file.</p>
       <a class="bouton" data-lien="setup" href="#installer">Download for Windows</a>
       <p id="attente">The link works once this site is online on GitHub.</p></div></li>
     <li><b aria-hidden="true">2</b><h3>Get past the Windows warning</h3>
@@ -453,12 +481,13 @@ footer{border-top:1px solid #33444F;padding:36px calc((100% - var(--l))/2) 48px;
 <section class="bande petrole" id="versions">
   <div><h2>What's new</h2></div>
   <ul>
+    <li><h3>1.8</h3><p>Outside games, the screen no longer dims by itself. That option is made for OLED screens: it now waits for you to turn it on in Settings.</p></li>
     <li><h3>1.7</h3><p>First public version. The app speaks nine languages. Give it a picture of yours and it takes its colors. A button prepares the message when something is wrong. When a new version is out, an Update button shows up, and the file is checked before it is installed.</p></li>
   </ul>
 </section>
 <footer class="petrole">
   <p>Perkut is an independent project, not affiliated with Valve, Riot Games, Discord, Google, NVIDIA, Microsoft, Intel, AMD or the other brands mentioned. Their names belong to their owners. © 2026 Perkut</p>
-  <ul><li><a href="#haut">Back to top</a></li><li><a href="#methode">How it works</a></li><li><a href="#large">Wide screens</a></li><li><a href="#change">What the app changes</a></li><li><a href="#pro">Lite and Pro</a></li><li><a href="#installer">Install</a></li><li><a href="#questions">Questions</a></li>
+  <ul><li><a href="#haut">Back to top</a></li><li><a href="#methode">How it works</a></li><li><a href="#taille">Wide screens</a></li><li><a href="#change">What the app changes</a></li><li><a href="#pro">Lite and Pro</a></li><li><a href="#installer">Install</a></li><li><a href="#questions">Questions</a></li>
   <li data-lien="problemes" hidden><a href="#questions">Report a problem</a></li></ul>
   <p lang="en-US" class="riot">Perkut isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
   <ul class="langues"><li><a href="index.html" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="fr/index.html" hreflang="fr" lang="fr">Français</a></li><li><a href="de/index.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="es/index.html" hreflang="es" lang="es">Español</a></li><li><a href="it/index.html" hreflang="it" lang="it">Italiano</a></li><li><a href="lb/index.html" hreflang="lb" lang="lb">Lëtzebuergesch</a></li><li><a href="pt/index.html" hreflang="pt" lang="pt">Português</a></li><li><a href="tr/index.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="ru/index.html" hreflang="ru" lang="ru">Русский</a></li></ul>
@@ -599,7 +628,7 @@ const couper = t => t.split('|'), entier = t => [t.replace('|', ' ')];      // �
 const serree = t => { const m = mesurer(t); return m[0] * .56 + m[1] * .44; };          // pas plus étroit que 61 %
 const etirer = (t, r) => { const m = mesurer(t); for (let i = 1; i < 5; i++) if (r <= m[i]) return borne(PAS[i - 1] + 25 * (r - m[i - 1]) / (m[i] - m[i - 1]), 61, 150); return 150; };
 function titrer(z) {
-  const L = $('demo').offsetWidth * z.e.mm[0] / 1193, morceaux = phrases(z), h = $('demo').querySelector('h2'), haut = h.offsetHeight;
+  const L = $('demo').offsetWidth * z.e.mm[0] / 1193, morceaux = phrases(z), h = $('demo').querySelector('h1'), haut = h.offsetHeight;
   const place = [z.g, z.jeu, z.d].map(v => v / z.l * L - Math.max(8, L * .019));
   const essai = lignes => Math.min(...morceaux.map((t, i) => t ? place[i] / Math.max(...(lignes === 1 ? entier(t) : couper(t)).map(serree)) : 1e9), haut * (lignes === 1 ? .84 : .47));
   const s1 = essai(1), s2 = essai(2), n = s2 > s1 * 1.15 ? 2 : 1, s = Math.max(12, n === 1 ? s1 : s2);
@@ -613,15 +642,16 @@ function titrer(z) {
 }
 function montrer() {
   const z = zones(), pc = v => v / z.l * 100 + '%', D = $('demo').style, plein = etat.f === 'plein', large = $('demo').offsetWidth * z.e.mm[0] / 1193;
-  D.setProperty('--e', z.e.mm[0] / 11.93 + '%'); D.setProperty('--r', z.e.px[0] + '/' + z.e.px[1]);
+  D.setProperty('--e', z.e.mm[0] / 11.93 + '%'); D.setProperty('--r', z.e.px[0] + '/' + z.e.px[1]); D.setProperty('--rn', z.e.px[0] / z.e.px[1]);
   D.setProperty('--a', pc(z.g)); D.setProperty('--b', pc(z.jeu)); D.setProperty('--c', pc(z.d));
+  $('haut').style.setProperty('--vide', Math.max(0, $('demo').offsetWidth * (.368 - z.e.mm[0] / 1193 * z.e.px[1] / z.e.px[0])) / 2 + 'px');       // un écran moins haut laisse de la place au-dessus : la présentation s'y centre
   D.setProperty('--pa', plein ? '25%' : 'var(--a)'); D.setProperty('--pc', plein ? '25%' : 'var(--c)');
   const m = $('moniteur').classList;
   m.toggle('plein', plein); m.toggle('regard', etat.regard); m.toggle('sombre', etat.enJeu && !etat.regard);
   document.querySelector('.gauche').classList.toggle('vide', !plein && !z.g); document.querySelector('.droite').classList.toggle('vide', !plein && !z.d);
   const c = document.querySelectorAll('.cotes>*'), dit = [z.g, z.jeu, z.d];
   dit.forEach((v, i) => { c[i].classList.toggle('rien', !v); c[i].textContent = !v ? '' : i === 1 ? (v / z.l * large > 130 ? v + ' x ' + z.e.px[1] : v) : v / z.l * large > 78 ? v + ' px' : v; });
-  titrer(z);
+  if (enGrand()) ranger(z); else titrer(z);
   for (const b of document.querySelectorAll('[data-e]')) b.setAttribute('aria-pressed', b.dataset.e === etat.e);
   for (const b of document.querySelectorAll('[data-p]')) { b.setAttribute('aria-pressed', !plein && +b.dataset.p === etat.p); b.disabled = plein; }
   const liste = [['plein', T('Plein écran', 'Full screen')], ...formats(z.e).map(f => [f, f])];
@@ -655,6 +685,33 @@ $('regard').addEventListener('keyup', () => regarder(false));
 // La vraie touche marche aussi : « < », ou F8.
 addEventListener('keydown', ev => { if (ev.repeat || ev.ctrlKey || ev.altKey || ev.metaKey) return; if (ev.code === 'IntlBackslash' || ev.key === 'F8') { ev.preventDefault(); regarder(true); } });
 addEventListener('keyup', ev => { if (ev.code === 'IntlBackslash' || ev.key === 'F8') regarder(false); });
+// ------------------------------------------------ Le simulateur sur tout l'écran. Sur un écran large, c'est la vraie grandeur.
+const enGrand = () => document.fullscreenElement === $('scene');
+const large = screen.width / screen.height > 2.2;                       // le visiteur a lui-même un écran large
+function ranger(z) {                                                    // les réglages : sous l'image s'il reste une bande noire, sinon à côté du jeu
+  const l = innerWidth, h = innerHeight, libre = h - l * z.e.px[1] / z.e.px[0], mini = l < 1180 ? 190 : 150, place = Math.max(z.g, z.d) / z.l * l;
+  const plein = etat.f === 'plein', bande = l >= 900 && libre >= mini * .85 ? Math.max(libre / 2, Math.min(libre, mini)) : 0;
+  $('scene').style.setProperty('--bande', bande + 'px'); $('scene').classList.toggle('avec', !!bande);
+  $('carte').className = bande ? 'bande' : (plein || place >= 330) && h >= 560 ? 'flotte ' + (z.d >= z.g ? 'droit' : 'gauchi') : 'mini';
+  $('carte').style.setProperty('--place', plein ? 484 : place);
+  $('commandes').querySelector('fieldset').hidden = large;              // son écran est déjà le bon
+}
+function agrandir() {
+  if (enGrand()) { document.exitFullscreen(); return; }
+  $('scene').requestFullscreen({ navigationUI: 'hide' }).then(() => { try { screen.orientation.lock('landscape').catch(() => { }); } catch (e) { } }, () => { });
+}
+if (document.fullscreenEnabled) {
+  $('grand').hidden = false; $('grand-dit').textContent = large ? T('Voir en vraie grandeur', 'See it in real size') : T('Voir en plein écran', 'View in full screen');
+  $('grand').addEventListener('click', agrandir); $('quitter').addEventListener('click', agrandir);
+  $('carte').addEventListener('pointerenter', () => entrer(false));
+  document.addEventListener('fullscreenchange', () => {
+    const oui = enGrand(), c = $('carte');
+    c.hidden = !oui; if (document.activeElement) document.activeElement.blur();
+    if (oui) c.prepend($('regard'), $('commandes')); else { $('table').append($('commandes')); $('pose').insertBefore($('regard'), $('grand')); $('commandes').querySelector('fieldset').hidden = false; }
+    etat.enJeu = false; montrer();
+  });
+  addEventListener('resize', () => { if (enGrand()) montrer(); });
+}
 const entrer = oui => { if (etat.enJeu !== oui) { etat.enJeu = oui; montrer(); } };
 for (const c of document.querySelectorAll('.cote')) c.addEventListener('pointerenter', () => entrer(false));
 // ------------------------------------------------ Le jeu : un stand de tir en perspective
@@ -737,7 +794,7 @@ function boucle(t) {
 const animer = () => { if (!S.tourne) { S.tourne = true; requestAnimationFrame(boucle); } };
 const viser = ev => { const r = toile.getBoundingClientRect(); S.x = borne((ev.clientX - r.left) / r.width, 0, 1); S.y = borne((ev.clientY - r.top) / r.height, 0, 1); animer(); };
 toile.addEventListener('pointermove', viser);
-for (const x of ['pointerenter', 'pointerdown']) toile.addEventListener(x, () => entrer(true));
+for (const x of ['pointerenter', 'pointermove', 'pointerdown']) toile.addEventListener(x, () => entrer(true));
 toile.addEventListener('pointerdown', ev => {
   viser(ev);
   const t = performance.now(), px = S.x * S.l, py = S.y * S.h, marge = ev.pointerType === 'mouse' ? 3 : 16;
@@ -768,6 +825,7 @@ const navigateur = (x = 270) => `<g transform="translate(${x} 8)"><rect width="7
 const partie = (x = 91, l = 174) => `<svg x="${x}" y="4" width="${l}" height="92" viewBox="${-l / 2} 0 ${l} 92"><path d="M-200 0h400v92h-400z" fill="#DCE6EA"/><path d="M-200 0h400L64 26H-64z" fill="#93A8B2"/><path d="M-90 6h50l12 10h-44zM30 6h50L62 16H22z" fill="#fff"/><path d="M-200 92h400L64 52H-64z" fill="#BCCBD2"/><path d="M-64 47H64v5H-64z" fill="#35596A"/><path d="M-3 92h6L.5 52h-1z" fill="#FFC12E"/><path d="M-62 78h22v-26h-22z" fill="#47707F"/><path d="M-40 78l12-8V48l-12 4z" fill="#1D3642"/><path d="M42 74h26V56H42z" fill="#47707F"/><path d="M42 74l-9-6V53l9 3z" fill="#5E8799"/>${[[14, 36, 9, 62], [-16, 44, 5.500, 57]].map(([a, b, r, p]) => `<path d="M${a - .6} ${b}h1.200v${p - b}h-1.200z" fill="#12212B"/><circle cx="${a}" cy="${b}" r="${r}" fill="#EF4E2B"/><circle cx="${a}" cy="${b}" r="${r * .68}" fill="#fff"/><circle cx="${a}" cy="${b}" r="${r * .38}" fill="#EF4E2B"/>`).join('')}</svg>`;
 const ombre = '<path d="M4 4h87v92H4zM265 4h87v92h-87z" fill="#000" opacity=".64"/>';
 const fleche = (x, s) => `<path d="M${x} 50h${-s * 16}M${x - s * 10} 43l${-s * 7} 7 ${s * 7} 7" fill="none" stroke="#EF4E2B" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/>`;
+document.querySelector('.clip').innerHTML = partie().replace('</svg>', '<circle cy="46" r="13" fill="#12212B"/><path d="M-4 39l12 7-12 7z" fill="#fff"/></svg>');
 function film() {
   const dessins = [
     conversation(22) + navigateur(256) + partie() + fleche(20, 1) + fleche(336, -1),
@@ -786,7 +844,12 @@ function tout() {
 }
 $('langue').addEventListener('change', ev => { const o = ev.target.selectedOptions[0]; try { localStorage.setItem('langue', o.lang); } catch (e) { } location.href = o.value + location.hash; });
 const place = new ResizeObserver(montrer);
-scanner(); tout();
+{ // Les barres montent quand on arrive dessus, pas avant : le simulateur est au-dessus.
+  dresser(); lister(); bulle(); noter();
+  const arrivee = new IntersectionObserver(l => { if (l.some(e => e.isIntersecting)) { arrivee.disconnect(); if (!essai.lus) scanner(); } }, { threshold: .35 });
+  arrivee.observe($('ligne'));
+}
+tout();
 new ResizeObserver(() => { if (essai.barres.length) bulle(); }).observe($('ligne'));
 document.fonts.load('800 40px Anybody', document.title + document.querySelector('h1').textContent).then(() => { for (const t in connues) delete connues[t]; montrer(); place.observe($('table')); if (essai.barres.length) bulle(); });
 }

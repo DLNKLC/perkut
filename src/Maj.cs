@@ -148,6 +148,7 @@ static class Maj
             catch (Exception erreur)
             {
                 lancee = DateTime.UtcNow.AddMinutes(-2);
+                prochaine = DateTime.MinValue;          // la page a pu changer entre-temps : on la relit avant l'essai suivant
                 Journal.Noter("Mise à jour impossible : " + erreur.Message);
             }
         });

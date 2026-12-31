@@ -1,9 +1,9 @@
 ; L'installeur de Perkut. Pour l'utilisateur seulement : aucun droit d'administrateur n'est demandé.
-; Fabriqué par construire.cmd, ou à la main :  makensis /DVERSION=1.7 Perkut.nsi
+; Fabriqué par construire.cmd, ou à la main :  makensis /DVERSION=1.8 Perkut.nsi
 
 Unicode true
 !ifndef VERSION
-  !define VERSION "1.7"
+  !define VERSION "1.8"
 !endif
 !define NOM "Perkut"
 !define EDITION "Lite"

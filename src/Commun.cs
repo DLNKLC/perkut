@@ -11,7 +11,7 @@ using Microsoft.Win32;
 static class Produit
 {
     public const string Nom = "Perkut";
-    public const string Version = "1.7";
+    public const string Version = "1.8";
     public const string Edition = "Lite", Installeur = "Perkut-Setup.exe";
     public static readonly bool Beta = false;
 

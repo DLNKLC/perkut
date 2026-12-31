@@ -20,7 +20,7 @@ body:
       label: Your PC / Ton PC
       description: "Perkut and Windows versions, parts, screen. / Versions de Perkut et de Windows, pièces, écran."
       placeholder: |
-        Perkut Lite 1.7
+        Perkut Lite 1.8
         Windows 11 25H2
         Core i5-12400, GeForce RTX 4060, 16 GB
         34 in, 3440 x 1440, 100%

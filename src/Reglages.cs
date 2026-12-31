@@ -63,7 +63,7 @@ class Reglages
     public string Langue = "";          // « fr », « en », ou vide pour celle de Windows
     public string Apparence = "perkut"; // le thème
     public bool Alerte = true;          // prévenir quand un jeu appelle
-    public int Ecran = 5;               // minutes avant d'assombrir une zone inutilisée, 0 pour OFF
+    public int Ecran;                   // minutes avant d'assombrir une zone inutilisée, 0 pour OFF
     public int Pause;                   // heures de jeu avant de proposer une pause, 0 pour OFF
     public int Regard;                  // la touche du coup d'œil, 0 pour aucune
     readonly List<string> autres = new List<string>();      // les réglages d'une autre édition, gardés tels quels

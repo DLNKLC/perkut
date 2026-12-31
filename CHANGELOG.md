@@ -2,6 +2,11 @@
 
 [En français, plus bas](#nouveautés)
 
+## 1.8
+
+- Outside games, the screen no longer dims by itself. That option is made for OLED screens, and it was on from the start. It now waits for you to turn it on in Settings. If you already have 1.7, turn it off there: Protect the screen > OFF.
+- If an update fails, the app looks at GitHub again before the next try.
+
 ## 1.7
 
 First public version.
@@ -24,6 +29,11 @@ The version that ran only on my PC: the scan, the game at the right size on a wi
 ---
 
 # Nouveautés
+
+## 1.8
+
+- Hors jeu, l'écran ne s'assombrit plus tout seul. Cette option ménage les écrans OLED, et elle était active dès le départ. Elle attend maintenant que tu l'actives dans les réglages. Si tu as déjà la 1.7, coupe-la à cet endroit : Protéger l'écran > OFF.
+- Si une mise à jour échoue, l'app regarde de nouveau GitHub avant l'essai suivant.
 
 ## 1.7
 

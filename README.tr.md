@@ -9,7 +9,7 @@ PC'de oynayanlar için küçük bir Windows uygulaması. İki iş yapar:
 - **PC'ni tarar** ve her parçanın daha ne verebileceğini gösterir,
 - geniş ekranda **oyununu istediğin boyuta getirir**, uygulamaların da yanında durur.
 
-Ücretsiz, Windows 10 ve 11, yaklaşık 400 KB, dokuz dil, hesap yok.
+Ücretsiz, Windows 10 ve 11, yaklaşık 300 KB, dokuz dil, hesap yok.
 
 **[Perkut Lite'ı indir](../../releases/latest/download/Perkut-Setup.exe)** ya da önce [demoyu tarayıcında dene](https://dlnklc.github.io/perkut/tr/).
 
@@ -99,7 +99,7 @@ Kaldırmak için Windows'taki yüklü uygulamalar listesini kullan.
 
 ## Ne denendi, ne denenmedi
 
-Windows 11'li, 49 inç ekranlı kendi PC'm. Bir de daha eski bir sürümün, 1.1'in, kurulduğu, kullanıldığı ve kaldırıldığı yepyeni bir Windows.
+Windows 11'li, 49 inç ekranlı kendi PC'm. Bir de kurulduğu, kullanıldığı, güncellendiği ve kaldırıldığı yepyeni bir Windows.
 
 Dizüstüler, AMD ve Intel kartlar ve diğer ekranlar yalnızca simülasyonda kontrol edildi. Sürprizleri orada bekliyorum. Tarama senin PC'nde yanılırsa bana söyle: bu proje için yapabileceğin en faydalı şey bu. Uygulamada **Ayarlar > Bildir**, mesajı PC'nin bilgileriyle hazırlar. Sen okursun, sonra buradan gönderirsin. İstersen Türkçe olarak [kendin de yazabilirsin](../../issues/new/choose).
 

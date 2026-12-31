@@ -9,7 +9,7 @@ Una piccola app Windows per chi gioca su PC. Fa due cose:
 - **scansiona il tuo PC** e ti mostra cosa può ancora dare ogni pezzo,
 - su uno schermo largo, **porta il gioco alla dimensione che vuoi**, con le tue app accanto.
 
-Gratis, Windows 10 e 11, circa 400 KB, nove lingue, nessun account.
+Gratis, Windows 10 e 11, circa 300 KB, nove lingue, nessun account.
 
 **[Scarica Perkut Lite](../../releases/latest/download/Perkut-Setup.exe)**, oppure [prova prima la demo nel browser](https://dlnklc.github.io/perkut/it/).
 
@@ -99,7 +99,7 @@ Per toglierla, usa l'elenco delle app installate di Windows.
 
 ## Cosa è stato provato, e cosa no
 
-Il mio PC, con Windows 11 e uno schermo da 49 pollici. E un Windows appena installato, dove una versione precedente, la 1.1, è stata installata, usata e tolta.
+Il mio PC, con Windows 11 e uno schermo da 49 pollici. E un Windows appena installato, dove è stata installata, usata, aggiornata e tolta.
 
 I portatili, le schede AMD e Intel e gli altri schermi sono stati controllati solo in simulazione. È lì che mi aspetto sorprese. Se la scansione sbaglia sul tuo PC, dimmelo: è la cosa più utile che puoi fare per questo progetto. Nell'app, **Impostazioni > Segnala** prepara il messaggio con i dati del tuo PC. Tu lo rileggi, poi lo invii qui. Puoi anche [scriverlo tu](../../issues/new/choose), in italiano.
 

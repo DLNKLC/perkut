@@ -1,4 +1,4 @@
-This is the first version I'm sharing. Until now it only ran on my PC.
+Outside games, the screen no longer dims by itself. That option is made for OLED screens, and it was on from the start. It now waits for you to turn it on in **Settings**. If you already have 1.7, turn it off there after the update: **Protect the screen > OFF**.
 
 **Perkut-Setup.exe** installs Perkut Lite: a scan of your PC, and your game at the right size on a wide screen. It is free, it speaks nine languages, and its code is right here.
 
@@ -8,12 +8,12 @@ I have only been able to try it on one real PC, with an NVIDIA card and a 49-inc
 
 I'm still working on Perkut Pro. There is nothing to download yet: I will say so here when there is.
 
-[What's new in 1.7](https://github.com/DLNKLC/perkut/blob/main/CHANGELOG.md)
+[Everything new](https://github.com/DLNKLC/perkut/blob/main/CHANGELOG.md)
 
 <details>
 <summary>En français</summary>
 
-C'est la première version que je partage. Jusqu'ici, elle ne tournait que sur mon PC.
+Hors jeu, l'écran ne s'assombrit plus tout seul. Cette option ménage les écrans OLED, et elle était active dès le départ. Elle attend maintenant que tu l'actives dans les **Réglages**. Si tu as déjà la 1.7, coupe-la à cet endroit après la mise à jour : **Protéger l'écran > OFF**.
 
 **Perkut-Setup.exe** installe Perkut Lite : le scan de ton PC, et ton jeu à la bonne taille sur un écran large. Elle est gratuite, elle parle neuf langues, et son code est ici même.
 
@@ -23,6 +23,6 @@ Je n'ai pu l'essayer que sur un seul vrai PC, avec une carte NVIDIA et un écran
 
 Je travaille encore sur Perkut Pro. Il n'y a rien à télécharger pour l'instant : je le dirai ici quand ce sera le cas.
 
-[Les nouveautés de la 1.7](https://github.com/DLNKLC/perkut/blob/main/CHANGELOG.md#nouveautés)
+[Toutes les nouveautés](https://github.com/DLNKLC/perkut/blob/main/CHANGELOG.md#nouveautés)
 
 </details>

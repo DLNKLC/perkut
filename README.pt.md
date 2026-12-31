@@ -9,7 +9,7 @@ Uma pequena app Windows para quem joga no PC. Faz duas coisas:
 - **analisa o teu PC** e mostra o que cada peça ainda pode dar,
 - num ecrã largo, **põe o teu jogo no tamanho que quiseres**, com as tuas apps ao lado.
 
-Grátis, Windows 10 e 11, cerca de 400 KB, nove línguas, sem conta.
+Grátis, Windows 10 e 11, cerca de 300 KB, nove línguas, sem conta.
 
 **[Descarregar o Perkut Lite](../../releases/latest/download/Perkut-Setup.exe)**, ou [experimentar primeiro a demo no navegador](https://dlnklc.github.io/perkut/pt/).
 
@@ -99,7 +99,7 @@ Para a remover, usa a lista de aplicações instaladas do Windows.
 
 ## O que foi testado, e o que não foi
 
-O meu PC, com o Windows 11 e um ecrã de 49 polegadas. E um Windows acabado de instalar, onde uma versão anterior, a 1.1, foi instalada, usada e removida.
+O meu PC, com o Windows 11 e um ecrã de 49 polegadas. E um Windows acabado de instalar, onde foi instalada, usada, atualizada e removida.
 
 Os portáteis, as placas AMD e Intel e os outros ecrãs só foram verificados em simulação. É aí que espero surpresas. Se a análise se enganar no teu PC, diz-me: é o mais útil que podes fazer por este projeto. Na app, **Definições > Comunicar** prepara a mensagem com os dados do teu PC. Tu lês, e depois envias aqui. Também podes [escrevê-la tu](../../issues/new/choose), em português.
 

@@ -9,7 +9,7 @@ Eng kleng Windows-App fir jiddereen, deen um PC spillt. Si mécht zwou Saachen:
 - si **scannt däi PC** a weist dir, wat all Deel nach hierginn kann,
 - op engem breeden Ecran **setzt si däi Spill op d'Gréisst, déi s de wëlls**, mat dengen Appen niewendrun.
 
-Gratis, Windows 10 an 11, ongeféier 400 KB, néng Sproochen, kee Kont.
+Gratis, Windows 10 an 11, ongeféier 300 KB, néng Sproochen, kee Kont.
 
 **[Perkut Lite eroflueden](../../releases/latest/download/Perkut-Setup.exe)**, oder fir d'éischt [d'Demo am Browser probéieren](https://dlnklc.github.io/perkut/lb/).
 
@@ -99,7 +99,7 @@ Fir se ewechzehuelen, benotz d'Lëscht vun den installéierten Appen a Windows.
 
 ## Wat getest gouf, a wat net
 
-Mäin eegene PC mat Windows 11 an engem 49-Zoll-Ecran. An e ganz neit Windows, wou eng méi al Versioun, d'1.1, installéiert, benotzt an ewechgeholl gouf.
+Mäin eegene PC mat Windows 11 an engem 49-Zoll-Ecran. An e ganz neit Windows, wou se installéiert, benotzt, aktualiséiert an ewechgeholl gouf.
 
 Laptoppen, Kaarte vun AMD an Intel an aner Ecrane goufen nëmmen an der Simulatioun gepréift. Do erwaarden ech Iwwerraschungen. Wann de Scan sech bei dengem PC iert, so mer et: Dat ass dat Nëtzlechst, wat s de fir dëse Projet maache kanns. An der App preparéiert **Astellungen > Mellen** de Message, mat den Donnéeë vun dengem PC. Du lies en, an da schécks de en hei of. Du kanns en och [selwer schreiwen](../../issues/new/choose), op Lëtzebuergesch.
 
